@@ -2,8 +2,8 @@
   "CBA.AX": {
     "ticker": "CBA.AX",
     "company": "COMMONWEALTH BANK OF AUSTRAL",
-    "price": 172.9499969482422,
-    "date": "2026-12-02",
+    "price": 174.9199981689453,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-19",
@@ -26,13 +26,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 350766055.2290726
+    "median_turnover": 368856926.13264465
   },
   "BHP.AX": {
     "ticker": "BHP.AX",
     "company": "BHP GROUP LTD",
-    "price": 56.27000045776367,
-    "date": "2026-12-02",
+    "price": 57.40999984741211,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -55,13 +55,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 502368337.85416985
+    "median_turnover": 493705020.00180054
   },
   "WBC.AX": {
     "ticker": "WBC.AX",
     "company": "WESTPAC BANKING CORP",
-    "price": 36.790000915527344,
-    "date": "2026-12-02",
+    "price": 37.5099983215332,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-05-08",
@@ -84,13 +84,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 205419043.23746872
+    "median_turnover": 197879654.87348938
   },
   "ANZ.AX": {
     "ticker": "ANZ.AX",
     "company": "ANZ GROUP HOLDINGS LTD",
-    "price": 40.150001525878906,
-    "date": "2026-12-02",
+    "price": 40.75,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-05-13",
@@ -113,13 +113,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 243695378.6872902
+    "median_turnover": 259503964.68792725
   },
   "NAB.AX": {
     "ticker": "NAB.AX",
     "company": "NATIONAL AUSTRALIA BANK LTD",
-    "price": 37.61000061035156,
-    "date": "2026-12-02",
+    "price": 38.7599983215332,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-05-12",
@@ -147,8 +147,8 @@
   "CSL.AX": {
     "ticker": "CSL.AX",
     "company": "CSL LTD",
-    "price": 207.61000061035156,
-    "date": "2026-12-02",
+    "price": 190.1999969482422,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-10",
@@ -171,13 +171,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 188909126.08735657
+    "median_turnover": 197279280.34509277
   },
   "WES.AX": {
     "ticker": "WES.AX",
     "company": "WESFARMERS LTD",
-    "price": 78.38999938964844,
-    "date": "2026-12-02",
+    "price": 78.29000091552734,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-25",
@@ -205,8 +205,8 @@
   "MQG.AX": {
     "ticker": "MQG.AX",
     "company": "MACQUARIE GROUP LTD",
-    "price": 240.1999969482422,
-    "date": "2026-12-02",
+    "price": 244.75,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-05-19",
@@ -234,8 +234,8 @@
   "WDS.AX": {
     "ticker": "WDS.AX",
     "company": "WOODSIDE ENERGY GROUP LTD",
-    "price": 33.65999984741211,
-    "date": "2026-12-02",
+    "price": 33.900001525878906,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -258,13 +258,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 119602376.3207922
+    "median_turnover": 121634693.74949455
   },
   "TLS.AX": {
     "ticker": "TLS.AX",
     "company": "TELSTRA GROUP LTD",
-    "price": 5.269999980926514,
-    "date": "2026-12-02",
+    "price": 5.190000057220459,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-26",
@@ -292,8 +292,8 @@
   "GMG.AX": {
     "ticker": "GMG.AX",
     "company": "GOODMAN GROUP",
-    "price": 28.34000015258789,
-    "date": "2026-12-02",
+    "price": 28.8700008392334,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -321,8 +321,8 @@
   "RIO.AX": {
     "ticker": "RIO.AX",
     "company": "RIO TINTO LTD",
-    "price": 147.19000244140625,
-    "date": "2026-12-02",
+    "price": 148.72999572753906,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -350,8 +350,8 @@
   "WOW.AX": {
     "ticker": "WOW.AX",
     "company": "WOOLWORTHS GROUP LTD",
-    "price": 42.380001068115234,
-    "date": "2026-12-02",
+    "price": 42.0,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -374,13 +374,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 96318415.48924828
+    "median_turnover": 95128777.31181908
   },
   "TCL.AX": {
     "ticker": "TCL.AX",
     "company": "TRANSURBAN GROUP",
-    "price": 15.010000228881836,
-    "date": "2026-12-02",
+    "price": 15.0,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -408,8 +408,8 @@
   "QBE.AX": {
     "ticker": "QBE.AX",
     "company": "QBE INSURANCE GROUP LTD",
-    "price": 28.1200008392334,
-    "date": "2026-12-02",
+    "price": 28.309999465942383,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -437,8 +437,8 @@
   "ALL.AX": {
     "ticker": "ALL.AX",
     "company": "ARISTOCRAT LEISURE LTD",
-    "price": 67.22000122070312,
-    "date": "2026-12-02",
+    "price": 67.04000091552734,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-05-22",
@@ -466,8 +466,8 @@
   "NST.AX": {
     "ticker": "NST.AX",
     "company": "NORTHERN STAR RESOURCES LTD",
-    "price": 24.209999084472656,
-    "date": "2026-12-02",
+    "price": 25.40999984741211,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -492,11 +492,40 @@
     ],
     "median_turnover": 125535896.51336288
   },
+  "STO.AX": {
+    "ticker": "STO.AX",
+    "company": "SANTOS LTD",
+    "price": 9.619999885559082,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-02-24",
+        "dividend": 0.163212,
+        "split": 0
+      },
+      {
+        "date": "2025-09-02",
+        "dividend": 0.202909,
+        "split": 0
+      },
+      {
+        "date": "2026-02-23",
+        "dividend": 0.145707,
+        "split": 0
+      },
+      {
+        "date": "2026-08-24",
+        "dividend": 0.161846,
+        "split": 0
+      }
+    ],
+    "median_turnover": 103689943.88365841
+  },
   "BXB.AX": {
     "ticker": "BXB.AX",
     "company": "BRAMBLES LTD",
-    "price": 22.93000030517578,
-    "date": "2026-12-02",
+    "price": 22.770000457763672,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-12",
@@ -524,8 +553,8 @@
   "COL.AX": {
     "ticker": "COL.AX",
     "company": "COLES GROUP LTD",
-    "price": 21.93000030517578,
-    "date": "2026-12-02",
+    "price": 21.799999237060547,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -550,40 +579,11 @@
     ],
     "median_turnover": 54663490.68226814
   },
-  "STO.AX": {
-    "ticker": "STO.AX",
-    "company": "SANTOS LTD",
-    "price": 10.050000190734863,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-02-24",
-        "dividend": 0.163212,
-        "split": 0
-      },
-      {
-        "date": "2025-09-02",
-        "dividend": 0.202909,
-        "split": 0
-      },
-      {
-        "date": "2026-02-23",
-        "dividend": 0.145707,
-        "split": 0
-      },
-      {
-        "date": "2026-08-24",
-        "dividend": 0.161846,
-        "split": 0
-      }
-    ],
-    "median_turnover": 103689943.88365841
-  },
   "CPU.AX": {
     "ticker": "CPU.AX",
     "company": "COMPUTERSHARE LTD",
-    "price": 50.16999816894531,
-    "date": "2026-12-02",
+    "price": 50.22999954223633,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-18",
@@ -606,13 +606,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 72866656.22946167
+    "median_turnover": 74700551.49503326
   },
   "EVN.AX": {
     "ticker": "EVN.AX",
     "company": "EVOLUTION MINING LTD",
-    "price": 12.15999984741211,
-    "date": "2026-12-02",
+    "price": 12.489999771118164,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-04",
@@ -640,8 +640,8 @@
   "SUN.AX": {
     "ticker": "SUN.AX",
     "company": "SUNCORP GROUP LTD",
-    "price": 21.450000762939453,
-    "date": "2026-12-02",
+    "price": 21.459999084472656,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-17",
@@ -669,8 +669,8 @@
   "FMG.AX": {
     "ticker": "FMG.AX",
     "company": "FORTESCUE LTD",
-    "price": 14.369999885559082,
-    "date": "2026-12-02",
+    "price": 14.800000190734863,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-26",
@@ -693,13 +693,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 111654261.58860207
+    "median_turnover": 109583620.40341997
   },
   "ORG.AX": {
     "ticker": "ORG.AX",
     "company": "ORIGIN ENERGY LTD",
-    "price": 12.75,
-    "date": "2026-12-02",
+    "price": 12.630000114440918,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-04",
@@ -727,8 +727,8 @@
   "IAG.AX": {
     "ticker": "IAG.AX",
     "company": "INSURANCE AUSTRALIA GROUP",
-    "price": 9.4399995803833,
-    "date": "2026-12-02",
+    "price": 9.329999923706055,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-18",
@@ -751,13 +751,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 48456704.584778786
+    "median_turnover": 49060814.99837208
   },
   "S32.AX": {
     "ticker": "S32.AX",
     "company": "SOUTH32 LTD",
-    "price": 4.460000038146973,
-    "date": "2026-12-02",
+    "price": 4.53000020980835,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -780,13 +780,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 71062523.8849349
+    "median_turnover": 70114854.68291712
   },
   "SCG.AX": {
     "ticker": "SCG.AX",
     "company": "SCENTRE GROUP",
-    "price": 3.7200000286102295,
-    "date": "2026-12-02",
+    "price": 3.690000057220459,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-13",
@@ -814,8 +814,8 @@
   "SOL.AX": {
     "ticker": "SOL.AX",
     "company": "WASHINGTON H SOUL PATTINSON",
-    "price": 48.470001220703125,
-    "date": "2026-12-02",
+    "price": 48.61000061035156,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-04-15",
@@ -840,40 +840,11 @@
     ],
     "median_turnover": 23298730.452392578
   },
-  "MPL.AX": {
-    "ticker": "MPL.AX",
-    "company": "MEDIBANK PRIVATE LTD",
-    "price": 5.409999847412109,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-03-06",
-        "dividend": 0.078,
-        "split": 0
-      },
-      {
-        "date": "2025-09-10",
-        "dividend": 0.102,
-        "split": 0
-      },
-      {
-        "date": "2026-02-26",
-        "dividend": 0.083,
-        "split": 0
-      },
-      {
-        "date": "2026-09-02",
-        "dividend": 0.109,
-        "split": 0
-      }
-    ],
-    "median_turnover": 40417261.729759455
-  },
   "BSL.AX": {
     "ticker": "BSL.AX",
     "company": "BLUESCOPE STEEL LTD",
-    "price": 34.41999816894531,
-    "date": "2026-12-02",
+    "price": 33.7599983215332,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-21",
@@ -903,64 +874,40 @@
     ],
     "median_turnover": 36208829.22687912
   },
-  "QAN.AX": {
-    "ticker": "QAN.AX",
-    "company": "QANTAS AIRWAYS LTD",
-    "price": 9.569999694824219,
-    "date": "2026-12-02",
+  "MPL.AX": {
+    "ticker": "MPL.AX",
+    "company": "MEDIBANK PRIVATE LTD",
+    "price": 5.400000095367432,
+    "date": "2026-12-03",
     "actions": [
       {
-        "date": "2025-03-11",
-        "dividend": 0.264,
+        "date": "2025-03-06",
+        "dividend": 0.078,
         "split": 0
       },
       {
-        "date": "2025-09-16",
-        "dividend": 0.264,
+        "date": "2025-09-10",
+        "dividend": 0.102,
         "split": 0
       },
       {
-        "date": "2026-03-10",
-        "dividend": 0.198,
+        "date": "2026-02-26",
+        "dividend": 0.083,
         "split": 0
       },
       {
-        "date": "2026-09-15",
-        "dividend": 0.198,
+        "date": "2026-09-02",
+        "dividend": 0.109,
         "split": 0
       }
     ],
-    "median_turnover": 44820244.0049324
-  },
-  "SIG.AX": {
-    "ticker": "SIG.AX",
-    "company": "SIGMA HEALTHCARE LTD",
-    "price": 2.8299999237060547,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-09-02",
-        "dividend": 0.013,
-        "split": 0
-      },
-      {
-        "date": "2026-03-04",
-        "dividend": 0.02,
-        "split": 0
-      },
-      {
-        "date": "2026-09-03",
-        "dividend": 0.02,
-        "split": 0
-      }
-    ],
-    "median_turnover": 58173747.494441986
+    "median_turnover": 40417261.729759455
   },
   "APA.AX": {
     "ticker": "APA.AX",
     "company": "APA GROUP",
-    "price": 11.489999771118164,
-    "date": "2026-12-02",
+    "price": 11.359999656677246,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -985,25 +932,64 @@
     ],
     "median_turnover": 31450378.83518219
   },
-  "GMD.AX": {
-    "ticker": "GMD.AX",
-    "company": "GENESIS MINERALS LTD",
-    "price": 7.300000190734863,
-    "date": "2026-12-02",
+  "SIG.AX": {
+    "ticker": "SIG.AX",
+    "company": "SIGMA HEALTHCARE LTD",
+    "price": 2.8299999237060547,
+    "date": "2026-12-03",
     "actions": [
       {
-        "date": "2026-09-09",
-        "dividend": 0.05,
+        "date": "2025-09-02",
+        "dividend": 0.013,
+        "split": 0
+      },
+      {
+        "date": "2026-03-04",
+        "dividend": 0.02,
+        "split": 0
+      },
+      {
+        "date": "2026-09-03",
+        "dividend": 0.02,
         "split": 0
       }
     ],
-    "median_turnover": 83173724.67322493
+    "median_turnover": 58173747.494441986
+  },
+  "QAN.AX": {
+    "ticker": "QAN.AX",
+    "company": "QANTAS AIRWAYS LTD",
+    "price": 9.5600004196167,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-03-11",
+        "dividend": 0.264,
+        "split": 0
+      },
+      {
+        "date": "2025-09-16",
+        "dividend": 0.264,
+        "split": 0
+      },
+      {
+        "date": "2026-03-10",
+        "dividend": 0.198,
+        "split": 0
+      },
+      {
+        "date": "2026-09-15",
+        "dividend": 0.198,
+        "split": 0
+      }
+    ],
+    "median_turnover": 44820244.0049324
   },
   "ASX.AX": {
     "ticker": "ASX.AX",
     "company": "ASX LTD",
-    "price": 68.43000030517578,
-    "date": "2026-12-02",
+    "price": 68.76000213623047,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-21",
@@ -1026,29 +1012,43 @@
         "split": 0
       }
     ],
-    "median_turnover": 40388413.32398224
+    "median_turnover": 42079920.507247925
+  },
+  "GMD.AX": {
+    "ticker": "GMD.AX",
+    "company": "GENESIS MINERALS LTD",
+    "price": 7.300000190734863,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2026-09-09",
+        "dividend": 0.05,
+        "split": 0
+      }
+    ],
+    "median_turnover": 84348273.70812464
   },
   "LYC.AX": {
     "ticker": "LYC.AX",
     "company": "LYNAS RARE EARTHS LTD",
-    "price": 14.84000015258789,
-    "date": "2026-12-02",
+    "price": 15.079999923706055,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 78041398.81993389
+    "median_turnover": 81879700.79553223
   },
   "XRO.AX": {
     "ticker": "XRO.AX",
     "company": "XERO LTD",
-    "price": 78.56999969482422,
-    "date": "2026-12-02",
+    "price": 79.22000122070312,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 100627669.91062546
   },
   "TLC.AX": {
     "ticker": "TLC.AX",
     "company": "LOTTERY CORP LTD/THE",
-    "price": 5.599999904632568,
-    "date": "2026-12-02",
+    "price": 5.559999942779541,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-26",
@@ -1071,13 +1071,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 34155845.67265296
+    "median_turnover": 33200569.697621584
   },
   "WTC.AX": {
     "ticker": "WTC.AX",
     "company": "WISETECH GLOBAL LTD",
-    "price": 61.099998474121094,
-    "date": "2026-12-02",
+    "price": 60.619998931884766,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-14",
@@ -1100,13 +1100,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 88876722.29380798
+    "median_turnover": 91097523.8196125
   },
   "PME.AX": {
     "ticker": "PME.AX",
     "company": "PRO MEDICUS LTD",
-    "price": 210.5500030517578,
-    "date": "2026-12-02",
+    "price": 215.38999938964844,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-27",
@@ -1135,7 +1135,7 @@
     "ticker": "SGP.AX",
     "company": "STOCKLAND",
     "price": 4.46999979019165,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -1160,11 +1160,40 @@
     ],
     "median_turnover": 44959146.412706375
   },
+  "SHL.AX": {
+    "ticker": "SHL.AX",
+    "company": "SONIC HEALTHCARE LTD",
+    "price": 21.899999618530273,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-03-05",
+        "dividend": 0.44,
+        "split": 0
+      },
+      {
+        "date": "2025-09-03",
+        "dividend": 0.63,
+        "split": 0
+      },
+      {
+        "date": "2026-03-04",
+        "dividend": 0.45,
+        "split": 0
+      },
+      {
+        "date": "2026-09-02",
+        "dividend": 0.63,
+        "split": 0
+      }
+    ],
+    "median_turnover": 33200001.65445614
+  },
   "CHC.AX": {
     "ticker": "CHC.AX",
     "company": "CHARTER HALL GROUP",
     "price": 22.270000457763672,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -1189,69 +1218,11 @@
     ],
     "median_turnover": 35484742.01707649
   },
-  "VCX.AX": {
-    "ticker": "VCX.AX",
-    "company": "VICINITY CENTRES",
-    "price": 2.5399999618530273,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-02-24",
-        "dividend": 0.0595,
-        "split": 0
-      },
-      {
-        "date": "2025-08-25",
-        "dividend": 0.0605,
-        "split": 0
-      },
-      {
-        "date": "2026-02-23",
-        "dividend": 0.062,
-        "split": 0
-      },
-      {
-        "date": "2026-08-25",
-        "dividend": 0.062,
-        "split": 0
-      }
-    ],
-    "median_turnover": 38160026.432903886
-  },
-  "SHL.AX": {
-    "ticker": "SHL.AX",
-    "company": "SONIC HEALTHCARE LTD",
-    "price": 22.139999389648438,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-03-05",
-        "dividend": 0.44,
-        "split": 0
-      },
-      {
-        "date": "2025-09-03",
-        "dividend": 0.63,
-        "split": 0
-      },
-      {
-        "date": "2026-03-04",
-        "dividend": 0.45,
-        "split": 0
-      },
-      {
-        "date": "2026-09-02",
-        "dividend": 0.63,
-        "split": 0
-      }
-    ],
-    "median_turnover": 32305006.950372696
-  },
   "ORI.AX": {
     "ticker": "ORI.AX",
     "company": "ORICA LTD",
-    "price": 21.84000015258789,
-    "date": "2026-12-02",
+    "price": 22.030000686645508,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-05-22",
@@ -1276,11 +1247,69 @@
     ],
     "median_turnover": 46696835.56494236
   },
+  "VCX.AX": {
+    "ticker": "VCX.AX",
+    "company": "VICINITY CENTRES",
+    "price": 2.5299999713897705,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-02-24",
+        "dividend": 0.0595,
+        "split": 0
+      },
+      {
+        "date": "2025-08-25",
+        "dividend": 0.0605,
+        "split": 0
+      },
+      {
+        "date": "2026-02-23",
+        "dividend": 0.062,
+        "split": 0
+      },
+      {
+        "date": "2026-08-25",
+        "dividend": 0.062,
+        "split": 0
+      }
+    ],
+    "median_turnover": 40821378.10880482
+  },
+  "COH.AX": {
+    "ticker": "COH.AX",
+    "company": "COCHLEAR LTD",
+    "price": 153.57000732421875,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-03-20",
+        "dividend": 2.15,
+        "split": 0
+      },
+      {
+        "date": "2025-09-18",
+        "dividend": 2.15,
+        "split": 0
+      },
+      {
+        "date": "2026-03-19",
+        "dividend": 2.15,
+        "split": 0
+      },
+      {
+        "date": "2026-09-21",
+        "dividend": 1.3,
+        "split": 0
+      }
+    ],
+    "median_turnover": 40290320.47570038
+  },
   "GPT.AX": {
     "ticker": "GPT.AX",
     "company": "GPT GROUP",
-    "price": 5.150000095367432,
-    "date": "2026-12-02",
+    "price": 4.949999809265137,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -1308,8 +1337,8 @@
   "RHC.AX": {
     "ticker": "RHC.AX",
     "company": "RAMSAY HEALTH CARE LTD",
-    "price": 53.380001068115234,
-    "date": "2026-12-02",
+    "price": 53.36000061035156,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -1332,71 +1361,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 44773416.12816429
-  },
-  "COH.AX": {
-    "ticker": "COH.AX",
-    "company": "COCHLEAR LTD",
-    "price": 153.2100067138672,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-03-20",
-        "dividend": 2.15,
-        "split": 0
-      },
-      {
-        "date": "2025-09-18",
-        "dividend": 2.15,
-        "split": 0
-      },
-      {
-        "date": "2026-03-19",
-        "dividend": 2.15,
-        "split": 0
-      },
-      {
-        "date": "2026-09-21",
-        "dividend": 1.3,
-        "split": 0
-      }
-    ],
-    "median_turnover": 40290320.47570038
-  },
-  "TNE.AX": {
-    "ticker": "TNE.AX",
-    "company": "TECHNOLOGY ONE LTD",
-    "price": 30.979999542236328,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-05-29",
-        "dividend": 0.066,
-        "split": 0
-      },
-      {
-        "date": "2025-11-27",
-        "dividend": 0.3,
-        "split": 0
-      },
-      {
-        "date": "2026-05-28",
-        "dividend": 0.08,
-        "split": 0
-      },
-      {
-        "date": "2026-11-26",
-        "dividend": 0.325,
-        "split": 0
-      }
-    ],
-    "median_turnover": 35260060.16440201
+    "median_turnover": 49353149.54140854
   },
   "CAR.AX": {
     "ticker": "CAR.AX",
     "company": "CAR GROUP LTD",
-    "price": 25.860000610351562,
-    "date": "2026-12-02",
+    "price": 25.850000381469727,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-14",
@@ -1421,11 +1392,83 @@
     ],
     "median_turnover": 26279137.598427773
   },
+  "TNE.AX": {
+    "ticker": "TNE.AX",
+    "company": "TECHNOLOGY ONE LTD",
+    "price": 31.3799991607666,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-05-29",
+        "dividend": 0.066,
+        "split": 0
+      },
+      {
+        "date": "2025-11-27",
+        "dividend": 0.3,
+        "split": 0
+      },
+      {
+        "date": "2026-05-28",
+        "dividend": 0.08,
+        "split": 0
+      },
+      {
+        "date": "2026-11-26",
+        "dividend": 0.325,
+        "split": 0
+      }
+    ],
+    "median_turnover": 35260060.16440201
+  },
+  "PRU.AX": {
+    "ticker": "PRU.AX",
+    "company": "PERSEUS MINING LTD",
+    "price": 6.610000133514404,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-03-10",
+        "dividend": 0.025,
+        "split": 0
+      },
+      {
+        "date": "2025-09-09",
+        "dividend": 0.05,
+        "split": 0
+      },
+      {
+        "date": "2026-03-05",
+        "dividend": 0.05,
+        "split": 0
+      },
+      {
+        "date": "2026-09-07",
+        "dividend": 0.09,
+        "split": 0
+      }
+    ],
+    "median_turnover": 24921312.47855711
+  },
+  "PLS.AX": {
+    "ticker": "PLS.AX",
+    "company": "PLS GROUP LTD",
+    "price": 2.8499999046325684,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2026-09-02",
+        "dividend": 0.05,
+        "split": 0
+      }
+    ],
+    "median_turnover": 91361841.78597426
+  },
   "ALD.AX": {
     "ticker": "ALD.AX",
     "company": "AMPOL LTD",
-    "price": 36.709999084472656,
-    "date": "2026-12-02",
+    "price": 36.529998779296875,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-07",
@@ -1450,40 +1493,11 @@
     ],
     "median_turnover": 43668866.66726303
   },
-  "PRU.AX": {
-    "ticker": "PRU.AX",
-    "company": "PERSEUS MINING LTD",
-    "price": 6.579999923706055,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-03-10",
-        "dividend": 0.025,
-        "split": 0
-      },
-      {
-        "date": "2025-09-09",
-        "dividend": 0.05,
-        "split": 0
-      },
-      {
-        "date": "2026-03-05",
-        "dividend": 0.05,
-        "split": 0
-      },
-      {
-        "date": "2026-09-07",
-        "dividend": 0.09,
-        "split": 0
-      }
-    ],
-    "median_turnover": 23312357.749753237
-  },
   "SFR.AX": {
     "ticker": "SFR.AX",
     "company": "SANDFIRE RESOURCES LTD",
-    "price": 18.600000381469727,
-    "date": "2026-12-02",
+    "price": 19.020000457763672,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-09-10",
@@ -1491,13 +1505,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 45604565.39169884
+    "median_turnover": 43338764.52599144
   },
   "ALQ.AX": {
     "ticker": "ALQ.AX",
     "company": "ALS LTD",
-    "price": 17.350000381469727,
-    "date": "2026-12-02",
+    "price": 17.6299991607666,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-07-03",
@@ -1520,56 +1534,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 29645046.003246307
-  },
-  "JBH.AX": {
-    "ticker": "JBH.AX",
-    "company": "JB HI-FI LTD",
-    "price": 76.6500015258789,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-02-20",
-        "dividend": 1.7,
-        "split": 0
-      },
-      {
-        "date": "2025-08-21",
-        "dividend": 2.05,
-        "split": 0
-      },
-      {
-        "date": "2026-02-26",
-        "dividend": 2.1,
-        "split": 0
-      },
-      {
-        "date": "2026-08-27",
-        "dividend": 1.27,
-        "split": 0
-      }
-    ],
-    "median_turnover": 31435723.341819763
-  },
-  "PLS.AX": {
-    "ticker": "PLS.AX",
-    "company": "PLS GROUP LTD",
-    "price": 2.75,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2026-09-02",
-        "dividend": 0.05,
-        "split": 0
-      }
-    ],
-    "median_turnover": 91361841.78597426
+    "median_turnover": 32343118.470812798
   },
   "SGH.AX": {
     "ticker": "SGH.AX",
     "company": "SGH LTD",
-    "price": 42.41999816894531,
-    "date": "2026-12-02",
+    "price": 42.4900016784668,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-10",
@@ -1592,42 +1563,42 @@
         "split": 0
       }
     ],
-    "median_turnover": 21928887.776493073
+    "median_turnover": 22056164.671751022
   },
-  "MGR.AX": {
-    "ticker": "MGR.AX",
-    "company": "MIRVAC GROUP",
-    "price": 1.934999942779541,
-    "date": "2026-12-02",
+  "JBH.AX": {
+    "ticker": "JBH.AX",
+    "company": "JB HI-FI LTD",
+    "price": 73.72000122070312,
+    "date": "2026-12-03",
     "actions": [
       {
-        "date": "2024-12-30",
-        "dividend": 0.045,
+        "date": "2025-02-20",
+        "dividend": 1.7,
         "split": 0
       },
       {
-        "date": "2025-06-27",
-        "dividend": 0.045,
+        "date": "2025-08-21",
+        "dividend": 2.05,
         "split": 0
       },
       {
-        "date": "2025-12-30",
-        "dividend": 0.047,
+        "date": "2026-02-26",
+        "dividend": 2.1,
         "split": 0
       },
       {
-        "date": "2026-06-29",
-        "dividend": 0.048,
+        "date": "2026-08-27",
+        "dividend": 1.27,
         "split": 0
       }
     ],
-    "median_turnover": 21975579.18678224
+    "median_turnover": 30837035.328342438
   },
   "REA.AX": {
     "ticker": "REA.AX",
     "company": "REA GROUP LTD",
-    "price": 161.97999572753906,
-    "date": "2026-12-02",
+    "price": 160.97999572753906,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-04",
@@ -1652,19 +1623,48 @@
     ],
     "median_turnover": 36349672.36239624
   },
+  "MGR.AX": {
+    "ticker": "MGR.AX",
+    "company": "MIRVAC GROUP",
+    "price": 1.9199999570846558,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2024-12-30",
+        "dividend": 0.045,
+        "split": 0
+      },
+      {
+        "date": "2025-06-27",
+        "dividend": 0.045,
+        "split": 0
+      },
+      {
+        "date": "2025-12-30",
+        "dividend": 0.047,
+        "split": 0
+      },
+      {
+        "date": "2026-06-29",
+        "dividend": 0.048,
+        "split": 0
+      }
+    ],
+    "median_turnover": 21975579.18678224
+  },
   "NXT.AX": {
     "ticker": "NXT.AX",
     "company": "NEXTDC LTD",
-    "price": 9.460000038146973,
-    "date": "2026-12-02",
+    "price": 9.829999923706055,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 39159391.321091175
+    "median_turnover": 34325578.41937542
   },
   "MIN.AX": {
     "ticker": "MIN.AX",
     "company": "MINERAL RESOURCES LTD",
-    "price": 41.709999084472656,
-    "date": "2026-12-02",
+    "price": 42.83000183105469,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-09-08",
@@ -1674,11 +1674,40 @@
     ],
     "median_turnover": 54225112.64722824
   },
+  "AZJ.AX": {
+    "ticker": "AZJ.AX",
+    "company": "AURIZON HOLDINGS LTD",
+    "price": 3.930000066757202,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-03-03",
+        "dividend": 0.092,
+        "split": 0
+      },
+      {
+        "date": "2025-09-01",
+        "dividend": 0.065,
+        "split": 0
+      },
+      {
+        "date": "2026-03-02",
+        "dividend": 0.125,
+        "split": 0
+      },
+      {
+        "date": "2026-08-31",
+        "dividend": 0.105,
+        "split": 0
+      }
+    ],
+    "median_turnover": 19658057.7362051
+  },
   "RMS.AX": {
     "ticker": "RMS.AX",
     "company": "RAMELIUS RESOURCES LTD",
-    "price": 3.609999895095825,
-    "date": "2026-12-02",
+    "price": 3.700000047683716,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-17",
@@ -1707,7 +1736,7 @@
     "ticker": "CWY.AX",
     "company": "CLEANAWAY WASTE MANAGEMENT L",
     "price": 3.0199999809265137,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -1730,42 +1759,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 53183237.14680004
-  },
-  "AZJ.AX": {
-    "ticker": "AZJ.AX",
-    "company": "AURIZON HOLDINGS LTD",
-    "price": 3.9700000286102295,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-03-03",
-        "dividend": 0.092,
-        "split": 0
-      },
-      {
-        "date": "2025-09-01",
-        "dividend": 0.065,
-        "split": 0
-      },
-      {
-        "date": "2026-03-02",
-        "dividend": 0.125,
-        "split": 0
-      },
-      {
-        "date": "2026-08-31",
-        "dividend": 0.105,
-        "split": 0
-      }
-    ],
-    "median_turnover": 19658057.7362051
+    "median_turnover": 53901098.064525604
   },
   "DXS.AX": {
     "ticker": "DXS.AX",
     "company": "DEXUS/AU",
     "price": 6.179999828338623,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -1793,8 +1793,8 @@
   "CGF.AX": {
     "ticker": "CGF.AX",
     "company": "CHALLENGER LTD",
-    "price": 11.899999618530273,
-    "date": "2026-12-02",
+    "price": 11.869999885559082,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-25",
@@ -1822,8 +1822,8 @@
   "CDA.AX": {
     "ticker": "CDA.AX",
     "company": "CODAN LTD",
-    "price": 56.91999816894531,
-    "date": "2026-12-02",
+    "price": 59.36000061035156,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-28",
@@ -1851,8 +1851,8 @@
   "ANN.AX": {
     "ticker": "ANN.AX",
     "company": "ANSELL LTD",
-    "price": 48.060001373291016,
-    "date": "2026-12-02",
+    "price": 47.79999923706055,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-14",
@@ -1881,7 +1881,7 @@
     "ticker": "SDF.AX",
     "company": "STEADFAST GROUP LTD",
     "price": 5.800000190734863,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-03",
@@ -1904,13 +1904,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 24952914.776295662
+    "median_turnover": 23527299.914247036
   },
   "BEN.AX": {
     "ticker": "BEN.AX",
     "company": "BENDIGO AND ADELAIDE BANK",
-    "price": 10.550000190734863,
-    "date": "2026-12-02",
+    "price": 10.720000267028809,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-26",
@@ -1938,8 +1938,8 @@
   "WHC.AX": {
     "ticker": "WHC.AX",
     "company": "WHITEHAVEN COAL LTD",
-    "price": 7.820000171661377,
-    "date": "2026-12-02",
+    "price": 7.929999828338623,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-27",
@@ -1964,11 +1964,30 @@
     ],
     "median_turnover": 34605655.52733421
   },
+  "CMM.AX": {
+    "ticker": "CMM.AX",
+    "company": "CAPRICORN METALS LTD",
+    "price": 14.100000381469727,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2026-03-16",
+        "dividend": 0.05,
+        "split": 0
+      },
+      {
+        "date": "2026-09-16",
+        "dividend": 0.05,
+        "split": 0
+      }
+    ],
+    "median_turnover": 26133667.97597456
+  },
   "AGL.AX": {
     "ticker": "AGL.AX",
     "company": "AGL ENERGY LTD",
-    "price": 9.220000267028809,
-    "date": "2026-12-02",
+    "price": 9.140000343322754,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-25",
@@ -1996,8 +2015,8 @@
   "WGX.AX": {
     "ticker": "WGX.AX",
     "company": "WESTGOLD RESOURCES LTD",
-    "price": 5.769999980926514,
-    "date": "2026-12-02",
+    "price": 5.880000114440918,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-09-11",
@@ -2015,8 +2034,8 @@
   "DNL.AX": {
     "ticker": "DNL.AX",
     "company": "DYNO NOBEL LTD",
-    "price": 3.390000104904175,
-    "date": "2026-12-02",
+    "price": 3.3499999046325684,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-03",
@@ -2037,15 +2056,20 @@
         "date": "2026-06-12",
         "dividend": 0.046,
         "split": 0
+      },
+      {
+        "date": "2026-12-03",
+        "dividend": 0.05,
+        "split": 0
       }
     ],
-    "median_turnover": 26671072.97632742
+    "median_turnover": 26277693.103333354
   },
   "HUB.AX": {
     "ticker": "HUB.AX",
     "company": "HUB24 LTD",
-    "price": 73.44000244140625,
-    "date": "2026-12-02",
+    "price": 71.9800033569336,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-17",
@@ -2070,149 +2094,19 @@
     ],
     "median_turnover": 17722219.454566956
   },
-  "CMM.AX": {
-    "ticker": "CMM.AX",
-    "company": "CAPRICORN METALS LTD",
-    "price": 13.489999771118164,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2026-03-16",
-        "dividend": 0.05,
-        "split": 0
-      },
-      {
-        "date": "2026-09-16",
-        "dividend": 0.05,
-        "split": 0
-      }
-    ],
-    "median_turnover": 24842311.674690247
-  },
   "GGP.AX": {
     "ticker": "GGP.AX",
     "company": "GREATLAND RESOURCES LTD",
-    "price": 9.829999923706055,
-    "date": "2026-12-02",
+    "price": 10.15999984741211,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 18748674.089701653
-  },
-  "AMP.AX": {
-    "ticker": "AMP.AX",
-    "company": "AMP LTD",
-    "price": 2.059999942779541,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-02-28",
-        "dividend": 0.01,
-        "split": 0
-      },
-      {
-        "date": "2025-08-21",
-        "dividend": 0.02,
-        "split": 0
-      },
-      {
-        "date": "2026-02-27",
-        "dividend": 0.02,
-        "split": 0
-      },
-      {
-        "date": "2026-08-20",
-        "dividend": 0.03,
-        "split": 0
-      }
-    ],
-    "median_turnover": 25983096.114200115
-  },
-  "WOR.AX": {
-    "ticker": "WOR.AX",
-    "company": "WORLEY LTD",
-    "price": 10.609999656677246,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-03-04",
-        "dividend": 0.25,
-        "split": 0
-      },
-      {
-        "date": "2025-09-02",
-        "dividend": 0.25,
-        "split": 0
-      },
-      {
-        "date": "2026-03-04",
-        "dividend": 0.25,
-        "split": 0
-      },
-      {
-        "date": "2026-09-01",
-        "dividend": 0.25,
-        "split": 0
-      }
-    ],
-    "median_turnover": 19660751.11506939
-  },
-  "RRL.AX": {
-    "ticker": "RRL.AX",
-    "company": "REGIS RESOURCES LTD",
-    "price": 6.5,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-09-10",
-        "dividend": 0.05,
-        "split": 0
-      },
-      {
-        "date": "2026-03-12",
-        "dividend": 0.15,
-        "split": 0
-      },
-      {
-        "date": "2026-09-10",
-        "dividend": 0.2,
-        "split": 0
-      }
-    ],
-    "median_turnover": 19180032.869186163
-  },
-  "DOW.AX": {
-    "ticker": "DOW.AX",
-    "company": "DOWNER EDI LTD",
-    "price": 7.71999979019165,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-02-26",
-        "dividend": 0.108,
-        "split": 0
-      },
-      {
-        "date": "2025-09-03",
-        "dividend": 0.141,
-        "split": 0
-      },
-      {
-        "date": "2026-03-03",
-        "dividend": 0.129,
-        "split": 0
-      },
-      {
-        "date": "2026-09-02",
-        "dividend": 0.163,
-        "split": 0
-      }
-    ],
-    "median_turnover": 12946067.307680368
+    "median_turnover": 19969190.46856737
   },
   "EDV.AX": {
     "ticker": "EDV.AX",
     "company": "ENDEAVOUR GROUP LTD/AUSTRALI",
     "price": 3.3399999141693115,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-07",
@@ -2237,11 +2131,151 @@
     ],
     "median_turnover": 10015557.67054534
   },
+  "DOW.AX": {
+    "ticker": "DOW.AX",
+    "company": "DOWNER EDI LTD",
+    "price": 7.699999809265137,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-02-26",
+        "dividend": 0.108,
+        "split": 0
+      },
+      {
+        "date": "2025-09-03",
+        "dividend": 0.141,
+        "split": 0
+      },
+      {
+        "date": "2026-03-03",
+        "dividend": 0.129,
+        "split": 0
+      },
+      {
+        "date": "2026-09-02",
+        "dividend": 0.163,
+        "split": 0
+      }
+    ],
+    "median_turnover": 12946067.307680368
+  },
+  "WOR.AX": {
+    "ticker": "WOR.AX",
+    "company": "WORLEY LTD",
+    "price": 10.770000457763672,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-03-04",
+        "dividend": 0.25,
+        "split": 0
+      },
+      {
+        "date": "2025-09-02",
+        "dividend": 0.25,
+        "split": 0
+      },
+      {
+        "date": "2026-03-04",
+        "dividend": 0.25,
+        "split": 0
+      },
+      {
+        "date": "2026-09-01",
+        "dividend": 0.25,
+        "split": 0
+      }
+    ],
+    "median_turnover": 19660751.11506939
+  },
+  "REH.AX": {
+    "ticker": "REH.AX",
+    "company": "REECE LTD",
+    "price": 19.68000030517578,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-03-18",
+        "dividend": 0.065,
+        "split": 0
+      },
+      {
+        "date": "2025-10-07",
+        "dividend": 0.1186,
+        "split": 0
+      },
+      {
+        "date": "2026-03-17",
+        "dividend": 0.0544,
+        "split": 0
+      },
+      {
+        "date": "2026-10-06",
+        "dividend": 0.134,
+        "split": 0
+      }
+    ],
+    "median_turnover": 5722464.477209091
+  },
+  "RRL.AX": {
+    "ticker": "RRL.AX",
+    "company": "REGIS RESOURCES LTD",
+    "price": 6.550000190734863,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-09-10",
+        "dividend": 0.05,
+        "split": 0
+      },
+      {
+        "date": "2026-03-12",
+        "dividend": 0.15,
+        "split": 0
+      },
+      {
+        "date": "2026-09-10",
+        "dividend": 0.2,
+        "split": 0
+      }
+    ],
+    "median_turnover": 19450483.305909395
+  },
+  "AMP.AX": {
+    "ticker": "AMP.AX",
+    "company": "AMP LTD",
+    "price": 2.0799999237060547,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-02-28",
+        "dividend": 0.01,
+        "split": 0
+      },
+      {
+        "date": "2025-08-21",
+        "dividend": 0.02,
+        "split": 0
+      },
+      {
+        "date": "2026-02-27",
+        "dividend": 0.02,
+        "split": 0
+      },
+      {
+        "date": "2026-08-20",
+        "dividend": 0.03,
+        "split": 0
+      }
+    ],
+    "median_turnover": 25829234.31317258
+  },
   "TWE.AX": {
     "ticker": "TWE.AX",
     "company": "TREASURY WINE ESTATES LTD",
-    "price": 6.329999923706055,
-    "date": "2026-12-02",
+    "price": 6.380000114440918,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -2259,8 +2293,8 @@
   "BOQ.AX": {
     "ticker": "BOQ.AX",
     "company": "BANK OF QUEENSLAND LTD",
-    "price": 7.230000019073486,
-    "date": "2026-12-02",
+    "price": 7.340000152587891,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-04-30",
@@ -2288,42 +2322,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 13844546.022339582
-  },
-  "REH.AX": {
-    "ticker": "REH.AX",
-    "company": "REECE LTD",
-    "price": 19.829999923706055,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-03-18",
-        "dividend": 0.065,
-        "split": 0
-      },
-      {
-        "date": "2025-10-07",
-        "dividend": 0.1186,
-        "split": 0
-      },
-      {
-        "date": "2026-03-17",
-        "dividend": 0.0544,
-        "split": 0
-      },
-      {
-        "date": "2026-10-06",
-        "dividend": 0.134,
-        "split": 0
-      }
-    ],
-    "median_turnover": 5722464.477209091
+    "median_turnover": 14346870.263026237
   },
   "SEK.AX": {
     "ticker": "SEK.AX",
     "company": "SEEK LTD",
-    "price": 13.069999694824219,
-    "date": "2026-12-02",
+    "price": 13.180000305175781,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-18",
@@ -2351,8 +2356,8 @@
   "AUB.AX": {
     "ticker": "AUB.AX",
     "company": "AUB GROUP LTD",
-    "price": 32.380001068115234,
-    "date": "2026-12-02",
+    "price": 32.86000061035156,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -2375,13 +2380,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 9308150.153619766
+    "median_turnover": 10007786.25
   },
   "A2M.AX": {
     "ticker": "A2M.AX",
     "company": "A2 MILK CO LTD",
-    "price": 5.800000190734863,
-    "date": "2026-12-02",
+    "price": 5.789999961853027,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-20",
@@ -2411,19 +2416,11 @@
     ],
     "median_turnover": 13020091.421858072
   },
-  "EMR.AX": {
-    "ticker": "EMR.AX",
-    "company": "EMERALD RESOURCES NL",
-    "price": 6.889999866485596,
-    "date": "2026-12-02",
-    "actions": [],
-    "median_turnover": 10315754.931532145
-  },
   "RWC.AX": {
     "ticker": "RWC.AX",
     "company": "RELIANCE WORLDWIDE CORP LTD",
-    "price": 5.079999923706055,
-    "date": "2026-12-02",
+    "price": 5.090000152587891,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -2441,21 +2438,21 @@
         "split": 0
       }
     ],
-    "median_turnover": 18250858.300854683
+    "median_turnover": 23517359.97141981
   },
   "TLX.AX": {
     "ticker": "TLX.AX",
     "company": "TELIX PHARMACEUTICALS LTD",
-    "price": 13.729999542236328,
-    "date": "2026-12-02",
+    "price": 14.199999809265137,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 16645933.439576149
   },
   "VNT.AX": {
     "ticker": "VNT.AX",
     "company": "VENTIA SERVICES GROUP PTY LT",
-    "price": 5.010000228881836,
-    "date": "2026-12-02",
+    "price": 5.199999809265137,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-27",
@@ -2480,25 +2477,11 @@
     ],
     "median_turnover": 19749804.213230133
   },
-  "PDI.AX": {
-    "ticker": "PDI.AX",
-    "company": "PREDICTIVE DISCOVERY LTD",
-    "price": 4.300000190734863,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2026-08-26",
-        "dividend": 0,
-        "split": 0.2
-      }
-    ],
-    "median_turnover": 13020644.99258256
-  },
   "NHF.AX": {
     "ticker": "NHF.AX",
     "company": "NIB HOLDINGS LTD",
-    "price": 7.269999980926514,
-    "date": "2026-12-02",
+    "price": 7.260000228881836,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -2521,21 +2504,21 @@
         "split": 0
       }
     ],
-    "median_turnover": 8182624.547179222
+    "median_turnover": 8665242.55966711
   },
-  "MP1.AX": {
-    "ticker": "MP1.AX",
-    "company": "MEGAPORT LTD",
-    "price": 13.9399995803833,
-    "date": "2026-12-02",
+  "EMR.AX": {
+    "ticker": "EMR.AX",
+    "company": "EMERALD RESOURCES NL",
+    "price": 6.96999979019165,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 30382758.25585842
+    "median_turnover": 10313982.32369399
   },
   "MTS.AX": {
     "ticker": "MTS.AX",
     "company": "METCASH LTD",
-    "price": 3.299999952316284,
-    "date": "2026-12-02",
+    "price": 3.2699999809265137,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-13",
@@ -2560,11 +2543,33 @@
     ],
     "median_turnover": 13806256.460083008
   },
+  "MP1.AX": {
+    "ticker": "MP1.AX",
+    "company": "MEGAPORT LTD",
+    "price": 14.770000457763672,
+    "date": "2026-12-03",
+    "actions": [],
+    "median_turnover": 30382758.25585842
+  },
+  "PDI.AX": {
+    "ticker": "PDI.AX",
+    "company": "PREDICTIVE DISCOVERY LTD",
+    "price": 4.380000114440918,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2026-08-26",
+        "dividend": 0,
+        "split": 0.2
+      }
+    ],
+    "median_turnover": 13517318.876987934
+  },
   "SGM.AX": {
     "ticker": "SGM.AX",
     "company": "SIMS LTD",
-    "price": 20.34000015258789,
-    "date": "2026-12-02",
+    "price": 20.649999618530273,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-04",
@@ -2587,13 +2592,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 10943607.836396217
+    "median_turnover": 12361479.140206337
   },
   "IGO.AX": {
     "ticker": "IGO.AX",
     "company": "IGO LTD",
-    "price": 4.760000228881836,
-    "date": "2026-12-02",
+    "price": 5.03000020980835,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-09-09",
@@ -2601,21 +2606,21 @@
         "split": 0
       }
     ],
-    "median_turnover": 23467907.08184409
+    "median_turnover": 24428959.98549223
   },
   "PDN.AX": {
     "ticker": "PDN.AX",
     "company": "PALADIN ENERGY LTD",
-    "price": 6.920000076293945,
-    "date": "2026-12-02",
+    "price": 7.25,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 35042476.78937006
   },
   "MND.AX": {
     "ticker": "MND.AX",
     "company": "MONADELPHOUS GROUP LTD",
-    "price": 33.869998931884766,
-    "date": "2026-12-02",
+    "price": 34.9900016784668,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -2638,13 +2643,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 6662856.130176544
+    "median_turnover": 6589575.374433517
   },
   "NWH.AX": {
     "ticker": "NWH.AX",
     "company": "NRW HOLDINGS LTD",
-    "price": 6.699999809265137,
-    "date": "2026-12-02",
+    "price": 7.019999980926514,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-24",
@@ -2672,8 +2677,8 @@
   "VEA.AX": {
     "ticker": "VEA.AX",
     "company": "VIVA ENERGY GROUP LTD",
-    "price": 2.7200000286102295,
-    "date": "2026-12-02",
+    "price": 2.5999999046325684,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-07",
@@ -2701,8 +2706,8 @@
   "BRG.AX": {
     "ticker": "BRG.AX",
     "company": "BREVILLE GROUP LTD",
-    "price": 30.93000030517578,
-    "date": "2026-12-02",
+    "price": 30.239999771118164,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-12",
@@ -2730,8 +2735,8 @@
   "CNU.AX": {
     "ticker": "CNU.AX",
     "company": "CHORUS LTD",
-    "price": 6.829999923706055,
-    "date": "2026-12-02",
+    "price": 6.769999980926514,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-17",
@@ -2759,8 +2764,8 @@
   "RGN.AX": {
     "ticker": "RGN.AX",
     "company": "REGION GROUP",
-    "price": 2.450000047683716,
-    "date": "2026-12-02",
+    "price": 2.4700000286102295,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -2788,8 +2793,8 @@
   "TPG.AX": {
     "ticker": "TPG.AX",
     "company": "TPG TELECOM LTD",
-    "price": 3.9800000190734863,
-    "date": "2026-12-02",
+    "price": 3.9000000953674316,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -2814,11 +2819,40 @@
     ],
     "median_turnover": 12518436.801796913
   },
+  "ILU.AX": {
+    "ticker": "ILU.AX",
+    "company": "ILUKA RESOURCES LTD",
+    "price": 6.329999923706055,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-03-04",
+        "dividend": 0.04,
+        "split": 0
+      },
+      {
+        "date": "2025-09-02",
+        "dividend": 0.02,
+        "split": 0
+      },
+      {
+        "date": "2026-03-05",
+        "dividend": 0.03,
+        "split": 0
+      },
+      {
+        "date": "2026-08-31",
+        "dividend": 0.03,
+        "split": 0
+      }
+    ],
+    "median_turnover": 13633354.880640984
+  },
   "NHC.AX": {
     "ticker": "NHC.AX",
     "company": "NEW HOPE CORP LTD",
-    "price": 5.380000114440918,
-    "date": "2026-12-02",
+    "price": 5.5,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-24",
@@ -2841,13 +2875,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 20241451.634945154
+    "median_turnover": 20013215.25098133
   },
   "DBI.AX": {
     "ticker": "DBI.AX",
     "company": "DALRYMPLE BAY INFRASTRUCTURE",
-    "price": 5.559999942779541,
-    "date": "2026-12-02",
+    "price": 5.519999980926514,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-03",
@@ -2897,40 +2931,11 @@
     ],
     "median_turnover": 5545577.411447287
   },
-  "ILU.AX": {
-    "ticker": "ILU.AX",
-    "company": "ILUKA RESOURCES LTD",
-    "price": 6.050000190734863,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-03-04",
-        "dividend": 0.04,
-        "split": 0
-      },
-      {
-        "date": "2025-09-02",
-        "dividend": 0.02,
-        "split": 0
-      },
-      {
-        "date": "2026-03-05",
-        "dividend": 0.03,
-        "split": 0
-      },
-      {
-        "date": "2026-08-31",
-        "dividend": 0.03,
-        "split": 0
-      }
-    ],
-    "median_turnover": 13633354.880640984
-  },
   "CLW.AX": {
     "ticker": "CLW.AX",
     "company": "CHARTER HALL LONG WALE REIT",
-    "price": 3.630000114440918,
-    "date": "2026-12-02",
+    "price": 3.5999999046325684,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -2978,8 +2983,8 @@
   "CQR.AX": {
     "ticker": "CQR.AX",
     "company": "CHARTER HALL RETAIL REIT",
-    "price": 4.099999904632568,
-    "date": "2026-12-02",
+    "price": 4.079999923706055,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-24",
@@ -3022,8 +3027,8 @@
   "PNI.AX": {
     "ticker": "PNI.AX",
     "company": "PINNACLE INVESTMENT MANAGEME",
-    "price": 15.079999923706055,
-    "date": "2026-12-02",
+    "price": 15.130000114440918,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -3051,16 +3056,16 @@
   "RSG.AX": {
     "ticker": "RSG.AX",
     "company": "RESOLUTE MINING LTD",
-    "price": 1.190000057220459,
-    "date": "2026-12-02",
+    "price": 1.215000033378601,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 6628473.041494966
   },
   "APE.AX": {
     "ticker": "APE.AX",
     "company": "EAGERS AUTOMOTIVE LTD",
-    "price": 13.699999809265137,
-    "date": "2026-12-02",
+    "price": 13.640000343322754,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-27",
@@ -3085,11 +3090,25 @@
     ],
     "median_turnover": 17294304.447786808
   },
+  "ZIP.AX": {
+    "ticker": "ZIP.AX",
+    "company": "ZIP CO LTD",
+    "price": 8.850000381469727,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2026-11-23",
+        "dividend": 0,
+        "split": 0.2
+      }
+    ],
+    "median_turnover": 20202333.822226524
+  },
   "NWL.AX": {
     "ticker": "NWL.AX",
     "company": "NETWEALTH GROUP LTD",
-    "price": 17.8700008392334,
-    "date": "2026-12-02",
+    "price": 17.920000076293945,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -3117,8 +3136,8 @@
   "HVN.AX": {
     "ticker": "HVN.AX",
     "company": "HARVEY NORMAN HOLDINGS LTD",
-    "price": 4.130000114440918,
-    "date": "2026-12-02",
+    "price": 4.119999885559082,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-04-02",
@@ -3141,13 +3160,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 11486341.599161148
+    "median_turnover": 11281038.901323795
   },
   "HDN.AX": {
     "ticker": "HDN.AX",
     "company": "HOMECO DAILY NEEDS REIT",
-    "price": 1.215000033378601,
-    "date": "2026-12-02",
+    "price": 1.2300000190734863,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -3190,13 +3209,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 3801356.0623205304
+    "median_turnover": 3853254.316854179
   },
   "INA.AX": {
     "ticker": "INA.AX",
     "company": "INGENIA COMMUNITIES GROUP",
-    "price": 5.28000020980835,
-    "date": "2026-12-02",
+    "price": 5.25,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-28",
@@ -3219,13 +3238,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 22383983.503527403
+    "median_turnover": 19705568.23570633
   },
   "DTL.AX": {
     "ticker": "DTL.AX",
     "company": "DATA#3 LTD",
-    "price": 14.880000114440918,
-    "date": "2026-12-02",
+    "price": 15.0,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-14",
@@ -3253,8 +3272,8 @@
   "ORA.AX": {
     "ticker": "ORA.AX",
     "company": "ORORA LTD",
-    "price": 1.6950000524520874,
-    "date": "2026-12-02",
+    "price": 1.715000033378601,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-28",
@@ -3277,21 +3296,21 @@
         "split": 0
       }
     ],
-    "median_turnover": 4443246.315412343
+    "median_turnover": 4573829.25977391
   },
   "BGL.AX": {
     "ticker": "BGL.AX",
     "company": "BELLEVUE GOLD LTD",
-    "price": 1.5199999809265137,
-    "date": "2026-12-02",
+    "price": 1.559999942779541,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 8905241.340228617
   },
   "YAL.AX": {
     "ticker": "YAL.AX",
     "company": "YANCOAL AUSTRALIA LTD",
-    "price": 5.78000020980835,
-    "date": "2026-12-02",
+    "price": 5.889999866485596,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-13",
@@ -3320,7 +3339,7 @@
     "ticker": "BWP.AX",
     "company": "BWP PROPERTY GROUP LTD",
     "price": 3.809999942779541,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -3349,7 +3368,7 @@
     "ticker": "PPT.AX",
     "company": "PERPETUAL LTD",
     "price": 18.450000762939453,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-13",
@@ -3377,8 +3396,8 @@
   "EVT.AX": {
     "ticker": "EVT.AX",
     "company": "EVT LTD",
-    "price": 15.460000038146973,
-    "date": "2026-12-02",
+    "price": 15.619999885559082,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -3401,13 +3420,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 4222284.083641052
+    "median_turnover": 4352655.711078644
   },
   "BGA.AX": {
     "ticker": "BGA.AX",
     "company": "BEGA CHEESE LTD",
-    "price": 6.730000019073486,
-    "date": "2026-12-02",
+    "price": 6.699999809265137,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-25",
@@ -3430,21 +3449,21 @@
         "split": 0
       }
     ],
-    "median_turnover": 4655323.496288776
+    "median_turnover": 5052240.350506544
   },
   "OBM.AX": {
     "ticker": "OBM.AX",
     "company": "ORA BANDA MINING LTD",
-    "price": 1.4550000429153442,
-    "date": "2026-12-02",
+    "price": 1.4199999570846558,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 13413124.141816854
   },
   "CIP.AX": {
     "ticker": "CIP.AX",
     "company": "CENTURIA INDUSTRIAL REIT",
-    "price": 2.9700000286102295,
-    "date": "2026-12-02",
+    "price": 2.950000047683716,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -3492,8 +3511,8 @@
   "SUL.AX": {
     "ticker": "SUL.AX",
     "company": "SUPER RETAIL GROUP LTD",
-    "price": 12.979999542236328,
-    "date": "2026-12-02",
+    "price": 12.859999656677246,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-10",
@@ -3521,8 +3540,8 @@
   "ALX.AX": {
     "ticker": "ALX.AX",
     "company": "ATLAS ARTERIA",
-    "price": 4.010000228881836,
-    "date": "2026-12-02",
+    "price": 4.0,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-25",
@@ -3545,13 +3564,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 4134219.618181944
+    "median_turnover": 3992192.6282315254
   },
   "SRG.AX": {
     "ticker": "SRG.AX",
     "company": "SRG GLOBAL LTD",
-    "price": 3.490000009536743,
-    "date": "2026-12-02",
+    "price": 3.640000104904175,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-13",
@@ -3579,8 +3598,8 @@
   "TAH.AX": {
     "ticker": "TAH.AX",
     "company": "TABCORP HOLDINGS LTD",
-    "price": 0.8450000286102295,
-    "date": "2026-12-02",
+    "price": 0.8299999833106995,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-25",
@@ -3608,8 +3627,8 @@
   "NEU.AX": {
     "ticker": "NEU.AX",
     "company": "NEUREN PHARMACEUTICALS LTD",
-    "price": 18.440000534057617,
-    "date": "2026-12-02",
+    "price": 19.049999237060547,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-09-15",
@@ -3617,13 +3636,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 7906357.9451675415
+    "median_turnover": 7504793.727653503
   },
   "DRR.AX": {
     "ticker": "DRR.AX",
     "company": "DETERRA ROYALTIES LTD",
-    "price": 3.880000114440918,
-    "date": "2026-12-02",
+    "price": 3.940000057220459,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-25",
@@ -3646,13 +3665,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 6973910.529512882
+    "median_turnover": 7306765.093355179
   },
   "DDR.AX": {
     "ticker": "DDR.AX",
     "company": "DICKER DATA LTD",
-    "price": 13.819999694824219,
-    "date": "2026-12-02",
+    "price": 14.050000190734863,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-13",
@@ -3695,13 +3714,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 6355095.075906754
+    "median_turnover": 6166079.356920242
   },
   "LOV.AX": {
     "ticker": "LOV.AX",
     "company": "LOVISA HOLDINGS LTD",
-    "price": 27.110000610351562,
-    "date": "2026-12-02",
+    "price": 27.760000228881836,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -3729,8 +3748,8 @@
   "FLT.AX": {
     "ticker": "FLT.AX",
     "company": "FLIGHT CENTRE TRAVEL GROUP L",
-    "price": 10.729999542236328,
-    "date": "2026-12-02",
+    "price": 10.819999694824219,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-26",
@@ -3753,13 +3772,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 11021024.564223766
+    "median_turnover": 10414700.55825758
   },
   "IMD.AX": {
     "ticker": "IMD.AX",
     "company": "IMDEX LTD",
-    "price": 3.3499999046325684,
-    "date": "2026-12-02",
+    "price": 3.440000057220459,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -3787,8 +3806,8 @@
   "PRN.AX": {
     "ticker": "PRN.AX",
     "company": "PERENTI LTD",
-    "price": 1.8899999856948853,
-    "date": "2026-12-02",
+    "price": 1.934999942779541,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-19",
@@ -3811,13 +3830,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 4762260.477597237
+    "median_turnover": 4462846.045756578
   },
   "WPR.AX": {
     "ticker": "WPR.AX",
     "company": "WAYPOINT REIT",
-    "price": 2.319999933242798,
-    "date": "2026-12-02",
+    "price": 2.3299999237060547,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -3860,13 +3879,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 2609126.3415369987
+    "median_turnover": 2577577.2202996016
   },
   "ALK.AX": {
     "ticker": "ALK.AX",
     "company": "ALKANE RESOURCES LTD",
-    "price": 1.7450000047683716,
-    "date": "2026-12-02",
+    "price": 1.75,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-09-07",
@@ -3874,13 +3893,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 7377464.379428208
+    "median_turnover": 7963579.868373454
   },
   "BJY.AX": {
     "ticker": "BJY.AX",
     "company": "BARRENJOEY GROUP LTD",
-    "price": 8.930000305175781,
-    "date": "2026-12-02",
+    "price": 9.020000457763672,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 5549372.436308384
   },
@@ -3888,23 +3907,23 @@
     "ticker": "ASB.AX",
     "company": "AUSTAL LTD",
     "price": 4.550000190734863,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 5709102.131573677
+    "median_turnover": 5925400.904675961
   },
   "EOS.AX": {
     "ticker": "EOS.AX",
     "company": "ELECTRO OPTIC SYSTEMS HOLDIN",
-    "price": 7.550000190734863,
-    "date": "2026-12-02",
+    "price": 7.849999904632568,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 21056908.39446926
   },
   "BPT.AX": {
     "ticker": "BPT.AX",
     "company": "BEACH ENERGY LTD",
-    "price": 0.9350000023841858,
-    "date": "2026-12-02",
+    "price": 0.9399999976158142,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-27",
@@ -3932,16 +3951,16 @@
   "MI6.AX": {
     "ticker": "MI6.AX",
     "company": "MINERALS 260 LTD",
-    "price": 0.7099999785423279,
-    "date": "2026-12-02",
+    "price": 0.7250000238418579,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 6080712.918187231
   },
   "ARB.AX": {
     "ticker": "ARB.AX",
     "company": "ARB CORP LTD",
-    "price": 18.639999389648438,
-    "date": "2026-12-02",
+    "price": 17.760000228881836,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-04-02",
@@ -3975,7 +3994,7 @@
     "ticker": "ELD.AX",
     "company": "ELDERS LTD",
     "price": 6.78000020980835,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-17",
@@ -4003,13 +4022,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 6101737.9266963005
+    "median_turnover": 6477877.006405592
   },
   "DMP.AX": {
     "ticker": "DMP.AX",
     "company": "DOMINO'S PIZZA ENTERPRISES L",
-    "price": 24.799999237060547,
-    "date": "2026-12-02",
+    "price": 24.729999542236328,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-03",
@@ -4032,21 +4051,21 @@
         "split": 0
       }
     ],
-    "median_turnover": 10794441.583360672
+    "median_turnover": 10927966.922056198
   },
   "MSB.AX": {
     "ticker": "MSB.AX",
     "company": "MESOBLAST LTD",
-    "price": 1.7350000143051147,
-    "date": "2026-12-02",
+    "price": 1.8049999475479126,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 5191985.442866802
+    "median_turnover": 5041194.9918317795
   },
   "PMV.AX": {
     "ticker": "PMV.AX",
     "company": "PREMIER INVESTMENTS LTD",
-    "price": 13.850000381469727,
-    "date": "2026-12-02",
+    "price": 13.5600004196167,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-10",
@@ -4064,13 +4083,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 4419031.958749771
+    "median_turnover": 4336048.302386284
   },
   "SIQ.AX": {
     "ticker": "SIQ.AX",
     "company": "SMARTGROUP CORP LTD",
-    "price": 10.520000457763672,
-    "date": "2026-12-02",
+    "price": 10.720000267028809,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -4098,8 +4117,8 @@
   "SSM.AX": {
     "ticker": "SSM.AX",
     "company": "SERVICE STREAM LTD",
-    "price": 1.9550000429153442,
-    "date": "2026-12-02",
+    "price": 2.0299999713897705,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-20",
@@ -4122,13 +4141,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 6945128.944830537
+    "median_turnover": 7364294.684436023
   },
   "GYG.AX": {
     "ticker": "GYG.AX",
     "company": "GUZMAN Y GOMEZ LTD",
-    "price": 27.0,
-    "date": "2026-12-02",
+    "price": 26.90999984741211,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-09-15",
@@ -4146,13 +4165,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 7949588.536665916
+    "median_turnover": 8130596.206589699
   },
   "HLI.AX": {
     "ticker": "HLI.AX",
     "company": "HELIA GROUP LTD",
-    "price": 4.789999961853027,
-    "date": "2026-12-02",
+    "price": 4.829999923706055,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-19",
@@ -4175,21 +4194,21 @@
         "split": 0
       }
     ],
-    "median_turnover": 3020705.9635293484
+    "median_turnover": 2931930.5152492523
   },
   "SRL.AX": {
     "ticker": "SRL.AX",
     "company": "SUNRISE ENERGY METALS LTD",
-    "price": 14.399999618530273,
-    "date": "2026-12-02",
+    "price": 15.880000114440918,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 8187540.8353405
   },
   "GNC.AX": {
     "ticker": "GNC.AX",
     "company": "GRAINCORP LTD-A",
-    "price": 6.139999866485596,
-    "date": "2026-12-02",
+    "price": 6.260000228881836,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-07-02",
@@ -4217,8 +4236,8 @@
   "NIC.AX": {
     "ticker": "NIC.AX",
     "company": "NICKEL INDUSTRIES LTD",
-    "price": 0.5899999737739563,
-    "date": "2026-12-02",
+    "price": 0.6000000238418579,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-27",
@@ -4231,24 +4250,24 @@
   "LTR.AX": {
     "ticker": "LTR.AX",
     "company": "LIONTOWN LTD",
-    "price": 0.574999988079071,
-    "date": "2026-12-02",
+    "price": 0.6100000143051147,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 22229022.55619645
+    "median_turnover": 20906555.19618106
   },
   "NUF.AX": {
     "ticker": "NUF.AX",
     "company": "NUFARM LTD",
-    "price": 2.890000104904175,
-    "date": "2026-12-02",
+    "price": 2.940000057220459,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 4745252.00554049
+    "median_turnover": 4668708.616927743
   },
   "IRE.AX": {
     "ticker": "IRE.AX",
     "company": "IRESS LTD",
-    "price": 5.53000020980835,
-    "date": "2026-12-02",
+    "price": 5.480000019073486,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-10",
@@ -4271,13 +4290,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 4237450.475273848
+    "median_turnover": 4320487.466659784
   },
   "PWH.AX": {
     "ticker": "PWH.AX",
     "company": "PWR HOLDINGS LTD",
-    "price": 12.569999694824219,
-    "date": "2026-12-02",
+    "price": 12.5600004196167,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-13",
@@ -4300,21 +4319,21 @@
         "split": 0
       }
     ],
-    "median_turnover": 1613222.2734203339
+    "median_turnover": 1693055.1533460617
   },
   "MLX.AX": {
     "ticker": "MLX.AX",
     "company": "METALS X LTD",
-    "price": 1.5149999856948853,
-    "date": "2026-12-02",
+    "price": 1.565000057220459,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 3583252.4411185384
+    "median_turnover": 4156165.1977184415
   },
   "CKF.AX": {
     "ticker": "CKF.AX",
     "company": "COLLINS FOODS LTD",
-    "price": 9.0600004196167,
-    "date": "2026-12-02",
+    "price": 9.319999694824219,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-06",
@@ -4342,16 +4361,16 @@
   "4DX.AX": {
     "ticker": "4DX.AX",
     "company": "4DMEDICAL LTD",
-    "price": 2.299999952316284,
-    "date": "2026-12-02",
+    "price": 2.4700000286102295,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 9116037.88447702
+    "median_turnover": 8764301.079417229
   },
   "KAR.AX": {
     "ticker": "KAR.AX",
     "company": "KAROON ENERGY LTD",
-    "price": 1.590000033378601,
-    "date": "2026-12-02",
+    "price": 1.5850000381469727,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-04",
@@ -4379,16 +4398,16 @@
   "EQR.AX": {
     "ticker": "EQR.AX",
     "company": "EQ RESOURCES LTD",
-    "price": 0.30000001192092896,
-    "date": "2026-12-02",
+    "price": 0.3100000023841858,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 6137003.92549938
   },
   "NCK.AX": {
     "ticker": "NCK.AX",
     "company": "NICK SCALI LTD",
-    "price": 12.65999984741211,
-    "date": "2026-12-02",
+    "price": 12.569999694824219,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-04",
@@ -4411,13 +4430,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 4730681.509088993
+    "median_turnover": 4683797.643473625
   },
   "LLC.AX": {
     "ticker": "LLC.AX",
     "company": "LENDLEASE GROUP",
-    "price": 1.684999942779541,
-    "date": "2026-12-02",
+    "price": 1.6449999809265137,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-21",
@@ -4445,16 +4464,16 @@
   "DRO.AX": {
     "ticker": "DRO.AX",
     "company": "DRONESHIELD LTD",
-    "price": 1.3200000524520874,
-    "date": "2026-12-02",
+    "price": 1.4500000476837158,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 9053363.723921478
   },
   "BVS.AX": {
     "ticker": "BVS.AX",
     "company": "BRAVURA SOLUTIONS LTD",
-    "price": 3.640000104904175,
-    "date": "2026-12-02",
+    "price": 3.5399999618530273,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-28",
@@ -4477,21 +4496,21 @@
         "split": 0
       }
     ],
-    "median_turnover": 3353985.924850464
+    "median_turnover": 3966837.9299120903
   },
   "FFM.AX": {
     "ticker": "FFM.AX",
     "company": "FIREFLY METALS LTD",
-    "price": 1.4600000381469727,
-    "date": "2026-12-02",
+    "price": 1.5399999618530273,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 5950664.268688679
+    "median_turnover": 6057845.418345332
   },
   "KCN.AX": {
     "ticker": "KCN.AX",
     "company": "KINGSGATE CONSOLIDATED LTD",
-    "price": 4.199999809265137,
-    "date": "2026-12-02",
+    "price": 4.179999828338623,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-03-16",
@@ -4504,13 +4523,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 4342788.758600235
+    "median_turnover": 4282591.011870861
   },
   "PNR.AX": {
     "ticker": "PNR.AX",
     "company": "PANTORO GOLD LTD",
-    "price": 3.2699999809265137,
-    "date": "2026-12-02",
+    "price": 3.2300000190734863,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-04-04",
@@ -4518,13 +4537,13 @@
         "split": 0.058823529411764705
       }
     ],
-    "median_turnover": 10654488.870814443
+    "median_turnover": 10684559.477437973
   },
   "CCP.AX": {
     "ticker": "CCP.AX",
     "company": "CREDIT CORP GROUP LTD",
-    "price": 15.630000114440918,
-    "date": "2026-12-02",
+    "price": 15.640000343322754,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-18",
@@ -4552,53 +4571,24 @@
   "SLC.AX": {
     "ticker": "SLC.AX",
     "company": "SUPERLOOP LTD",
-    "price": 2.130000114440918,
-    "date": "2026-12-02",
+    "price": 2.109999895095825,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 4480464.903428555
-  },
-  "HMC.AX": {
-    "ticker": "HMC.AX",
-    "company": "HMC CAPITAL LTD",
-    "price": 3.569999933242798,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-02-25",
-        "dividend": 0.06,
-        "split": 0
-      },
-      {
-        "date": "2025-08-26",
-        "dividend": 0.06,
-        "split": 0
-      },
-      {
-        "date": "2026-03-03",
-        "dividend": 0.06,
-        "split": 0
-      },
-      {
-        "date": "2026-09-01",
-        "dividend": 0.06,
-        "split": 0
-      }
-    ],
-    "median_turnover": 3225065.404331088
   },
   "CYL.AX": {
     "ticker": "CYL.AX",
     "company": "CATALYST METALS LTD",
-    "price": 4.260000228881836,
-    "date": "2026-12-02",
+    "price": 4.489999771118164,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 6387369.448725104
+    "median_turnover": 6322498.639713407
   },
   "CNI.AX": {
     "ticker": "CNI.AX",
     "company": "CENTURIA CAPITAL GROUP",
-    "price": 1.1749999523162842,
-    "date": "2026-12-02",
+    "price": 1.159999966621399,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -4627,7 +4617,7 @@
     "ticker": "NEC.AX",
     "company": "NINE ENTERTAINMENT CO HOLDIN",
     "price": 0.8899999856948853,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-10",
@@ -4650,13 +4640,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 3374372.45643726
+    "median_turnover": 3527475.6803792715
   },
   "ARF.AX": {
     "ticker": "ARF.AX",
     "company": "ARENA REIT",
     "price": 2.9600000381469727,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -4704,8 +4694,8 @@
   "ABB.AX": {
     "ticker": "ABB.AX",
     "company": "AUSSIE BROADBAND LTD",
-    "price": 4.130000114440918,
-    "date": "2026-12-02",
+    "price": 4.239999771118164,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-07",
@@ -4730,27 +4720,19 @@
     ],
     "median_turnover": 4270285.49358058
   },
-  "JDO.AX": {
-    "ticker": "JDO.AX",
-    "company": "JUDO CAPITAL HOLDINGS LTD",
-    "price": 0.9049999713897705,
-    "date": "2026-12-02",
-    "actions": [],
-    "median_turnover": 4840180.379637003
-  },
   "PYC.AX": {
     "ticker": "PYC.AX",
     "company": "PYC THERAPEUTICS LTD",
-    "price": 1.659999966621399,
-    "date": "2026-12-02",
+    "price": 1.7799999713897705,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 5107336.199191272
   },
   "DGT.AX": {
     "ticker": "DGT.AX",
     "company": "DIGICO INFRASTRUCTURE REIT",
-    "price": 2.5399999618530273,
-    "date": "2026-12-02",
+    "price": 2.6500000953674316,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-06-27",
@@ -4768,13 +4750,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 2759092.9807538986
+    "median_turnover": 2419703.2183640003
   },
   "SMR.AX": {
     "ticker": "SMR.AX",
     "company": "STANMORE RESOURCES LTD",
-    "price": 2.640000104904175,
-    "date": "2026-12-02",
+    "price": 2.700000047683716,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-27",
@@ -4797,8 +4779,8 @@
   "GDG.AX": {
     "ticker": "GDG.AX",
     "company": "GENERATION DEVELOPMENT GROUP",
-    "price": 2.490000009536743,
-    "date": "2026-12-02",
+    "price": 2.509999990463257,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-10",
@@ -4826,8 +4808,8 @@
   "MAH.AX": {
     "ticker": "MAH.AX",
     "company": "MACMAHON HOLDINGS LTD",
-    "price": 0.8500000238418579,
-    "date": "2026-12-02",
+    "price": 0.8949999809265137,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-19",
@@ -4850,21 +4832,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 3863813.987849653
-  },
-  "CAT.AX": {
-    "ticker": "CAT.AX",
-    "company": "CATAPULT SPORTS LTD",
-    "price": 2.5799999237060547,
-    "date": "2026-12-02",
-    "actions": [],
-    "median_turnover": 4676640.535594344
+    "median_turnover": 3987200.3855248094
   },
   "CIA.AX": {
     "ticker": "CIA.AX",
     "company": "CHAMPION IRON LTD",
-    "price": 1.7300000190734863,
-    "date": "2026-12-02",
+    "price": 1.840000033378601,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-06-12",
@@ -4887,8 +4861,8 @@
   "MYS.AX": {
     "ticker": "MYS.AX",
     "company": "MYSTATE LTD",
-    "price": 5.099999904632568,
-    "date": "2026-12-02",
+    "price": 5.199999809265137,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-04",
@@ -4911,13 +4885,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 612367.682621479
+    "median_turnover": 656848.1285440922
   },
   "CQE.AX": {
     "ticker": "CQE.AX",
     "company": "CHARTER HALL SOCIAL INFRASTR",
     "price": 2.700000047683716,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -4960,13 +4934,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 2280974.791373253
+    "median_turnover": 2238214.8793513775
   },
   "TEA.AX": {
     "ticker": "TEA.AX",
     "company": "TASMEA LTD",
-    "price": 8.609999656677246,
-    "date": "2026-12-02",
+    "price": 9.149999618530273,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-04-29",
@@ -4999,13 +4973,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 6904988.161224365
+    "median_turnover": 7199954.304987907
   },
   "L1G.AX": {
     "ticker": "L1G.AX",
     "company": "L1 GROUP LTD",
-    "price": 1.159999966621399,
-    "date": "2026-12-02",
+    "price": 1.1449999809265137,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-03-05",
@@ -5018,13 +4992,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 2415860.6605201364
+    "median_turnover": 2043988.6411086917
   },
   "RFF.AX": {
     "ticker": "RFF.AX",
     "company": "RURAL FUNDS TRUST",
-    "price": 1.9800000190734863,
-    "date": "2026-12-02",
+    "price": 1.9700000286102295,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -5072,8 +5046,8 @@
   "DXI.AX": {
     "ticker": "DXI.AX",
     "company": "DEXUS INDUSTRIA REIT",
-    "price": 2.559999942779541,
-    "date": "2026-12-02",
+    "price": 2.5999999046325684,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -5116,13 +5090,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 1133606.0493296385
+    "median_turnover": 1133917.1831800938
   },
   "ING.AX": {
     "ticker": "ING.AX",
     "company": "INGHAMS GROUP LTD",
-    "price": 2.130000114440918,
-    "date": "2026-12-02",
+    "price": 2.140000104904175,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-13",
@@ -5147,19 +5121,11 @@
     ],
     "median_turnover": 3008626.0162450075
   },
-  "DVP.AX": {
-    "ticker": "DVP.AX",
-    "company": "DEVELOP GLOBAL LTD",
-    "price": 2.559999942779541,
-    "date": "2026-12-02",
-    "actions": [],
-    "median_turnover": 5184502.361424446
-  },
   "APZ.AX": {
     "ticker": "APZ.AX",
     "company": "ASPEN GROUP",
-    "price": 4.929999828338623,
-    "date": "2026-12-02",
+    "price": 4.949999809265137,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -5187,8 +5153,8 @@
   "CBO.AX": {
     "ticker": "CBO.AX",
     "company": "COBRAM ESTATE OLIVES LTD",
-    "price": 2.440000057220459,
-    "date": "2026-12-02",
+    "price": 2.549999952316284,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-11-06",
@@ -5201,13 +5167,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 1561864.4851546288
+    "median_turnover": 1626308.5747032166
   },
   "SXE.AX": {
     "ticker": "SXE.AX",
     "company": "SOUTHERN CROSS ELECTRICAL",
-    "price": 3.740000009536743,
-    "date": "2026-12-02",
+    "price": 4.079999923706055,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-25",
@@ -5236,23 +5202,15 @@
     "ticker": "NAN.AX",
     "company": "NANOSONICS LTD",
     "price": 2.950000047683716,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 2050811.6433285475
-  },
-  "SLX.AX": {
-    "ticker": "SLX.AX",
-    "company": "SILEX SYSTEMS LTD",
-    "price": 3.009999990463257,
-    "date": "2026-12-02",
-    "actions": [],
-    "median_turnover": 4611836.029821038
   },
   "KLS.AX": {
     "ticker": "KLS.AX",
     "company": "KELSIAN GROUP LTD",
-    "price": 4.199999809265137,
-    "date": "2026-12-02",
+    "price": 4.239999771118164,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-20",
@@ -5280,8 +5238,8 @@
   "SNL.AX": {
     "ticker": "SNL.AX",
     "company": "SUPPLY NETWORK LTD",
-    "price": 36.4900016784668,
-    "date": "2026-12-02",
+    "price": 37.060001373291016,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-20",
@@ -5309,16 +5267,16 @@
   "SDR.AX": {
     "ticker": "SDR.AX",
     "company": "SITEMINDER LTD",
-    "price": 3.1500000953674316,
-    "date": "2026-12-02",
+    "price": 3.2699999809265137,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 3998086.361128807
+    "median_turnover": 3675250.2622977495
   },
   "IPH.AX": {
     "ticker": "IPH.AX",
     "company": "IPH LTD",
     "price": 3.359999895095825,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-25",
@@ -5341,21 +5299,29 @@
         "split": 0
       }
     ],
-    "median_turnover": 4284686.1219882965
+    "median_turnover": 4267368.444655657
   },
   "WEB.AX": {
     "ticker": "WEB.AX",
     "company": "WEB TRAVEL GROUP LTD",
-    "price": 2.6700000762939453,
-    "date": "2026-12-02",
+    "price": 2.690000057220459,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 6384245.154483676
+    "median_turnover": 7496070.746207356
+  },
+  "JDO.AX": {
+    "ticker": "JDO.AX",
+    "company": "JUDO CAPITAL HOLDINGS LTD",
+    "price": 0.9350000023841858,
+    "date": "2026-12-03",
+    "actions": [],
+    "median_turnover": 4840180.379637003
   },
   "SBM.AX": {
     "ticker": "SBM.AX",
     "company": "ST BARBARA LTD",
-    "price": 0.7749999761581421,
-    "date": "2026-12-02",
+    "price": 0.7950000166893005,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-09-23",
@@ -5363,21 +5329,29 @@
         "split": 0
       }
     ],
-    "median_turnover": 10514326.959976614
+    "median_turnover": 10225340.403227508
   },
   "BMN.AX": {
     "ticker": "BMN.AX",
     "company": "BANNERMAN ENERGY LTD",
-    "price": 3.619999885559082,
-    "date": "2026-12-02",
+    "price": 3.819999933242798,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 3309818.4996415377
+  },
+  "CXO.AX": {
+    "ticker": "CXO.AX",
+    "company": "CORE LITHIUM LTD",
+    "price": 0.25,
+    "date": "2026-12-03",
+    "actions": [],
+    "median_turnover": 5249385.545226708
   },
   "IEL.AX": {
     "ticker": "IEL.AX",
     "company": "IDP EDUCATION LTD",
-    "price": 2.75,
-    "date": "2026-12-02",
+    "price": 2.640000104904175,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -5405,16 +5379,16 @@
   "PXA.AX": {
     "ticker": "PXA.AX",
     "company": "PEXA GROUP LTD",
-    "price": 6.349999904632568,
-    "date": "2026-12-02",
+    "price": 6.5,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 3078335.6428804398
+    "median_turnover": 3361496.5796911716
   },
   "REG.AX": {
     "ticker": "REG.AX",
     "company": "REGIS HEALTHCARE LTD",
-    "price": 4.760000228881836,
-    "date": "2026-12-02",
+    "price": 4.809999942779541,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-13",
@@ -5437,13 +5411,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 2669250.5809879303
+    "median_turnover": 2307006.62696743
   },
   "GNP.AX": {
     "ticker": "GNP.AX",
     "company": "GENUSPLUS GROUP LTD",
-    "price": 7.929999828338623,
-    "date": "2026-12-02",
+    "price": 8.470000267028809,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-09-30",
@@ -5461,13 +5435,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 4152650.25848341
+    "median_turnover": 3696653.4189856052
   },
   "GLF.AX": {
     "ticker": "GLF.AX",
     "company": "GEMLIFE COMMUNITIES GROUP",
-    "price": 4.010000228881836,
-    "date": "2026-12-02",
+    "price": 4.099999904632568,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-06-29",
@@ -5475,13 +5449,42 @@
         "split": 0
       }
     ],
-    "median_turnover": 2535770.413045764
+    "median_turnover": 2344525.206936598
+  },
+  "AOV.AX": {
+    "ticker": "AOV.AX",
+    "company": "AMOTIV LTD",
+    "price": 5.489999771118164,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-02-21",
+        "dividend": 0.185,
+        "split": 0
+      },
+      {
+        "date": "2025-08-27",
+        "dividend": 0.22,
+        "split": 0
+      },
+      {
+        "date": "2026-03-02",
+        "dividend": 0.2,
+        "split": 0
+      },
+      {
+        "date": "2026-08-25",
+        "dividend": 0.23,
+        "split": 0
+      }
+    ],
+    "median_turnover": 3744789.6799743176
   },
   "FPR.AX": {
     "ticker": "FPR.AX",
     "company": "FLEETPARTNERS GROUP LTD",
-    "price": 5.010000228881836,
-    "date": "2026-12-02",
+    "price": 5.0,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-12-15",
@@ -5494,13 +5497,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 2294008.931494236
+    "median_turnover": 2451853.7408959866
   },
   "RIC.AX": {
     "ticker": "RIC.AX",
     "company": "RIDLEY CORP LTD",
-    "price": 2.5399999618530273,
-    "date": "2026-12-02",
+    "price": 2.559999942779541,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-04-03",
@@ -5523,13 +5526,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 1863769.4060961008
+    "median_turnover": 1958345.9519367218
   },
   "MMS.AX": {
     "ticker": "MMS.AX",
     "company": "MCMILLAN SHAKESPEARE LTD",
-    "price": 16.209999084472656,
-    "date": "2026-12-02",
+    "price": 16.350000381469727,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-13",
@@ -5552,13 +5555,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 6045715.069795132
+    "median_turnover": 5945193.509010792
   },
   "CCL.AX": {
     "ticker": "CCL.AX",
     "company": "CUSCAL LTD",
-    "price": 5.25,
-    "date": "2026-12-02",
+    "price": 5.309999942779541,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-08-28",
@@ -5578,11 +5581,40 @@
     ],
     "median_turnover": 3458863.020177841
   },
+  "HMC.AX": {
+    "ticker": "HMC.AX",
+    "company": "HMC CAPITAL LTD",
+    "price": 3.5999999046325684,
+    "date": "2026-12-03",
+    "actions": [
+      {
+        "date": "2025-02-25",
+        "dividend": 0.06,
+        "split": 0
+      },
+      {
+        "date": "2025-08-26",
+        "dividend": 0.06,
+        "split": 0
+      },
+      {
+        "date": "2026-03-03",
+        "dividend": 0.06,
+        "split": 0
+      },
+      {
+        "date": "2026-09-01",
+        "dividend": 0.06,
+        "split": 0
+      }
+    ],
+    "median_turnover": 3225065.404331088
+  },
   "SHV.AX": {
     "ticker": "SHV.AX",
     "company": "SELECT HARVESTS LTD",
-    "price": 4.920000076293945,
-    "date": "2026-12-02",
+    "price": 4.860000133514404,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-06-17",
@@ -5590,13 +5622,21 @@
         "split": 0
       }
     ],
-    "median_turnover": 2351442.673558235
+    "median_turnover": 2698396.4506349564
+  },
+  "GTK.AX": {
+    "ticker": "GTK.AX",
+    "company": "GENTRACK GROUP LTD",
+    "price": 4.46999979019165,
+    "date": "2026-12-03",
+    "actions": [],
+    "median_turnover": 718147.4486703873
   },
   "VSL.AX": {
     "ticker": "VSL.AX",
     "company": "VULCAN STEEL LTD",
-    "price": 5.820000171661377,
-    "date": "2026-12-02",
+    "price": 5.670000076293945,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-13",
@@ -5624,8 +5664,8 @@
   "MGH.AX": {
     "ticker": "MGH.AX",
     "company": "MAAS GROUP HOLDINGS LTD",
-    "price": 3.359999895095825,
-    "date": "2026-12-02",
+    "price": 3.380000114440918,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-27",
@@ -5643,13 +5683,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 9157344.877026439
+    "median_turnover": 8945510.374972582
   },
   "COF.AX": {
     "ticker": "COF.AX",
     "company": "CENTURIA OFFICE REIT",
-    "price": 0.9150000214576721,
-    "date": "2026-12-02",
+    "price": 0.9200000166893005,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -5697,8 +5737,8 @@
   "GOZ.AX": {
     "ticker": "GOZ.AX",
     "company": "GROWTHPOINT PROPERTIES AUSTR",
-    "price": 2.069999933242798,
-    "date": "2026-12-02",
+    "price": 2.0799999237060547,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -5726,8 +5766,8 @@
   "IPG.AX": {
     "ticker": "IPG.AX",
     "company": "IPD GROUP LTD",
-    "price": 5.420000076293945,
-    "date": "2026-12-02",
+    "price": 5.730000019073486,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-27",
@@ -5755,8 +5795,8 @@
   "MAF.AX": {
     "ticker": "MAF.AX",
     "company": "MA FINANCIAL GROUP LTD",
-    "price": 4.289999961853027,
-    "date": "2026-12-02",
+    "price": 4.440000057220459,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-25",
@@ -5779,13 +5819,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 1883936.326286316
+    "median_turnover": 1912789.0646727085
   },
   "CWP.AX": {
     "ticker": "CWP.AX",
     "company": "CEDAR WOODS PROPERTIES LTD",
-    "price": 6.699999809265137,
-    "date": "2026-12-02",
+    "price": 6.75,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-31",
@@ -5808,21 +5848,29 @@
         "split": 0
       }
     ],
-    "median_turnover": 950092.2110176086
+    "median_turnover": 1000101.2039732933
   },
   "A4N.AX": {
     "ticker": "A4N.AX",
     "company": "ALPHA HPA LTD",
-    "price": 0.3700000047683716,
-    "date": "2026-12-02",
+    "price": 0.35499998927116394,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 2223329.2048956156
+  },
+  "CAT.AX": {
+    "ticker": "CAT.AX",
+    "company": "CATAPULT SPORTS LTD",
+    "price": 2.5999999046325684,
+    "date": "2026-12-03",
+    "actions": [],
+    "median_turnover": 5019219.502463818
   },
   "HSN.AX": {
     "ticker": "HSN.AX",
     "company": "HANSEN TECHNOLOGIES LTD",
-    "price": 3.549999952316284,
-    "date": "2026-12-02",
+    "price": 3.6500000953674316,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-24",
@@ -5850,16 +5898,16 @@
   "LIN.AX": {
     "ticker": "LIN.AX",
     "company": "LINDIAN RESOURCES LTD",
-    "price": 0.41499999165534973,
-    "date": "2026-12-02",
+    "price": 0.42500001192092896,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 3231412.7666076273
+    "median_turnover": 3542634.9839744866
   },
   "JIN.AX": {
     "ticker": "JIN.AX",
     "company": "JUMBO INTERACTIVE LTD",
-    "price": 7.25,
-    "date": "2026-12-02",
+    "price": 7.449999809265137,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-27",
@@ -5887,8 +5935,8 @@
   "IDX.AX": {
     "ticker": "IDX.AX",
     "company": "INTEGRAL DIAGNOSTICS LTD",
-    "price": 1.75,
-    "date": "2026-12-02",
+    "price": 1.7350000143051147,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -5916,8 +5964,8 @@
   "ACL.AX": {
     "ticker": "ACL.AX",
     "company": "AUSTRALIAN CLINICAL LABS LTD",
-    "price": 3.4200000762939453,
-    "date": "2026-12-02",
+    "price": 3.430000066757202,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-27",
@@ -5945,32 +5993,40 @@
   "IPX.AX": {
     "ticker": "IPX.AX",
     "company": "IPERIONX LTD",
-    "price": 2.069999933242798,
-    "date": "2026-12-02",
+    "price": 2.2200000286102295,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 3248874.719550967
+    "median_turnover": 3279530.6129167676
   },
   "NXL.AX": {
     "ticker": "NXL.AX",
     "company": "NUIX LTD",
-    "price": 2.190000057220459,
-    "date": "2026-12-02",
+    "price": 2.240000009536743,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 3006953.117146194
+    "median_turnover": 3401028.643311143
+  },
+  "DVP.AX": {
+    "ticker": "DVP.AX",
+    "company": "DEVELOP GLOBAL LTD",
+    "price": 2.559999942779541,
+    "date": "2026-12-03",
+    "actions": [],
+    "median_turnover": 5168851.769840121
   },
   "DYL.AX": {
     "ticker": "DYL.AX",
     "company": "DEEP YELLOW LTD",
-    "price": 0.7200000286102295,
-    "date": "2026-12-02",
+    "price": 0.7450000047683716,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 6735155.610687226
   },
   "GWA.AX": {
     "ticker": "GWA.AX",
     "company": "GWA GROUP LTD",
-    "price": 2.140000104904175,
-    "date": "2026-12-02",
+    "price": 2.1600000858306885,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-02-21",
@@ -5993,13 +6049,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 298161.0239048004
+    "median_turnover": 307944.8233766556
   },
   "VGN.AX": {
     "ticker": "VGN.AX",
     "company": "VIRGIN AUSTRALIA HOLDINGS LT",
     "price": 2.6500000953674316,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-09-14",
@@ -6007,13 +6063,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 2200027.992955208
+    "median_turnover": 2024429.3018893003
   },
   "RPL.AX": {
     "ticker": "RPL.AX",
     "company": "REGAL PARTNERS LTD",
-    "price": 1.9550000429153442,
-    "date": "2026-12-02",
+    "price": 2.0,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-03",
@@ -6036,37 +6092,45 @@
         "split": 0
       }
     ],
-    "median_turnover": 3162779.4292681217
+    "median_turnover": 3132831.826379299
   },
   "TPW.AX": {
     "ticker": "TPW.AX",
     "company": "TEMPLE & WEBSTER GROUP LTD",
-    "price": 7.0,
-    "date": "2026-12-02",
+    "price": 6.980000019073486,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 4610001.413623571
+    "median_turnover": 4648242.055023909
   },
   "TYR.AX": {
     "ticker": "TYR.AX",
     "company": "TYRO PAYMENTS LTD",
-    "price": 0.800000011920929,
-    "date": "2026-12-02",
+    "price": 0.8100000023841858,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 640498.7593898773
+    "median_turnover": 645291.2601980269
   },
   "WBT.AX": {
     "ticker": "WBT.AX",
     "company": "WEEBIT NANO LTD",
-    "price": 2.259999990463257,
-    "date": "2026-12-02",
+    "price": 2.319999933242798,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 3443154.403363824
+  },
+  "SLX.AX": {
+    "ticker": "SLX.AX",
+    "company": "SILEX SYSTEMS LTD",
+    "price": 3.0899999141693115,
+    "date": "2026-12-03",
+    "actions": [],
+    "median_turnover": 4611836.029821038
   },
   "RDX.AX": {
     "ticker": "RDX.AX",
     "company": "REDOX LTD/AUSTRALIA",
-    "price": 3.440000057220459,
-    "date": "2026-12-02",
+    "price": 3.5199999809265137,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-03",
@@ -6094,16 +6158,16 @@
   "ARU.AX": {
     "ticker": "ARU.AX",
     "company": "ARAFURA RARE EARTHS LTD",
-    "price": 0.13500000536441803,
-    "date": "2026-12-02",
+    "price": 0.14499999582767487,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 4002400.214312263
+    "median_turnover": 4080612.1621489525
   },
   "NGI.AX": {
     "ticker": "NGI.AX",
     "company": "NAVIGATOR GLOBAL INVESTMENTS",
-    "price": 1.8450000286102295,
-    "date": "2026-12-02",
+    "price": 1.9199999570846558,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-09-11",
@@ -6111,13 +6175,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 1477063.6937186718
+    "median_turnover": 1514192.0777727365
   },
   "WGN.AX": {
     "ticker": "WGN.AX",
     "company": "WAGNERS HOLDING CO LTD",
-    "price": 4.550000190734863,
-    "date": "2026-12-02",
+    "price": 4.579999923706055,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-09-09",
@@ -6130,13 +6194,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 2790945.4041638374
+    "median_turnover": 2667151.3516221046
   },
   "SKG.AX": {
     "ticker": "SKG.AX",
     "company": "STORAGE KING GROUP",
-    "price": 1.1299999952316284,
-    "date": "2026-12-02",
+    "price": 1.1399999856948853,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -6159,21 +6223,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 1618283.321481049
-  },
-  "CXO.AX": {
-    "ticker": "CXO.AX",
-    "company": "CORE LITHIUM LTD",
-    "price": 0.2199999988079071,
-    "date": "2026-12-02",
-    "actions": [],
-    "median_turnover": 4983650.512765855
+    "median_turnover": 1582651.0619373322
   },
   "AEL.AX": {
     "ticker": "AEL.AX",
     "company": "AMPLITUDE ENERGY LTD",
-    "price": 1.6699999570846558,
-    "date": "2026-12-02",
+    "price": 1.7200000286102295,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-11-11",
@@ -6186,8 +6242,8 @@
   "GNG.AX": {
     "ticker": "GNG.AX",
     "company": "GR ENGINEERING SERVICES LTD",
-    "price": 6.75,
-    "date": "2026-12-02",
+    "price": 6.960000038146973,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-04",
@@ -6215,45 +6271,16 @@
   "BCI.AX": {
     "ticker": "BCI.AX",
     "company": "BCI MINERALS LTD",
-    "price": 0.5,
-    "date": "2026-12-02",
+    "price": 0.5049999952316284,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 416774.8451066911
-  },
-  "AOV.AX": {
-    "ticker": "AOV.AX",
-    "company": "AMOTIV LTD",
-    "price": 5.369999885559082,
-    "date": "2026-12-02",
-    "actions": [
-      {
-        "date": "2025-02-21",
-        "dividend": 0.185,
-        "split": 0
-      },
-      {
-        "date": "2025-08-27",
-        "dividend": 0.22,
-        "split": 0
-      },
-      {
-        "date": "2026-03-02",
-        "dividend": 0.2,
-        "split": 0
-      },
-      {
-        "date": "2026-08-25",
-        "dividend": 0.23,
-        "split": 0
-      }
-    ],
-    "median_turnover": 3744789.6799743176
   },
   "CMW.AX": {
     "ticker": "CMW.AX",
     "company": "CROMWELL PROPERTY GROUP",
-    "price": 1.7200000286102295,
-    "date": "2026-12-02",
+    "price": 1.774999976158142,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -6301,13 +6328,13 @@
         "split": 0.2
       }
     ],
-    "median_turnover": 1569368.124506116
+    "median_turnover": 1706609.1661701202
   },
   "ELV.AX": {
     "ticker": "ELV.AX",
     "company": "ELEVRA LITHIUM LTD",
-    "price": 3.1600000858306885,
-    "date": "2026-12-02",
+    "price": 3.450000047683716,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-09-12",
@@ -6315,37 +6342,37 @@
         "split": 0.006666666666666667
       }
     ],
-    "median_turnover": 10257954.911654472
+    "median_turnover": 10743714.047671795
   },
   "BOE.AX": {
     "ticker": "BOE.AX",
     "company": "BOSS ENERGY LTD",
-    "price": 1.4149999618530273,
-    "date": "2026-12-02",
+    "price": 1.4800000190734863,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 6846186.309177637
+    "median_turnover": 6631544.330639482
   },
   "CU6.AX": {
     "ticker": "CU6.AX",
     "company": "CLARITY PHARMACEUTICALS LTD",
-    "price": 1.840000033378601,
-    "date": "2026-12-02",
+    "price": 1.8899999856948853,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 6973203.39120841
+    "median_turnover": 6621461.937136531
   },
   "TUA.AX": {
     "ticker": "TUA.AX",
     "company": "TUAS LTD",
-    "price": 1.5449999570846558,
-    "date": "2026-12-02",
+    "price": 1.5800000429153442,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 3364374.4279842377
+    "median_turnover": 3466551.7499081492
   },
   "EQT.AX": {
     "ticker": "EQT.AX",
     "company": "EQT HOLDINGS LTD",
-    "price": 21.030000686645508,
-    "date": "2026-12-02",
+    "price": 21.0,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -6368,29 +6395,29 @@
         "split": 0
       }
     ],
-    "median_turnover": 918107.765124321
+    "median_turnover": 970744.044210434
   },
   "MAQ.AX": {
     "ticker": "MAQ.AX",
     "company": "MACQUARIE TECHNOLOGY GROUP L",
-    "price": 50.400001525878906,
-    "date": "2026-12-02",
+    "price": 52.66999816894531,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 1945170.3260726929
+    "median_turnover": 1860342.112728119
   },
   "PNV.AX": {
     "ticker": "PNV.AX",
     "company": "POLYNOVO LTD",
-    "price": 0.8500000238418579,
-    "date": "2026-12-02",
+    "price": 0.8849999904632568,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 881599.4471342862
+    "median_turnover": 909610.2697083056
   },
   "LYL.AX": {
     "ticker": "LYL.AX",
     "company": "LYCOPODIUM LTD",
-    "price": 18.739999771118164,
-    "date": "2026-12-02",
+    "price": 19.43000030517578,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-24",
@@ -6418,8 +6445,8 @@
   "CVL.AX": {
     "ticker": "CVL.AX",
     "company": "CIVMEC LTD",
-    "price": 1.6050000190734863,
-    "date": "2026-12-02",
+    "price": 1.6150000095367432,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-25",
@@ -6442,21 +6469,21 @@
         "split": 0
       }
     ],
-    "median_turnover": 185679.9192878008
+    "median_turnover": 195541.26449918747
   },
   "C79.AX": {
     "ticker": "C79.AX",
     "company": "CHRYSOS CORP LTD",
-    "price": 6.559999942779541,
-    "date": "2026-12-02",
+    "price": 6.670000076293945,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 2052479.1030278206
   },
   "AEF.AX": {
     "ticker": "AEF.AX",
     "company": "AUSTRALIAN ETHICAL INVT LTD",
-    "price": 4.349999904632568,
-    "date": "2026-12-02",
+    "price": 4.340000152587891,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -6479,13 +6506,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 321231.3226568699
+    "median_turnover": 304636.3102788925
   },
   "OCL.AX": {
     "ticker": "OCL.AX",
     "company": "OBJECTIVE CORPORATION LTD",
-    "price": 5.929999828338623,
-    "date": "2026-12-02",
+    "price": 6.0,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -6518,24 +6545,24 @@
   "BRE.AX": {
     "ticker": "BRE.AX",
     "company": "BRAZILIAN RARE EARTHS LTD",
-    "price": 2.4700000286102295,
-    "date": "2026-12-02",
+    "price": 2.5399999618530273,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 1999288.1653226614
+    "median_turnover": 2113726.4635958076
   },
   "VUL.AX": {
     "ticker": "VUL.AX",
     "company": "VULCAN ENERGY RESOURCES LTD",
-    "price": 1.0199999809265137,
-    "date": "2026-12-02",
+    "price": 1.1299999952316284,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 5382203.318166733
   },
   "BLX.AX": {
     "ticker": "BLX.AX",
     "company": "BEACON LIGHTING GROUP LTD",
-    "price": 2.0999999046325684,
-    "date": "2026-12-02",
+    "price": 2.0299999713897705,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -6563,8 +6590,8 @@
   "CUV.AX": {
     "ticker": "CUV.AX",
     "company": "CLINUVEL PHARMACEUTICALS LTD",
-    "price": 7.510000228881836,
-    "date": "2026-12-02",
+    "price": 7.710000038146973,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-09-04",
@@ -6582,16 +6609,16 @@
   "EHL.AX": {
     "ticker": "EHL.AX",
     "company": "EMECO HOLDINGS LTD",
-    "price": 1.1699999570846558,
-    "date": "2026-12-02",
+    "price": 1.2000000476837158,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 871873.1554671526
+    "median_turnover": 852383.7535735369
   },
   "ABG.AX": {
     "ticker": "ABG.AX",
     "company": "ABACUS GROUP",
-    "price": 0.8399999737739563,
-    "date": "2026-12-02",
+    "price": 0.8349999785423279,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -6614,13 +6641,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 739437.8872751594
+    "median_turnover": 791350.697383225
   },
   "MYR.AX": {
     "ticker": "MYR.AX",
     "company": "MYER HOLDINGS LTD",
     "price": 0.20000000298023224,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-04-08",
@@ -6634,7 +6661,7 @@
     "ticker": "AX1.AX",
     "company": "ACCENT GROUP LTD",
     "price": 0.6499999761581421,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-05",
@@ -6657,13 +6684,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 423186.0594776273
+    "median_turnover": 396414.1854596138
   },
   "PPM.AX": {
     "ticker": "PPM.AX",
     "company": "PEPPER MONEY LTD/AU",
-    "price": 1.7100000381469727,
-    "date": "2026-12-02",
+    "price": 1.7200000286102295,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-19",
@@ -6698,19 +6725,11 @@
     ],
     "median_turnover": 354216.35617661476
   },
-  "GTK.AX": {
-    "ticker": "GTK.AX",
-    "company": "GENTRACK GROUP LTD",
-    "price": 4.340000152587891,
-    "date": "2026-12-02",
-    "actions": [],
-    "median_turnover": 625134.4748747349
-  },
   "AFG.AX": {
     "ticker": "AFG.AX",
     "company": "AUSTRALIAN FINANCE GROUP LTD",
-    "price": 1.4900000095367432,
-    "date": "2026-12-02",
+    "price": 1.465000033378601,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -6733,13 +6752,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 619856.7249387503
+    "median_turnover": 584068.5837078094
   },
   "FML.AX": {
     "ticker": "FML.AX",
     "company": "FOCUS MINERALS LTD",
-    "price": 1.725000023841858,
-    "date": "2026-12-02",
+    "price": 1.774999976158142,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2026-09-15",
@@ -6752,16 +6771,16 @@
   "LIC.AX": {
     "ticker": "LIC.AX",
     "company": "LIFESTYLE COMMUNITIES LTD",
-    "price": 3.9800000190734863,
-    "date": "2026-12-02",
+    "price": 4.039999961853027,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 398303.87664318085
   },
   "JMS.AX": {
     "ticker": "JMS.AX",
     "company": "JUPITER MINES LTD",
-    "price": 0.23999999463558197,
-    "date": "2026-12-02",
+    "price": 0.2549999952316284,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-06",
@@ -6789,8 +6808,8 @@
   "MAD.AX": {
     "ticker": "MAD.AX",
     "company": "MADER GROUP LTD",
-    "price": 5.809999942779541,
-    "date": "2026-12-02",
+    "price": 6.03000020980835,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-25",
@@ -6803,93 +6822,93 @@
         "split": 0
       }
     ],
-    "median_turnover": 1284236.0358986855
+    "median_turnover": 1176029.3154149055
   },
   "EIQ.AX": {
     "ticker": "EIQ.AX",
     "company": "ECHOIQ LTD",
-    "price": 0.32499998807907104,
-    "date": "2026-12-02",
+    "price": 0.3400000035762787,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 1355037.6248941422
+    "median_turnover": 1303804.618541211
   },
   "CHN.AX": {
     "ticker": "CHN.AX",
     "company": "CHALICE MINING LTD",
-    "price": 0.9950000047683716,
-    "date": "2026-12-02",
+    "price": 1.065000057220459,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 1834713.175590992
+    "median_turnover": 1680705.3348999023
   },
   "MGX.AX": {
     "ticker": "MGX.AX",
     "company": "MGX RESOURCES LTD",
     "price": 0.2750000059604645,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 152492.9530864656
+    "median_turnover": 150520.40815092623
   },
   "AAC.AX": {
     "ticker": "AAC.AX",
     "company": "AUSTRALIAN AGRICULTURAL CO",
     "price": 1.3700000047683716,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 76553.52608078718
+    "median_turnover": 83236.27647000551
   },
   "TVN.AX": {
     "ticker": "TVN.AX",
     "company": "TIVAN LTD",
     "price": 0.14000000059604645,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 167822.23124147952
   },
   "INR.AX": {
     "ticker": "INR.AX",
     "company": "IONEER LTD",
-    "price": 0.08399999886751175,
-    "date": "2026-12-02",
+    "price": 0.08699999749660492,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 517766.5139194131
   },
   "WA1.AX": {
     "ticker": "WA1.AX",
     "company": "WA1 RESOURCES LTD",
-    "price": 7.289999961853027,
-    "date": "2026-12-02",
+    "price": 7.710000038146973,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 3127858.0076367855
+    "median_turnover": 3186581.7085413933
   },
   "DTR.AX": {
     "ticker": "DTR.AX",
     "company": "DATELINE RESOURCES LTD",
     "price": 0.10999999940395355,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 753413.0631599054
+    "median_turnover": 768306.1518523507
   },
   "BC8.AX": {
     "ticker": "BC8.AX",
     "company": "BLACK CAT SYNDICATE LTD",
-    "price": 0.6150000095367432,
-    "date": "2026-12-02",
+    "price": 0.6299999952316284,
+    "date": "2026-12-03",
     "actions": [],
-    "median_turnover": 2147170.597844243
+    "median_turnover": 1957480.3843801022
   },
   "ELS.AX": {
     "ticker": "ELS.AX",
     "company": "ELSIGHT LTD",
-    "price": 1.2799999713897705,
-    "date": "2026-12-02",
+    "price": 1.340000033378601,
+    "date": "2026-12-03",
     "actions": [],
     "median_turnover": 4297950.163476229
   },
   "HCW.AX": {
     "ticker": "HCW.AX",
     "company": "HEALTHCO REIT",
-    "price": 0.7599999904632568,
-    "date": "2026-12-02",
+    "price": 0.7799999713897705,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2024-12-30",
@@ -6902,13 +6921,13 @@
         "split": 0
       }
     ],
-    "median_turnover": 547893.6468093395
+    "median_turnover": 528503.0242268443
   },
   "QAL.AX": {
     "ticker": "QAL.AX",
     "company": "QUALITAS LTD",
     "price": 2.569999933242798,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-11",
@@ -6936,8 +6955,8 @@
   "SKS.AX": {
     "ticker": "SKS.AX",
     "company": "SKS TECHNOLOGIES GROUP LTD",
-    "price": 5.860000133514404,
-    "date": "2026-12-02",
+    "price": 6.210000038146973,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-17",
@@ -6965,8 +6984,8 @@
   "PFP.AX": {
     "ticker": "PFP.AX",
     "company": "PROPEL FUNERAL PARTNERS LTD",
-    "price": 2.8399999141693115,
-    "date": "2026-12-02",
+    "price": 2.799999952316284,
+    "date": "2026-12-03",
     "actions": [
       {
         "date": "2025-03-03",
@@ -6989,6 +7008,6 @@
         "split": 0
       }
     ],
-    "median_turnover": 494725.51871573925
+    "median_turnover": 422539.7445664406
   }
 }
