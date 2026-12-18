@@ -1598,8 +1598,8 @@
     "last_seen": "2026-12-11"
   },
   "RSG.AX": {
-    "last_price": 1.07,
-    "attention_score": 47,
+    "last_price": 1.19,
+    "attention_score": 44,
     "signal_type": "near_miss",
     "avoid_flags": "",
     "research_lane": "cyclical_research",
@@ -1609,10 +1609,10 @@
     "free_cash_flow": 213120992.0,
     "total_cash": 286100000.0,
     "total_debt": 24100000.0,
-    "alert_date": "2026-11-24",
-    "alert_status": "changed",
-    "alert_reason": "Threshold category changed; Market regime changed; Attention score changed materially",
-    "last_seen": "2026-11-24"
+    "alert_date": "2026-12-18",
+    "alert_status": "new",
+    "alert_reason": "New sell-off episode",
+    "last_seen": "2026-12-18"
   },
   "OBM.AX": {
     "last_price": 1.37,
@@ -1714,7 +1714,7 @@
     "alert_date": "2026-12-11",
     "alert_status": "new",
     "alert_reason": "New sell-off episode",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-18"
   },
   "SMR.AX": {
     "last_price": 2.28,
@@ -1751,21 +1751,21 @@
     "last_seen": "2026-10-29"
   },
   "SHV.AX": {
-    "last_price": 4.07,
-    "attention_score": 56,
+    "last_price": 4.77,
+    "attention_score": 46,
     "signal_type": "near_miss",
     "avoid_flags": "",
-    "research_lane": "turnaround_research",
+    "research_lane": "core_research",
     "investigation_flags": "",
     "market_context": "no_systemic_trigger",
-    "net_income": 29771000.0,
-    "free_cash_flow": -19829366.0,
-    "total_cash": 3418000.0,
-    "total_debt": 384313984.0,
-    "alert_date": "2026-10-05",
-    "alert_status": "changed",
-    "alert_reason": "Evidence/data status changed; Market regime changed",
-    "last_seen": "2026-10-06"
+    "net_income": 39292000.0,
+    "free_cash_flow": 33271500.0,
+    "total_cash": 1580000.0,
+    "total_debt": 260451008.0,
+    "alert_date": "2026-12-18",
+    "alert_status": "new",
+    "alert_reason": "New sell-off episode",
+    "last_seen": "2026-12-18"
   },
   "NGI.AX": {
     "last_price": 1.88,
@@ -1972,21 +1972,21 @@
     "last_seen": "2026-11-23"
   },
   "ING.AX": {
-    "last_price": 1.91,
-    "attention_score": 58,
+    "last_price": 1.92,
+    "attention_score": 59,
     "signal_type": "near_miss",
     "avoid_flags": "",
     "research_lane": "core_research",
     "investigation_flags": "",
-    "market_context": "systemic_selloff",
+    "market_context": "no_systemic_trigger",
     "net_income": 34600000.0,
     "free_cash_flow": 156387504.0,
     "total_cash": 193500000.0,
     "total_debt": 1554099968.0,
-    "alert_date": "2026-12-17",
+    "alert_date": "2026-12-18",
     "alert_status": "changed",
-    "alert_reason": "Threshold category changed; Attention score changed materially",
-    "last_seen": "2026-12-17"
+    "alert_reason": "Market regime changed",
+    "last_seen": "2026-12-18"
   },
   "PWH.AX": {
     "last_price": 10.74,
@@ -2856,21 +2856,21 @@
     "last_seen": "2026-11-25"
   },
   "INA.AX": {
-    "last_price": 3.52,
-    "attention_score": 91,
+    "last_price": 3.71,
+    "attention_score": 63,
     "signal_type": "candidate",
     "avoid_flags": "",
     "research_lane": "sector_specialist",
     "investigation_flags": "",
-    "market_context": "systemic_selloff",
+    "market_context": "no_systemic_trigger",
     "net_income": 186402000.0,
     "free_cash_flow": 106695376.0,
     "total_cash": 18632000.0,
     "total_debt": 1007422976.0,
-    "alert_date": "2026-12-16",
+    "alert_date": "2026-12-18",
     "alert_status": "changed",
-    "alert_reason": "Market regime changed",
-    "last_seen": "2026-12-17"
+    "alert_reason": "Price moved at least 5% since last alert; Market regime changed; Attention score changed materially",
+    "last_seen": "2026-12-18"
   },
   "IPG.AX": {
     "last_price": 5.03,
@@ -3060,21 +3060,21 @@
     "last_seen": "2026-12-17"
   },
   "VEA.AX": {
-    "last_price": 2.14,
-    "attention_score": 72,
+    "last_price": 2.18,
+    "attention_score": 70,
     "signal_type": "candidate",
     "avoid_flags": "",
     "research_lane": "cyclical_research",
     "investigation_flags": "",
-    "market_context": "systemic_selloff",
+    "market_context": "no_systemic_trigger",
     "net_income": 226300000.0,
     "free_cash_flow": 536137504.0,
     "total_cash": 241800000.0,
     "total_debt": 5570599936.0,
-    "alert_date": "2026-12-17",
+    "alert_date": "2026-12-18",
     "alert_status": "changed",
-    "alert_reason": "Attention score changed materially",
-    "last_seen": "2026-12-17"
+    "alert_reason": "Market regime changed",
+    "last_seen": "2026-12-18"
   },
   "EMR.AX": {
     "last_price": 7.32,
@@ -3145,21 +3145,21 @@
     "last_seen": "2026-12-16"
   },
   "WOW.AX": {
-    "last_price": 35.84,
+    "last_price": 35.42,
     "attention_score": 58,
     "signal_type": "near_miss",
     "avoid_flags": "",
     "research_lane": "core_research",
     "investigation_flags": "",
-    "market_context": "systemic_selloff",
+    "market_context": "no_systemic_trigger",
     "net_income": 1138000000.0,
     "free_cash_flow": 2162625024.0,
     "total_cash": 1496999936.0,
     "total_debt": 16476999680.0,
-    "alert_date": "2026-12-17",
+    "alert_date": "2026-12-18",
     "alert_status": "changed",
-    "alert_reason": "Market regime changed; Attention score changed materially",
-    "last_seen": "2026-12-17"
+    "alert_reason": "Market regime changed",
+    "last_seen": "2026-12-18"
   },
   "IDX.AX": {
     "last_price": 1.72,
@@ -3349,21 +3349,21 @@
     "last_seen": "2026-11-06"
   },
   "WEB.AX": {
-    "last_price": 2.86,
-    "attention_score": 65,
+    "last_price": 2.88,
+    "attention_score": 64,
     "signal_type": "candidate",
     "avoid_flags": "",
     "research_lane": "turnaround_research",
     "investigation_flags": "",
-    "market_context": "systemic_selloff",
+    "market_context": "no_systemic_trigger",
     "net_income": -2200000.0,
     "free_cash_flow": 69387504.0,
     "total_cash": 463500000.0,
     "total_debt": 208000000.0,
-    "alert_date": "2026-12-16",
+    "alert_date": "2026-12-18",
     "alert_status": "changed",
     "alert_reason": "Market regime changed",
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "JDO.AX": {
     "last_price": 0.82,
@@ -3740,55 +3740,55 @@
     "last_seen": "2026-12-04"
   },
   "PMV.AX": {
-    "last_price": 10.8,
-    "attention_score": 66,
+    "last_price": 10.9,
+    "attention_score": 58,
     "signal_type": "near_miss",
     "avoid_flags": "",
     "research_lane": "core_research",
     "investigation_flags": "",
-    "market_context": "systemic_selloff",
+    "market_context": "no_systemic_trigger",
     "net_income": 129165000.0,
     "free_cash_flow": 266852496.0,
     "total_cash": 404247008.0,
     "total_debt": 220808000.0,
-    "alert_date": "2026-12-17",
+    "alert_date": "2026-12-18",
     "alert_status": "changed",
-    "alert_reason": "Threshold category changed",
-    "last_seen": "2026-12-17"
+    "alert_reason": "Market regime changed",
+    "last_seen": "2026-12-18"
   },
   "MTS.AX": {
-    "last_price": 2.91,
-    "attention_score": 40,
+    "last_price": 2.89,
+    "attention_score": 39,
     "signal_type": "near_miss",
     "avoid_flags": "",
     "research_lane": "core_research",
     "investigation_flags": "",
-    "market_context": "systemic_selloff",
+    "market_context": "no_systemic_trigger",
     "net_income": 244100000.0,
     "free_cash_flow": 327587488.0,
     "total_cash": 83900000.0,
     "total_debt": 1980600064.0,
-    "alert_date": "2026-12-17",
+    "alert_date": "2026-12-18",
     "alert_status": "changed",
-    "alert_reason": "Headline investigation terms changed; Evidence/data status changed; Attention score changed materially",
-    "last_seen": "2026-12-17"
+    "alert_reason": "Market regime changed",
+    "last_seen": "2026-12-18"
   },
   "CKF.AX": {
-    "last_price": 7.62,
-    "attention_score": 56,
+    "last_price": 7.46,
+    "attention_score": 59,
     "signal_type": "near_miss",
     "avoid_flags": "",
     "research_lane": "core_research",
     "investigation_flags": "",
-    "market_context": "systemic_selloff",
+    "market_context": "no_systemic_trigger",
     "net_income": 48390000.0,
     "free_cash_flow": 106733920.0,
     "total_cash": 100992000.0,
     "total_debt": 908300992.0,
-    "alert_date": "2026-12-16",
+    "alert_date": "2026-12-18",
     "alert_status": "changed",
     "alert_reason": "Market regime changed",
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "SIG.AX": {
     "last_price": 2.63,
@@ -3842,21 +3842,21 @@
     "last_seen": "2026-12-14"
   },
   "APA.AX": {
-    "last_price": 10.25,
-    "attention_score": 74,
+    "last_price": 10.14,
+    "attention_score": 67,
     "signal_type": "near_miss",
     "avoid_flags": "",
     "research_lane": "core_research",
     "investigation_flags": "",
-    "market_context": "systemic_selloff",
+    "market_context": "no_systemic_trigger",
     "net_income": 207000000.0,
     "free_cash_flow": 135750000.0,
     "total_cash": 1647000064.0,
     "total_debt": 14188999680.0,
-    "alert_date": "2026-12-16",
+    "alert_date": "2026-12-18",
     "alert_status": "changed",
-    "alert_reason": "Threshold category changed; Market regime changed",
-    "last_seen": "2026-12-17"
+    "alert_reason": "Market regime changed",
+    "last_seen": "2026-12-18"
   },
   "CBA.AX": {
     "last_price": 157.35,
