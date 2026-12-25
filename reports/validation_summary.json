@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "settings_version": "2026-09-hybrid-v1",
   "benchmark": "A300.AX",
-  "prospective_events": 506,
+  "prospective_events": 507,
   "legacy_events": 272,
   "unavailable_or_stale": 5,
   "horizons": {
@@ -10,7 +10,7 @@
       "mature": 488,
       "matched": 449,
       "median_net_pct": -0.87,
-      "median_excess_pp": -1.03,
+      "median_excess_pp": -1.17,
       "hit_20_pct": null
     },
     "20d": {

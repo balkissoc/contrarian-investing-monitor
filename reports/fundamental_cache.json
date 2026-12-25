@@ -849,7 +849,7 @@
     "industry": "Steel",
     "fundamental_currency": "NZD",
     "fundamental_period": "2026-06-30",
-    "fundamental_fetched": "2026-11-23",
+    "fundamental_fetched": "2026-12-25",
     "fundamental_source": "https://au.finance.yahoo.com/quote/VSL.AX/financials/",
     "net_income": 20658000.0,
     "free_cash_flow": 7766021.0,

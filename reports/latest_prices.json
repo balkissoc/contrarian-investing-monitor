@@ -2,7 +2,7 @@
   "BHP.AX": {
     "ticker": "BHP.AX",
     "company": "BHP GROUP LTD",
-    "price": 58.72999954223633,
+    "price": 58.65999984741211,
     "date": "2026-12-24",
     "actions": [
       {
@@ -31,7 +31,7 @@
   "CBA.AX": {
     "ticker": "CBA.AX",
     "company": "COMMONWEALTH BANK OF AUSTRAL",
-    "price": 161.61000061035156,
+    "price": 161.10000610351562,
     "date": "2026-12-24",
     "actions": [
       {
@@ -60,7 +60,7 @@
   "WBC.AX": {
     "ticker": "WBC.AX",
     "company": "WESTPAC BANKING CORP",
-    "price": 33.97999954223633,
+    "price": 33.900001525878906,
     "date": "2026-12-24",
     "actions": [
       {
@@ -89,7 +89,7 @@
   "ANZ.AX": {
     "ticker": "ANZ.AX",
     "company": "ANZ GROUP HOLDINGS LTD",
-    "price": 38.119998931884766,
+    "price": 38.06999969482422,
     "date": "2026-12-24",
     "actions": [
       {
@@ -118,7 +118,7 @@
   "NAB.AX": {
     "ticker": "NAB.AX",
     "company": "NATIONAL AUSTRALIA BANK LTD",
-    "price": 35.89500045776367,
+    "price": 35.869998931884766,
     "date": "2026-12-24",
     "actions": [
       {
@@ -147,7 +147,7 @@
   "CSL.AX": {
     "ticker": "CSL.AX",
     "company": "CSL LTD",
-    "price": 199.08999633789062,
+    "price": 199.85000610351562,
     "date": "2026-12-24",
     "actions": [
       {
@@ -176,7 +176,7 @@
   "WES.AX": {
     "ticker": "WES.AX",
     "company": "WESFARMERS LTD",
-    "price": 75.66500091552734,
+    "price": 75.37999725341797,
     "date": "2026-12-24",
     "actions": [
       {
@@ -205,7 +205,7 @@
   "MQG.AX": {
     "ticker": "MQG.AX",
     "company": "MACQUARIE GROUP LTD",
-    "price": 233.24000549316406,
+    "price": 233.8699951171875,
     "date": "2026-12-24",
     "actions": [
       {
@@ -234,7 +234,7 @@
   "WDS.AX": {
     "ticker": "WDS.AX",
     "company": "WOODSIDE ENERGY GROUP LTD",
-    "price": 33.189998626708984,
+    "price": 33.09000015258789,
     "date": "2026-12-24",
     "actions": [
       {
@@ -263,7 +263,7 @@
   "TLS.AX": {
     "ticker": "TLS.AX",
     "company": "TELSTRA GROUP LTD",
-    "price": 5.28000020980835,
+    "price": 5.300000190734863,
     "date": "2026-12-24",
     "actions": [
       {
@@ -292,7 +292,7 @@
   "GMG.AX": {
     "ticker": "GMG.AX",
     "company": "GOODMAN GROUP",
-    "price": 29.350000381469727,
+    "price": 29.40999984741211,
     "date": "2026-12-24",
     "actions": [
       {
@@ -321,7 +321,7 @@
   "RIO.AX": {
     "ticker": "RIO.AX",
     "company": "RIO TINTO LTD",
-    "price": 148.44000244140625,
+    "price": 149.1999969482422,
     "date": "2026-12-24",
     "actions": [
       {
@@ -350,7 +350,7 @@
   "TCL.AX": {
     "ticker": "TCL.AX",
     "company": "TRANSURBAN GROUP",
-    "price": 15.125,
+    "price": 15.210000038146973,
     "date": "2026-12-24",
     "actions": [
       {
@@ -379,7 +379,7 @@
   "WOW.AX": {
     "ticker": "WOW.AX",
     "company": "WOOLWORTHS GROUP LTD",
-    "price": 36.61000061035156,
+    "price": 36.599998474121094,
     "date": "2026-12-24",
     "actions": [
       {
@@ -408,7 +408,7 @@
   "QBE.AX": {
     "ticker": "QBE.AX",
     "company": "QBE INSURANCE GROUP LTD",
-    "price": 28.969999313354492,
+    "price": 28.920000076293945,
     "date": "2026-12-24",
     "actions": [
       {
@@ -437,7 +437,7 @@
   "ALL.AX": {
     "ticker": "ALL.AX",
     "company": "ARISTOCRAT LEISURE LTD",
-    "price": 70.12000274658203,
+    "price": 70.1500015258789,
     "date": "2026-12-24",
     "actions": [
       {
@@ -466,7 +466,7 @@
   "COL.AX": {
     "ticker": "COL.AX",
     "company": "COLES GROUP LTD",
-    "price": 24.190000534057617,
+    "price": 24.290000915527344,
     "date": "2026-12-24",
     "actions": [
       {
@@ -495,7 +495,7 @@
   "NST.AX": {
     "ticker": "NST.AX",
     "company": "NORTHERN STAR RESOURCES LTD",
-    "price": 22.920000076293945,
+    "price": 23.0,
     "date": "2026-12-24",
     "actions": [
       {
@@ -524,7 +524,7 @@
   "BXB.AX": {
     "ticker": "BXB.AX",
     "company": "BRAMBLES LTD",
-    "price": 24.31999969482422,
+    "price": 24.200000762939453,
     "date": "2026-12-24",
     "actions": [
       {
@@ -553,7 +553,7 @@
   "STO.AX": {
     "ticker": "STO.AX",
     "company": "SANTOS LTD",
-    "price": 9.649999618530273,
+    "price": 9.59000015258789,
     "date": "2026-12-24",
     "actions": [
       {
@@ -582,7 +582,7 @@
   "CPU.AX": {
     "ticker": "CPU.AX",
     "company": "COMPUTERSHARE LTD",
-    "price": 50.7599983215332,
+    "price": 51.02000045776367,
     "date": "2026-12-24",
     "actions": [
       {
@@ -611,7 +611,7 @@
   "EVN.AX": {
     "ticker": "EVN.AX",
     "company": "EVOLUTION MINING LTD",
-    "price": 12.654999732971191,
+    "price": 12.649999618530273,
     "date": "2026-12-24",
     "actions": [
       {
@@ -640,7 +640,7 @@
   "SUN.AX": {
     "ticker": "SUN.AX",
     "company": "SUNCORP GROUP LTD",
-    "price": 21.614999771118164,
+    "price": 21.649999618530273,
     "date": "2026-12-24",
     "actions": [
       {
@@ -669,7 +669,7 @@
   "IAG.AX": {
     "ticker": "IAG.AX",
     "company": "INSURANCE AUSTRALIA GROUP",
-    "price": 9.425000190734863,
+    "price": 9.479999542236328,
     "date": "2026-12-24",
     "actions": [
       {
@@ -698,7 +698,7 @@
   "FMG.AX": {
     "ticker": "FMG.AX",
     "company": "FORTESCUE LTD",
-    "price": 14.244999885559082,
+    "price": 14.399999618530273,
     "date": "2026-12-24",
     "actions": [
       {
@@ -727,7 +727,7 @@
   "ORG.AX": {
     "ticker": "ORG.AX",
     "company": "ORIGIN ENERGY LTD",
-    "price": 12.40999984741211,
+    "price": 12.449999809265137,
     "date": "2026-12-24",
     "actions": [
       {
@@ -756,7 +756,7 @@
   "S32.AX": {
     "ticker": "S32.AX",
     "company": "SOUTH32 LTD",
-    "price": 4.690000057220459,
+    "price": 4.710000038146973,
     "date": "2026-12-24",
     "actions": [
       {
@@ -785,7 +785,7 @@
   "SCG.AX": {
     "ticker": "SCG.AX",
     "company": "SCENTRE GROUP",
-    "price": 3.634999990463257,
+    "price": 3.640000104904175,
     "date": "2026-12-24",
     "actions": [
       {
@@ -814,7 +814,7 @@
   "SOL.AX": {
     "ticker": "SOL.AX",
     "company": "WASHINGTON H SOUL PATTINSON",
-    "price": 49.720001220703125,
+    "price": 49.540000915527344,
     "date": "2026-12-24",
     "actions": [
       {
@@ -843,7 +843,7 @@
   "BSL.AX": {
     "ticker": "BSL.AX",
     "company": "BLUESCOPE STEEL LTD",
-    "price": 35.290000915527344,
+    "price": 35.380001068115234,
     "date": "2026-12-24",
     "actions": [
       {
@@ -877,7 +877,7 @@
   "MPL.AX": {
     "ticker": "MPL.AX",
     "company": "MEDIBANK PRIVATE LTD",
-    "price": 5.40500020980835,
+    "price": 5.429999828338623,
     "date": "2026-12-24",
     "actions": [
       {
@@ -906,7 +906,7 @@
   "LYC.AX": {
     "ticker": "LYC.AX",
     "company": "LYNAS RARE EARTHS LTD",
-    "price": 16.0,
+    "price": 16.110000610351562,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 82659827.59992218
@@ -914,7 +914,7 @@
   "QAN.AX": {
     "ticker": "QAN.AX",
     "company": "QANTAS AIRWAYS LTD",
-    "price": 9.920000076293945,
+    "price": 9.880000114440918,
     "date": "2026-12-24",
     "actions": [
       {
@@ -943,7 +943,7 @@
   "GMD.AX": {
     "ticker": "GMD.AX",
     "company": "GENESIS MINERALS LTD",
-    "price": 7.820000171661377,
+    "price": 7.889999866485596,
     "date": "2026-12-24",
     "actions": [
       {
@@ -957,7 +957,7 @@
   "PME.AX": {
     "ticker": "PME.AX",
     "company": "PRO MEDICUS LTD",
-    "price": 267.30999755859375,
+    "price": 268.7300109863281,
     "date": "2026-12-24",
     "actions": [
       {
@@ -986,7 +986,7 @@
   "ASX.AX": {
     "ticker": "ASX.AX",
     "company": "ASX LTD",
-    "price": 73.25,
+    "price": 73.11000061035156,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1015,7 +1015,7 @@
   "APA.AX": {
     "ticker": "APA.AX",
     "company": "APA GROUP",
-    "price": 10.274999618530273,
+    "price": 10.130000114440918,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1044,7 +1044,7 @@
   "SIG.AX": {
     "ticker": "SIG.AX",
     "company": "SIGMA HEALTHCARE LTD",
-    "price": 2.75,
+    "price": 2.740000009536743,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1068,7 +1068,7 @@
   "XRO.AX": {
     "ticker": "XRO.AX",
     "company": "XERO LTD",
-    "price": 82.5999984741211,
+    "price": 82.37999725341797,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 89923875.04910278
@@ -1076,7 +1076,7 @@
   "TLC.AX": {
     "ticker": "TLC.AX",
     "company": "LOTTERY CORP LTD/THE",
-    "price": 5.59499979019165,
+    "price": 5.579999923706055,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1105,7 +1105,7 @@
   "WTC.AX": {
     "ticker": "WTC.AX",
     "company": "WISETECH GLOBAL LTD",
-    "price": 59.880001068115234,
+    "price": 60.029998779296875,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1134,7 +1134,7 @@
   "RHC.AX": {
     "ticker": "RHC.AX",
     "company": "RAMSAY HEALTH CARE LTD",
-    "price": 57.20000076293945,
+    "price": 57.08000183105469,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1163,7 +1163,7 @@
   "SHL.AX": {
     "ticker": "SHL.AX",
     "company": "SONIC HEALTHCARE LTD",
-    "price": 23.170000076293945,
+    "price": 23.309999465942383,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1192,7 +1192,7 @@
   "SGP.AX": {
     "ticker": "SGP.AX",
     "company": "STOCKLAND",
-    "price": 4.610000133514404,
+    "price": 4.579999923706055,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1221,7 +1221,7 @@
   "ORI.AX": {
     "ticker": "ORI.AX",
     "company": "ORICA LTD",
-    "price": 23.010000228881836,
+    "price": 23.09000015258789,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1250,7 +1250,7 @@
   "COH.AX": {
     "ticker": "COH.AX",
     "company": "COCHLEAR LTD",
-    "price": 164.01499938964844,
+    "price": 164.47000122070312,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1279,7 +1279,7 @@
   "CAR.AX": {
     "ticker": "CAR.AX",
     "company": "CAR GROUP LTD",
-    "price": 28.1200008392334,
+    "price": 28.489999771118164,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1308,7 +1308,7 @@
   "NXT.AX": {
     "ticker": "NXT.AX",
     "company": "NEXTDC LTD",
-    "price": 13.425000190734863,
+    "price": 13.3100004196167,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 50110046.863040924
@@ -1316,7 +1316,7 @@
   "GPT.AX": {
     "ticker": "GPT.AX",
     "company": "GPT GROUP",
-    "price": 4.945000171661377,
+    "price": 4.949999809265137,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1345,7 +1345,7 @@
   "TNE.AX": {
     "ticker": "TNE.AX",
     "company": "TECHNOLOGY ONE LTD",
-    "price": 31.860000610351562,
+    "price": 31.979999542236328,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1374,7 +1374,7 @@
   "VCX.AX": {
     "ticker": "VCX.AX",
     "company": "VICINITY CENTRES",
-    "price": 2.505000114440918,
+    "price": 2.5399999618530273,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1403,7 +1403,7 @@
   "CHC.AX": {
     "ticker": "CHC.AX",
     "company": "CHARTER HALL GROUP",
-    "price": 20.924999237060547,
+    "price": 21.139999389648438,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1432,7 +1432,7 @@
   "PLS.AX": {
     "ticker": "PLS.AX",
     "company": "PLS GROUP LTD",
-    "price": 2.825000047683716,
+    "price": 2.8399999141693115,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1446,7 +1446,7 @@
   "ALQ.AX": {
     "ticker": "ALQ.AX",
     "company": "ALS LTD",
-    "price": 16.940000534057617,
+    "price": 16.770000457763672,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1475,7 +1475,7 @@
   "CDA.AX": {
     "ticker": "CDA.AX",
     "company": "CODAN LTD",
-    "price": 71.18000030517578,
+    "price": 71.16999816894531,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1504,7 +1504,7 @@
   "PRU.AX": {
     "ticker": "PRU.AX",
     "company": "PERSEUS MINING LTD",
-    "price": 6.389999866485596,
+    "price": 6.46999979019165,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1538,7 +1538,7 @@
   "SFR.AX": {
     "ticker": "SFR.AX",
     "company": "SANDFIRE RESOURCES LTD",
-    "price": 18.979999542236328,
+    "price": 19.15999984741211,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1552,7 +1552,7 @@
   "SGH.AX": {
     "ticker": "SGH.AX",
     "company": "SGH LTD",
-    "price": 41.974998474121094,
+    "price": 41.939998626708984,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1581,7 +1581,7 @@
   "ALD.AX": {
     "ticker": "ALD.AX",
     "company": "AMPOL LTD",
-    "price": 33.900001525878906,
+    "price": 33.77000045776367,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1610,7 +1610,7 @@
   "REA.AX": {
     "ticker": "REA.AX",
     "company": "REA GROUP LTD",
-    "price": 161.19000244140625,
+    "price": 162.1300048828125,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1639,7 +1639,7 @@
   "MGR.AX": {
     "ticker": "MGR.AX",
     "company": "MIRVAC GROUP",
-    "price": 2.0,
+    "price": 1.9900000095367432,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1668,7 +1668,7 @@
   "JBH.AX": {
     "ticker": "JBH.AX",
     "company": "JB HI-FI LTD",
-    "price": 73.16999816894531,
+    "price": 73.19999694824219,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1697,7 +1697,7 @@
   "MIN.AX": {
     "ticker": "MIN.AX",
     "company": "MINERAL RESOURCES LTD",
-    "price": 44.20000076293945,
+    "price": 44.43000030517578,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1740,7 +1740,7 @@
   "CWY.AX": {
     "ticker": "CWY.AX",
     "company": "CLEANAWAY WASTE MANAGEMENT L",
-    "price": 3.0350000858306885,
+    "price": 3.0399999618530273,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1769,7 +1769,7 @@
   "DXS.AX": {
     "ticker": "DXS.AX",
     "company": "DEXUS/AU",
-    "price": 6.545000076293945,
+    "price": 6.579999923706055,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1798,7 +1798,7 @@
   "AZJ.AX": {
     "ticker": "AZJ.AX",
     "company": "AURIZON HOLDINGS LTD",
-    "price": 3.9200000762939453,
+    "price": 3.9000000953674316,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1827,7 +1827,7 @@
   "WHC.AX": {
     "ticker": "WHC.AX",
     "company": "WHITEHAVEN COAL LTD",
-    "price": 8.595000267028809,
+    "price": 8.579999923706055,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1856,7 +1856,7 @@
   "CGF.AX": {
     "ticker": "CGF.AX",
     "company": "CHALLENGER LTD",
-    "price": 11.760000228881836,
+    "price": 11.789999961853027,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1885,7 +1885,7 @@
   "CMM.AX": {
     "ticker": "CMM.AX",
     "company": "CAPRICORN METALS LTD",
-    "price": 15.739999771118164,
+    "price": 15.9399995803833,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1904,7 +1904,7 @@
   "ANN.AX": {
     "ticker": "ANN.AX",
     "company": "ANSELL LTD",
-    "price": 46.84000015258789,
+    "price": 47.0,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1933,7 +1933,7 @@
   "BEN.AX": {
     "ticker": "BEN.AX",
     "company": "BENDIGO AND ADELAIDE BANK",
-    "price": 10.34000015258789,
+    "price": 10.329999923706055,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1962,7 +1962,7 @@
   "HUB.AX": {
     "ticker": "HUB.AX",
     "company": "HUB24 LTD",
-    "price": 71.4800033569336,
+    "price": 72.02999877929688,
     "date": "2026-12-24",
     "actions": [
       {
@@ -1991,7 +1991,7 @@
   "GGP.AX": {
     "ticker": "GGP.AX",
     "company": "GREATLAND RESOURCES LTD",
-    "price": 11.28499984741211,
+    "price": 11.40999984741211,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 24769706.890939236
@@ -1999,7 +1999,7 @@
   "AGL.AX": {
     "ticker": "AGL.AX",
     "company": "AGL ENERGY LTD",
-    "price": 9.359999656677246,
+    "price": 9.390000343322754,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2028,7 +2028,7 @@
   "WGX.AX": {
     "ticker": "WGX.AX",
     "company": "WESTGOLD RESOURCES LTD",
-    "price": 6.070000171661377,
+    "price": 6.139999866485596,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2047,7 +2047,7 @@
   "DNL.AX": {
     "ticker": "DNL.AX",
     "company": "DYNO NOBEL LTD",
-    "price": 3.440000057220459,
+    "price": 3.4200000762939453,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2076,7 +2076,7 @@
   "AMP.AX": {
     "ticker": "AMP.AX",
     "company": "AMP LTD",
-    "price": 2.184999942779541,
+    "price": 2.180000066757202,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2105,7 +2105,7 @@
   "DOW.AX": {
     "ticker": "DOW.AX",
     "company": "DOWNER EDI LTD",
-    "price": 8.220000267028809,
+    "price": 8.260000228881836,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2134,7 +2134,7 @@
   "WOR.AX": {
     "ticker": "WOR.AX",
     "company": "WORLEY LTD",
-    "price": 10.960000038146973,
+    "price": 10.979999542236328,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2163,7 +2163,7 @@
   "EDV.AX": {
     "ticker": "EDV.AX",
     "company": "ENDEAVOUR GROUP LTD/AUSTRALI",
-    "price": 3.2049999237060547,
+    "price": 3.180000066757202,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2192,7 +2192,7 @@
   "TWE.AX": {
     "ticker": "TWE.AX",
     "company": "TREASURY WINE ESTATES LTD",
-    "price": 6.775000095367432,
+    "price": 6.75,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2211,7 +2211,7 @@
   "RRL.AX": {
     "ticker": "RRL.AX",
     "company": "REGIS RESOURCES LTD",
-    "price": 6.78000020980835,
+    "price": 6.739999771118164,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2235,7 +2235,7 @@
   "BOQ.AX": {
     "ticker": "BOQ.AX",
     "company": "BANK OF QUEENSLAND LTD",
-    "price": 7.070000171661377,
+    "price": 7.039999961853027,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2269,7 +2269,7 @@
   "SEK.AX": {
     "ticker": "SEK.AX",
     "company": "SEEK LTD",
-    "price": 13.664999961853027,
+    "price": 13.720000267028809,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2298,7 +2298,7 @@
   "A2M.AX": {
     "ticker": "A2M.AX",
     "company": "A2 MILK CO LTD",
-    "price": 5.949999809265137,
+    "price": 5.940000057220459,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2332,7 +2332,7 @@
   "VNT.AX": {
     "ticker": "VNT.AX",
     "company": "VENTIA SERVICES GROUP PTY LT",
-    "price": 5.315000057220459,
+    "price": 5.309999942779541,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2361,7 +2361,7 @@
   "REH.AX": {
     "ticker": "REH.AX",
     "company": "REECE LTD",
-    "price": 17.280000686645508,
+    "price": 16.940000534057617,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2390,7 +2390,7 @@
   "AUB.AX": {
     "ticker": "AUB.AX",
     "company": "AUB GROUP LTD",
-    "price": 33.029998779296875,
+    "price": 33.33000183105469,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2419,7 +2419,7 @@
   "EMR.AX": {
     "ticker": "EMR.AX",
     "company": "EMERALD RESOURCES NL",
-    "price": 7.260000228881836,
+    "price": 7.329999923706055,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 12973290.027549505
@@ -2427,7 +2427,7 @@
   "MP1.AX": {
     "ticker": "MP1.AX",
     "company": "MEGAPORT LTD",
-    "price": 16.1299991607666,
+    "price": 16.280000686645508,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 33291543.436686516
@@ -2435,7 +2435,7 @@
   "PDN.AX": {
     "ticker": "PDN.AX",
     "company": "PALADIN ENERGY LTD",
-    "price": 7.184999942779541,
+    "price": 7.25,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 31941715.58536029
@@ -2443,7 +2443,7 @@
   "PDI.AX": {
     "ticker": "PDI.AX",
     "company": "PREDICTIVE DISCOVERY LTD",
-    "price": 4.994999885559082,
+    "price": 5.050000190734863,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2457,7 +2457,7 @@
   "TLX.AX": {
     "ticker": "TLX.AX",
     "company": "TELIX PHARMACEUTICALS LTD",
-    "price": 13.154999732971191,
+    "price": 13.199999809265137,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 17596132.818934917
@@ -2465,7 +2465,7 @@
   "NHF.AX": {
     "ticker": "NHF.AX",
     "company": "NIB HOLDINGS LTD",
-    "price": 7.170000076293945,
+    "price": 7.210000038146973,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2494,7 +2494,7 @@
   "IGO.AX": {
     "ticker": "IGO.AX",
     "company": "IGO LTD",
-    "price": 5.224999904632568,
+    "price": 5.199999809265137,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2508,7 +2508,7 @@
   "MND.AX": {
     "ticker": "MND.AX",
     "company": "MONADELPHOUS GROUP LTD",
-    "price": 34.369998931884766,
+    "price": 34.45000076293945,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2537,7 +2537,7 @@
   "SGM.AX": {
     "ticker": "SGM.AX",
     "company": "SIMS LTD",
-    "price": 20.059999465942383,
+    "price": 20.1200008392334,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2566,7 +2566,7 @@
   "CNU.AX": {
     "ticker": "CNU.AX",
     "company": "CHORUS LTD",
-    "price": 7.71999979019165,
+    "price": 7.710000038146973,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2595,7 +2595,7 @@
   "MTS.AX": {
     "ticker": "MTS.AX",
     "company": "METCASH LTD",
-    "price": 2.9149999618530273,
+    "price": 2.9100000858306885,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2624,7 +2624,7 @@
   "NWH.AX": {
     "ticker": "NWH.AX",
     "company": "NRW HOLDINGS LTD",
-    "price": 7.485000133514404,
+    "price": 7.480000019073486,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2653,7 +2653,7 @@
   "DBI.AX": {
     "ticker": "DBI.AX",
     "company": "DALRYMPLE BAY INFRASTRUCTURE",
-    "price": 5.730000019073486,
+    "price": 5.75,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2702,7 +2702,7 @@
   "NHC.AX": {
     "ticker": "NHC.AX",
     "company": "NEW HOPE CORP LTD",
-    "price": 5.755000114440918,
+    "price": 5.78000020980835,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2731,7 +2731,7 @@
   "TPG.AX": {
     "ticker": "TPG.AX",
     "company": "TPG TELECOM LTD",
-    "price": 4.364999771118164,
+    "price": 4.360000133514404,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2760,7 +2760,7 @@
   "RGN.AX": {
     "ticker": "RGN.AX",
     "company": "REGION GROUP",
-    "price": 2.484999895095825,
+    "price": 2.490000009536743,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2789,7 +2789,7 @@
   "BRG.AX": {
     "ticker": "BRG.AX",
     "company": "BREVILLE GROUP LTD",
-    "price": 30.459999084472656,
+    "price": 30.420000076293945,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2818,7 +2818,7 @@
   "ZIP.AX": {
     "ticker": "ZIP.AX",
     "company": "ZIP CO LTD",
-    "price": 10.920000076293945,
+    "price": 11.039999961853027,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2832,7 +2832,7 @@
   "DTL.AX": {
     "ticker": "DTL.AX",
     "company": "DATA#3 LTD",
-    "price": 18.170000076293945,
+    "price": 18.399999618530273,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2861,7 +2861,7 @@
   "CLW.AX": {
     "ticker": "CLW.AX",
     "company": "CHARTER HALL LONG WALE REIT",
-    "price": 3.7850000858306885,
+    "price": 3.799999952316284,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2910,7 +2910,7 @@
   "APE.AX": {
     "ticker": "APE.AX",
     "company": "EAGERS AUTOMOTIVE LTD",
-    "price": 15.739999771118164,
+    "price": 15.680000305175781,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2939,7 +2939,7 @@
   "ILU.AX": {
     "ticker": "ILU.AX",
     "company": "ILUKA RESOURCES LTD",
-    "price": 6.335000038146973,
+    "price": 6.380000114440918,
     "date": "2026-12-24",
     "actions": [
       {
@@ -2968,7 +2968,7 @@
   "RSG.AX": {
     "ticker": "RSG.AX",
     "company": "RESOLUTE MINING LTD",
-    "price": 1.2450000047683716,
+    "price": 1.2599999904632568,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 7687630.505667388
@@ -3005,7 +3005,7 @@
   "CQR.AX": {
     "ticker": "CQR.AX",
     "company": "CHARTER HALL RETAIL REIT",
-    "price": 4.21999979019165,
+    "price": 4.260000228881836,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3049,7 +3049,7 @@
   "YAL.AX": {
     "ticker": "YAL.AX",
     "company": "YANCOAL AUSTRALIA LTD",
-    "price": 6.46999979019165,
+    "price": 6.409999847412109,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3107,7 +3107,7 @@
   "NEU.AX": {
     "ticker": "NEU.AX",
     "company": "NEUREN PHARMACEUTICALS LTD",
-    "price": 22.360000610351562,
+    "price": 22.3700008392334,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3121,7 +3121,7 @@
   "HDN.AX": {
     "ticker": "HDN.AX",
     "company": "HOMECO DAILY NEEDS REIT",
-    "price": 1.2949999570846558,
+    "price": 1.2999999523162842,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3170,7 +3170,7 @@
   "HVN.AX": {
     "ticker": "HVN.AX",
     "company": "HARVEY NORMAN HOLDINGS LTD",
-    "price": 3.9600000381469727,
+    "price": 3.9700000286102295,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3199,7 +3199,7 @@
   "ORA.AX": {
     "ticker": "ORA.AX",
     "company": "ORORA LTD",
-    "price": 1.6670000553131104,
+    "price": 1.6749999523162842,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3228,7 +3228,7 @@
   "OBM.AX": {
     "ticker": "OBM.AX",
     "company": "ORA BANDA MINING LTD",
-    "price": 1.4900000095367432,
+    "price": 1.5,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 10843319.342054486
@@ -3236,7 +3236,7 @@
   "NWL.AX": {
     "ticker": "NWL.AX",
     "company": "NETWEALTH GROUP LTD",
-    "price": 16.760000228881836,
+    "price": 16.93000030517578,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3265,7 +3265,7 @@
   "PNI.AX": {
     "ticker": "PNI.AX",
     "company": "PINNACLE INVESTMENT MANAGEME",
-    "price": 13.890000343322754,
+    "price": 13.960000038146973,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3294,7 +3294,7 @@
   "BGL.AX": {
     "ticker": "BGL.AX",
     "company": "BELLEVUE GOLD LTD",
-    "price": 1.5269999504089355,
+    "price": 1.5499999523162842,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 14878558.245202303
@@ -3302,7 +3302,7 @@
   "PPT.AX": {
     "ticker": "PPT.AX",
     "company": "PERPETUAL LTD",
-    "price": 17.899999618530273,
+    "price": 18.200000762939453,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3331,7 +3331,7 @@
   "SRG.AX": {
     "ticker": "SRG.AX",
     "company": "SRG GLOBAL LTD",
-    "price": 3.615000009536743,
+    "price": 3.5999999046325684,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3360,7 +3360,7 @@
   "EVT.AX": {
     "ticker": "EVT.AX",
     "company": "EVT LTD",
-    "price": 14.90999984741211,
+    "price": 14.930000305175781,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3389,7 +3389,7 @@
   "BGA.AX": {
     "ticker": "BGA.AX",
     "company": "BEGA CHEESE LTD",
-    "price": 6.809999942779541,
+    "price": 6.829999923706055,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3418,7 +3418,7 @@
   "IMD.AX": {
     "ticker": "IMD.AX",
     "company": "IMDEX LTD",
-    "price": 3.825000047683716,
+    "price": 3.8299999237060547,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3447,7 +3447,7 @@
   "LOV.AX": {
     "ticker": "LOV.AX",
     "company": "LOVISA HOLDINGS LTD",
-    "price": 28.149999618530273,
+    "price": 28.18000030517578,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3476,7 +3476,7 @@
   "INA.AX": {
     "ticker": "INA.AX",
     "company": "INGENIA COMMUNITIES GROUP",
-    "price": 3.634999990463257,
+    "price": 3.6700000762939453,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3505,7 +3505,7 @@
   "ALX.AX": {
     "ticker": "ALX.AX",
     "company": "ATLAS ARTERIA",
-    "price": 4.079999923706055,
+    "price": 4.070000171661377,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3534,7 +3534,7 @@
   "DDR.AX": {
     "ticker": "DDR.AX",
     "company": "DICKER DATA LTD",
-    "price": 15.470000267028809,
+    "price": 15.600000381469727,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3583,7 +3583,7 @@
   "GYG.AX": {
     "ticker": "GYG.AX",
     "company": "GUZMAN Y GOMEZ LTD",
-    "price": 26.700000762939453,
+    "price": 26.56999969482422,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3607,7 +3607,7 @@
   "SUL.AX": {
     "ticker": "SUL.AX",
     "company": "SUPER RETAIL GROUP LTD",
-    "price": 12.84000015258789,
+    "price": 12.75,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3636,7 +3636,7 @@
   "CIP.AX": {
     "ticker": "CIP.AX",
     "company": "CENTURIA INDUSTRIAL REIT",
-    "price": 3.005000114440918,
+    "price": 3.0299999713897705,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3685,7 +3685,7 @@
   "FLT.AX": {
     "ticker": "FLT.AX",
     "company": "FLIGHT CENTRE TRAVEL GROUP L",
-    "price": 11.140000343322754,
+    "price": 11.100000381469727,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3714,7 +3714,7 @@
   "PRN.AX": {
     "ticker": "PRN.AX",
     "company": "PERENTI LTD",
-    "price": 2.005000114440918,
+    "price": 2.0,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3743,7 +3743,7 @@
   "WPR.AX": {
     "ticker": "WPR.AX",
     "company": "WAYPOINT REIT",
-    "price": 2.365000009536743,
+    "price": 2.359999895095825,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3792,7 +3792,7 @@
   "MI6.AX": {
     "ticker": "MI6.AX",
     "company": "MINERALS 260 LTD",
-    "price": 0.800000011920929,
+    "price": 0.8199999928474426,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 5875634.701190472
@@ -3800,7 +3800,7 @@
   "SIQ.AX": {
     "ticker": "SIQ.AX",
     "company": "SMARTGROUP CORP LTD",
-    "price": 12.5,
+    "price": 12.520000457763672,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3829,7 +3829,7 @@
   "BJY.AX": {
     "ticker": "BJY.AX",
     "company": "BARRENJOEY GROUP LTD",
-    "price": 8.744999885559082,
+    "price": 8.800000190734863,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 5826317.616631508
@@ -3837,7 +3837,7 @@
   "DRR.AX": {
     "ticker": "DRR.AX",
     "company": "DETERRA ROYALTIES LTD",
-    "price": 3.809999942779541,
+    "price": 3.8299999237060547,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3866,7 +3866,7 @@
   "ALK.AX": {
     "ticker": "ALK.AX",
     "company": "ALKANE RESOURCES LTD",
-    "price": 1.7450000047683716,
+    "price": 1.7699999809265137,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3880,7 +3880,7 @@
   "SRL.AX": {
     "ticker": "SRL.AX",
     "company": "SUNRISE ENERGY METALS LTD",
-    "price": 16.31999969482422,
+    "price": 16.530000686645508,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 17485714.983624935
@@ -3888,7 +3888,7 @@
   "TAH.AX": {
     "ticker": "TAH.AX",
     "company": "TABCORP HOLDINGS LTD",
-    "price": 0.7599999904632568,
+    "price": 0.7649999856948853,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3917,7 +3917,7 @@
   "EOS.AX": {
     "ticker": "EOS.AX",
     "company": "ELECTRO OPTIC SYSTEMS HOLDIN",
-    "price": 7.510000228881836,
+    "price": 7.519999980926514,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 23719652.20868969
@@ -3925,7 +3925,7 @@
   "ELD.AX": {
     "ticker": "ELD.AX",
     "company": "ELDERS LTD",
-    "price": 7.005000114440918,
+    "price": 6.96999979019165,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3954,7 +3954,7 @@
   "ASB.AX": {
     "ticker": "ASB.AX",
     "company": "AUSTAL LTD",
-    "price": 4.559999942779541,
+    "price": 4.590000152587891,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 5139339.00406456
@@ -3962,7 +3962,7 @@
   "BPT.AX": {
     "ticker": "BPT.AX",
     "company": "BEACH ENERGY LTD",
-    "price": 0.9470000267028809,
+    "price": 0.9399999976158142,
     "date": "2026-12-24",
     "actions": [
       {
@@ -3991,7 +3991,7 @@
   "DMP.AX": {
     "ticker": "DMP.AX",
     "company": "DOMINO'S PIZZA ENTERPRISES L",
-    "price": 24.010000228881836,
+    "price": 24.040000915527344,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4020,7 +4020,7 @@
   "ARF.AX": {
     "ticker": "ARF.AX",
     "company": "ARENA REIT",
-    "price": 3.1500000953674316,
+    "price": 3.140000104904175,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4069,7 +4069,7 @@
   "ARB.AX": {
     "ticker": "ARB.AX",
     "company": "ARB CORP LTD",
-    "price": 18.739999771118164,
+    "price": 18.93000030517578,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4103,7 +4103,7 @@
   "NIC.AX": {
     "ticker": "NIC.AX",
     "company": "NICKEL INDUSTRIES LTD",
-    "price": 0.5569999814033508,
+    "price": 0.5699999928474426,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4117,7 +4117,7 @@
   "PNR.AX": {
     "ticker": "PNR.AX",
     "company": "PANTORO GOLD LTD",
-    "price": 3.890000104904175,
+    "price": 3.9200000762939453,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4131,7 +4131,7 @@
   "DRO.AX": {
     "ticker": "DRO.AX",
     "company": "DRONESHIELD LTD",
-    "price": 1.5369999408721924,
+    "price": 1.534999966621399,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 12462932.407883644
@@ -4139,7 +4139,7 @@
   "MSB.AX": {
     "ticker": "MSB.AX",
     "company": "MESOBLAST LTD",
-    "price": 1.725000023841858,
+    "price": 1.7300000190734863,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 3831867.1084572673
@@ -4147,7 +4147,7 @@
   "BVS.AX": {
     "ticker": "BVS.AX",
     "company": "BRAVURA SOLUTIONS LTD",
-    "price": 4.085000038146973,
+    "price": 4.070000171661377,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4176,7 +4176,7 @@
   "HLI.AX": {
     "ticker": "HLI.AX",
     "company": "HELIA GROUP LTD",
-    "price": 4.784999847412109,
+    "price": 4.800000190734863,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4205,7 +4205,7 @@
   "MLX.AX": {
     "ticker": "MLX.AX",
     "company": "METALS X LTD",
-    "price": 1.6269999742507935,
+    "price": 1.6299999952316284,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 2964547.700807035
@@ -4213,7 +4213,7 @@
   "FFM.AX": {
     "ticker": "FFM.AX",
     "company": "FIREFLY METALS LTD",
-    "price": 1.4270000457763672,
+    "price": 1.4500000476837158,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 5438489.556299329
@@ -4221,7 +4221,7 @@
   "GNC.AX": {
     "ticker": "GNC.AX",
     "company": "GRAINCORP LTD-A",
-    "price": 6.175000190734863,
+    "price": 6.150000095367432,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4250,7 +4250,7 @@
   "LTR.AX": {
     "ticker": "LTR.AX",
     "company": "LIONTOWN LTD",
-    "price": 0.6119999885559082,
+    "price": 0.6200000047683716,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 18559364.99719441
@@ -4258,7 +4258,7 @@
   "SSM.AX": {
     "ticker": "SSM.AX",
     "company": "SERVICE STREAM LTD",
-    "price": 2.134999990463257,
+    "price": 2.119999885559082,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4287,7 +4287,7 @@
   "CNI.AX": {
     "ticker": "CNI.AX",
     "company": "CENTURIA CAPITAL GROUP",
-    "price": 1.2200000286102295,
+    "price": 1.215000033378601,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4316,7 +4316,7 @@
   "NUF.AX": {
     "ticker": "NUF.AX",
     "company": "NUFARM LTD",
-    "price": 3.0250000953674316,
+    "price": 3.009999990463257,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 3267816.9374622107
@@ -4324,7 +4324,7 @@
   "IRE.AX": {
     "ticker": "IRE.AX",
     "company": "IRESS LTD",
-    "price": 6.195000171661377,
+    "price": 6.260000228881836,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4353,7 +4353,7 @@
   "PWH.AX": {
     "ticker": "PWH.AX",
     "company": "PWR HOLDINGS LTD",
-    "price": 13.5600004196167,
+    "price": 13.699999809265137,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4382,7 +4382,7 @@
   "PMV.AX": {
     "ticker": "PMV.AX",
     "company": "PREMIER INVESTMENTS LTD",
-    "price": 11.260000228881836,
+    "price": 11.270000457763672,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4406,7 +4406,7 @@
   "MAH.AX": {
     "ticker": "MAH.AX",
     "company": "MACMAHON HOLDINGS LTD",
-    "price": 0.9120000004768372,
+    "price": 0.9200000166893005,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4435,7 +4435,7 @@
   "TEA.AX": {
     "ticker": "TEA.AX",
     "company": "TASMEA LTD",
-    "price": 9.574999809265137,
+    "price": 9.550000190734863,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4474,7 +4474,7 @@
   "4DX.AX": {
     "ticker": "4DX.AX",
     "company": "4DMEDICAL LTD",
-    "price": 2.130000114440918,
+    "price": 2.140000104904175,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 7036353.615481377
@@ -4482,7 +4482,7 @@
   "GNG.AX": {
     "ticker": "GNG.AX",
     "company": "GR ENGINEERING SERVICES LTD",
-    "price": 8.619999885559082,
+    "price": 8.600000381469727,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4511,7 +4511,7 @@
   "EQR.AX": {
     "ticker": "EQR.AX",
     "company": "EQ RESOURCES LTD",
-    "price": 0.3070000112056732,
+    "price": 0.3050000071525574,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 7940580.20395495
@@ -4519,7 +4519,7 @@
   "MMS.AX": {
     "ticker": "MMS.AX",
     "company": "MCMILLAN SHAKESPEARE LTD",
-    "price": 17.799999237060547,
+    "price": 17.850000381469727,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4548,7 +4548,7 @@
   "NCK.AX": {
     "ticker": "NCK.AX",
     "company": "NICK SCALI LTD",
-    "price": 12.859999656677246,
+    "price": 12.920000076293945,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4577,7 +4577,7 @@
   "LLC.AX": {
     "ticker": "LLC.AX",
     "company": "LENDLEASE GROUP",
-    "price": 1.8350000381469727,
+    "price": 1.809999942779541,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4606,7 +4606,7 @@
   "GNP.AX": {
     "ticker": "GNP.AX",
     "company": "GENUSPLUS GROUP LTD",
-    "price": 10.949999809265137,
+    "price": 10.869999885559082,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4630,7 +4630,7 @@
   "KAR.AX": {
     "ticker": "KAR.AX",
     "company": "KAROON ENERGY LTD",
-    "price": 1.475000023841858,
+    "price": 1.4600000381469727,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4659,7 +4659,7 @@
   "CBO.AX": {
     "ticker": "CBO.AX",
     "company": "COBRAM ESTATE OLIVES LTD",
-    "price": 2.9700000286102295,
+    "price": 2.9800000190734863,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4678,7 +4678,7 @@
   "CCP.AX": {
     "ticker": "CCP.AX",
     "company": "CREDIT CORP GROUP LTD",
-    "price": 15.8100004196167,
+    "price": 15.859999656677246,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4707,7 +4707,7 @@
   "SLC.AX": {
     "ticker": "SLC.AX",
     "company": "SUPERLOOP LTD",
-    "price": 2.25,
+    "price": 2.259999990463257,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 5338823.178716898
@@ -4715,7 +4715,7 @@
   "SXE.AX": {
     "ticker": "SXE.AX",
     "company": "SOUTHERN CROSS ELECTRICAL",
-    "price": 4.420000076293945,
+    "price": 4.440000057220459,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4744,7 +4744,7 @@
   "REG.AX": {
     "ticker": "REG.AX",
     "company": "REGIS HEALTHCARE LTD",
-    "price": 5.315000057220459,
+    "price": 5.300000190734863,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4773,7 +4773,7 @@
   "DGT.AX": {
     "ticker": "DGT.AX",
     "company": "DIGICO INFRASTRUCTURE REIT",
-    "price": 2.505000114440918,
+    "price": 2.5399999618530273,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4821,7 +4821,7 @@
   "WEB.AX": {
     "ticker": "WEB.AX",
     "company": "WEB TRAVEL GROUP LTD",
-    "price": 2.875,
+    "price": 2.859999895095825,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 6069629.94100368
@@ -4829,7 +4829,7 @@
   "CYL.AX": {
     "ticker": "CYL.AX",
     "company": "CATALYST METALS LTD",
-    "price": 4.920000076293945,
+    "price": 4.980000019073486,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 6302067.668609381
@@ -4837,7 +4837,7 @@
   "KCN.AX": {
     "ticker": "KCN.AX",
     "company": "KINGSGATE CONSOLIDATED LTD",
-    "price": 4.25,
+    "price": 4.28000020980835,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4856,7 +4856,7 @@
   "ABB.AX": {
     "ticker": "ABB.AX",
     "company": "AUSSIE BROADBAND LTD",
-    "price": 4.599999904632568,
+    "price": 4.610000133514404,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4885,7 +4885,7 @@
   "PXA.AX": {
     "ticker": "PXA.AX",
     "company": "PEXA GROUP LTD",
-    "price": 7.114999771118164,
+    "price": 7.139999866485596,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 4313016.829948664
@@ -4922,7 +4922,7 @@
   "MAQ.AX": {
     "ticker": "MAQ.AX",
     "company": "MACQUARIE TECHNOLOGY GROUP L",
-    "price": 77.1449966430664,
+    "price": 77.02999877929688,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 3401450.2274627686
@@ -4930,7 +4930,7 @@
   "IEL.AX": {
     "ticker": "IEL.AX",
     "company": "IDP EDUCATION LTD",
-    "price": 2.6549999713897705,
+    "price": 2.680000066757202,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4959,7 +4959,7 @@
   "GDG.AX": {
     "ticker": "GDG.AX",
     "company": "GENERATION DEVELOPMENT GROUP",
-    "price": 2.5899999141693115,
+    "price": 2.5999999046325684,
     "date": "2026-12-24",
     "actions": [
       {
@@ -4988,7 +4988,7 @@
   "CIA.AX": {
     "ticker": "CIA.AX",
     "company": "CHAMPION IRON LTD",
-    "price": 1.8049999475479126,
+    "price": 1.8200000524520874,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5012,7 +5012,7 @@
   "PYC.AX": {
     "ticker": "PYC.AX",
     "company": "PYC THERAPEUTICS LTD",
-    "price": 1.5149999856948853,
+    "price": 1.524999976158142,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 6592893.175862908
@@ -5020,7 +5020,7 @@
   "SHV.AX": {
     "ticker": "SHV.AX",
     "company": "SELECT HARVESTS LTD",
-    "price": 4.960000038146973,
+    "price": 4.929999828338623,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5039,7 +5039,7 @@
   "SMR.AX": {
     "ticker": "SMR.AX",
     "company": "STANMORE RESOURCES LTD",
-    "price": 3.0450000762939453,
+    "price": 3.059999942779541,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5063,7 +5063,7 @@
   "BMN.AX": {
     "ticker": "BMN.AX",
     "company": "BANNERMAN ENERGY LTD",
-    "price": 3.9700000286102295,
+    "price": 4.010000228881836,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 4013644.056625366
@@ -5071,7 +5071,7 @@
   "MYS.AX": {
     "ticker": "MYS.AX",
     "company": "MYSTATE LTD",
-    "price": 4.900000095367432,
+    "price": 4.889999866485596,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5100,7 +5100,7 @@
   "L1G.AX": {
     "ticker": "L1G.AX",
     "company": "L1 GROUP LTD",
-    "price": 1.1299999952316284,
+    "price": 1.1399999856948853,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5119,7 +5119,7 @@
   "CAT.AX": {
     "ticker": "CAT.AX",
     "company": "CATAPULT SPORTS LTD",
-    "price": 2.8499999046325684,
+    "price": 2.880000114440918,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 2817179.9115948677
@@ -5127,7 +5127,7 @@
   "JDO.AX": {
     "ticker": "JDO.AX",
     "company": "JUDO CAPITAL HOLDINGS LTD",
-    "price": 0.8220000267028809,
+    "price": 0.824999988079071,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 4804437.557758093
@@ -5135,7 +5135,7 @@
   "APZ.AX": {
     "ticker": "APZ.AX",
     "company": "ASPEN GROUP",
-    "price": 4.420000076293945,
+    "price": 4.480000019073486,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5164,7 +5164,7 @@
   "KLS.AX": {
     "ticker": "KLS.AX",
     "company": "KELSIAN GROUP LTD",
-    "price": 4.114999771118164,
+    "price": 4.119999885559082,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5193,7 +5193,7 @@
   "DYL.AX": {
     "ticker": "DYL.AX",
     "company": "DEEP YELLOW LTD",
-    "price": 0.7549999952316284,
+    "price": 0.7699999809265137,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 6089426.460603386
@@ -5201,7 +5201,7 @@
   "NAN.AX": {
     "ticker": "NAN.AX",
     "company": "NANOSONICS LTD",
-    "price": 3.130000114440918,
+    "price": 3.119999885559082,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 1847449.2202341557
@@ -5209,7 +5209,7 @@
   "ING.AX": {
     "ticker": "ING.AX",
     "company": "INGHAMS GROUP LTD",
-    "price": 1.972000002861023,
+    "price": 1.9600000381469727,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5238,7 +5238,7 @@
   "IDX.AX": {
     "ticker": "IDX.AX",
     "company": "INTEGRAL DIAGNOSTICS LTD",
-    "price": 1.871999979019165,
+    "price": 1.8700000047683716,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5267,7 +5267,7 @@
   "SDR.AX": {
     "ticker": "SDR.AX",
     "company": "SITEMINDER LTD",
-    "price": 3.065000057220459,
+    "price": 3.109999895095825,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 3627220.180965066
@@ -5275,7 +5275,7 @@
   "SLX.AX": {
     "ticker": "SLX.AX",
     "company": "SILEX SYSTEMS LTD",
-    "price": 3.1600000858306885,
+    "price": 3.190000057220459,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 5114137.504961491
@@ -5312,7 +5312,7 @@
   "FPR.AX": {
     "ticker": "FPR.AX",
     "company": "FLEETPARTNERS GROUP LTD",
-    "price": 5.014999866485596,
+    "price": 5.010000228881836,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5331,7 +5331,7 @@
   "IPH.AX": {
     "ticker": "IPH.AX",
     "company": "IPH LTD",
-    "price": 3.619999885559082,
+    "price": 3.6500000953674316,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5360,7 +5360,7 @@
   "CKF.AX": {
     "ticker": "CKF.AX",
     "company": "COLLINS FOODS LTD",
-    "price": 7.820000171661377,
+    "price": 7.800000190734863,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5418,7 +5418,7 @@
   "SBM.AX": {
     "ticker": "SBM.AX",
     "company": "ST BARBARA LTD",
-    "price": 0.7770000100135803,
+    "price": 0.7850000262260437,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5432,7 +5432,7 @@
   "SNL.AX": {
     "ticker": "SNL.AX",
     "company": "SUPPLY NETWORK LTD",
-    "price": 34.709999084472656,
+    "price": 34.70000076293945,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5510,7 +5510,7 @@
   "DXI.AX": {
     "ticker": "DXI.AX",
     "company": "DEXUS INDUSTRIA REIT",
-    "price": 2.5899999141693115,
+    "price": 2.609999895095825,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5559,7 +5559,7 @@
   "CXO.AX": {
     "ticker": "CXO.AX",
     "company": "CORE LITHIUM LTD",
-    "price": 0.25699999928474426,
+    "price": 0.25999999046325684,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 4901674.2093387395
@@ -5567,7 +5567,7 @@
   "RIC.AX": {
     "ticker": "RIC.AX",
     "company": "RIDLEY CORP LTD",
-    "price": 2.619999885559082,
+    "price": 2.5999999046325684,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5625,7 +5625,7 @@
   "CMW.AX": {
     "ticker": "CMW.AX",
     "company": "CROMWELL PROPERTY GROUP",
-    "price": 2.0299999713897705,
+    "price": 2.049999952316284,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5679,7 +5679,7 @@
   "CQE.AX": {
     "ticker": "CQE.AX",
     "company": "CHARTER HALL SOCIAL INFRASTR",
-    "price": 2.7249999046325684,
+    "price": 2.740000009536743,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5728,7 +5728,7 @@
   "AOV.AX": {
     "ticker": "AOV.AX",
     "company": "AMOTIV LTD",
-    "price": 5.670000076293945,
+    "price": 5.710000038146973,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5757,7 +5757,7 @@
   "C79.AX": {
     "ticker": "C79.AX",
     "company": "CHRYSOS CORP LTD",
-    "price": 7.764999866485596,
+    "price": 7.880000114440918,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 2011857.1802732944
@@ -5765,7 +5765,7 @@
   "HMC.AX": {
     "ticker": "HMC.AX",
     "company": "HMC CAPITAL LTD",
-    "price": 3.5199999809265137,
+    "price": 3.5299999713897705,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5794,7 +5794,7 @@
   "CU6.AX": {
     "ticker": "CU6.AX",
     "company": "CLARITY PHARMACEUTICALS LTD",
-    "price": 2.0850000381469727,
+    "price": 2.0999999046325684,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 5011619.193233669
@@ -5802,7 +5802,7 @@
   "VSL.AX": {
     "ticker": "VSL.AX",
     "company": "VULCAN STEEL LTD",
-    "price": 5.690000057220459,
+    "price": 5.510000228881836,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5831,7 +5831,7 @@
   "GOZ.AX": {
     "ticker": "GOZ.AX",
     "company": "GROWTHPOINT PROPERTIES AUSTR",
-    "price": 2.244999885559082,
+    "price": 2.259999990463257,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5860,7 +5860,7 @@
   "MAF.AX": {
     "ticker": "MAF.AX",
     "company": "MA FINANCIAL GROUP LTD",
-    "price": 5.079999923706055,
+    "price": 5.099999904632568,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5889,7 +5889,7 @@
   "IPG.AX": {
     "ticker": "IPG.AX",
     "company": "IPD GROUP LTD",
-    "price": 5.739999771118164,
+    "price": 5.78000020980835,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5918,7 +5918,7 @@
   "RPL.AX": {
     "ticker": "RPL.AX",
     "company": "REGAL PARTNERS LTD",
-    "price": 2.069999933242798,
+    "price": 2.0899999141693115,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5947,7 +5947,7 @@
   "VGN.AX": {
     "ticker": "VGN.AX",
     "company": "VIRGIN AUSTRALIA HOLDINGS LT",
-    "price": 2.690000057220459,
+    "price": 2.680000066757202,
     "date": "2026-12-24",
     "actions": [
       {
@@ -5961,7 +5961,7 @@
   "A4N.AX": {
     "ticker": "A4N.AX",
     "company": "ALPHA HPA LTD",
-    "price": 0.3970000147819519,
+    "price": 0.39500001072883606,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 1858080.8810916245
@@ -5998,7 +5998,7 @@
   "IPX.AX": {
     "ticker": "IPX.AX",
     "company": "IPERIONX LTD",
-    "price": 1.8600000143051147,
+    "price": 1.8899999856948853,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 3742320.8749496937
@@ -6006,7 +6006,7 @@
   "NXL.AX": {
     "ticker": "NXL.AX",
     "company": "NUIX LTD",
-    "price": 2.1600000858306885,
+    "price": 2.200000047683716,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 2143827.791614294
@@ -6014,7 +6014,7 @@
   "ELV.AX": {
     "ticker": "ELV.AX",
     "company": "ELEVRA LITHIUM LTD",
-    "price": 3.375,
+    "price": 3.450000047683716,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6028,7 +6028,7 @@
   "TPW.AX": {
     "ticker": "TPW.AX",
     "company": "TEMPLE & WEBSTER GROUP LTD",
-    "price": 6.380000114440918,
+    "price": 6.400000095367432,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 4557763.282405853
@@ -6036,7 +6036,7 @@
   "AEF.AX": {
     "ticker": "AEF.AX",
     "company": "AUSTRALIAN ETHICAL INVT LTD",
-    "price": 4.369999885559082,
+    "price": 4.360000133514404,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6065,7 +6065,7 @@
   "GWA.AX": {
     "ticker": "GWA.AX",
     "company": "GWA GROUP LTD",
-    "price": 2.130000114440918,
+    "price": 2.0999999046325684,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6094,7 +6094,7 @@
   "AEL.AX": {
     "ticker": "AEL.AX",
     "company": "AMPLITUDE ENERGY LTD",
-    "price": 2.0250000953674316,
+    "price": 2.0,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6116,7 +6116,7 @@
   "SKS.AX": {
     "ticker": "SKS.AX",
     "company": "SKS TECHNOLOGIES GROUP LTD",
-    "price": 6.880000114440918,
+    "price": 6.929999828338623,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6145,7 +6145,7 @@
   "WBT.AX": {
     "ticker": "WBT.AX",
     "company": "WEEBIT NANO LTD",
-    "price": 2.2699999809265137,
+    "price": 2.309999942779541,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 3749158.2655518055
@@ -6153,7 +6153,7 @@
   "SKG.AX": {
     "ticker": "SKG.AX",
     "company": "STORAGE KING GROUP",
-    "price": 1.1469999551773071,
+    "price": 1.1549999713897705,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6182,7 +6182,7 @@
   "ARU.AX": {
     "ticker": "ARU.AX",
     "company": "ARAFURA RARE EARTHS LTD",
-    "price": 0.1420000046491623,
+    "price": 0.14499999582767487,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 4085950.324861072
@@ -6190,7 +6190,7 @@
   "MGH.AX": {
     "ticker": "MGH.AX",
     "company": "MAAS GROUP HOLDINGS LTD",
-    "price": 3.9800000190734863,
+    "price": 3.990000009536743,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6214,7 +6214,7 @@
   "CWP.AX": {
     "ticker": "CWP.AX",
     "company": "CEDAR WOODS PROPERTIES LTD",
-    "price": 6.619999885559082,
+    "price": 6.610000133514404,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6243,7 +6243,7 @@
   "TYR.AX": {
     "ticker": "TYR.AX",
     "company": "TYRO PAYMENTS LTD",
-    "price": 0.800000011920929,
+    "price": 0.8050000071525574,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 1138473.6508413255
@@ -6251,7 +6251,7 @@
   "GLF.AX": {
     "ticker": "GLF.AX",
     "company": "GEMLIFE COMMUNITIES GROUP",
-    "price": 2.799999952316284,
+    "price": 2.759999990463257,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6265,7 +6265,7 @@
   "BCI.AX": {
     "ticker": "BCI.AX",
     "company": "BCI MINERALS LTD",
-    "price": 0.4869999885559082,
+    "price": 0.48500001430511475,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 520003.434547469
@@ -6273,7 +6273,7 @@
   "VUL.AX": {
     "ticker": "VUL.AX",
     "company": "VULCAN ENERGY RESOURCES LTD",
-    "price": 1.465000033378601,
+    "price": 1.5199999809265137,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 5569045.619312406
@@ -6281,7 +6281,7 @@
   "BOE.AX": {
     "ticker": "BOE.AX",
     "company": "BOSS ENERGY LTD",
-    "price": 1.6269999742507935,
+    "price": 1.6299999952316284,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 5250174.3494467735
@@ -6289,7 +6289,7 @@
   "WGN.AX": {
     "ticker": "WGN.AX",
     "company": "WAGNERS HOLDING CO LTD",
-    "price": 4.449999809265137,
+    "price": 4.46999979019165,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6308,7 +6308,7 @@
   "DVP.AX": {
     "ticker": "DVP.AX",
     "company": "DEVELOP GLOBAL LTD",
-    "price": 2.434999942779541,
+    "price": 2.4600000381469727,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 4128661.630541086
@@ -6316,7 +6316,7 @@
   "TUA.AX": {
     "ticker": "TUA.AX",
     "company": "TUAS LTD",
-    "price": 1.7369999885559082,
+    "price": 1.7350000143051147,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 3719224.955885768
@@ -6373,7 +6373,7 @@
   "NGI.AX": {
     "ticker": "NGI.AX",
     "company": "NAVIGATOR GLOBAL INVESTMENTS",
-    "price": 1.972000002861023,
+    "price": 1.965000033378601,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6387,7 +6387,7 @@
   "EQT.AX": {
     "ticker": "EQT.AX",
     "company": "EQT HOLDINGS LTD",
-    "price": 21.649999618530273,
+    "price": 21.93000030517578,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6416,7 +6416,7 @@
   "PNV.AX": {
     "ticker": "PNV.AX",
     "company": "POLYNOVO LTD",
-    "price": 0.847000002861023,
+    "price": 0.8500000238418579,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 883962.3839186132
@@ -6424,7 +6424,7 @@
   "LYL.AX": {
     "ticker": "LYL.AX",
     "company": "LYCOPODIUM LTD",
-    "price": 20.219999313354492,
+    "price": 20.149999618530273,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6453,7 +6453,7 @@
   "GTK.AX": {
     "ticker": "GTK.AX",
     "company": "GENTRACK GROUP LTD",
-    "price": 4.429999828338623,
+    "price": 4.480000019073486,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 1354637.9876859188
@@ -6490,7 +6490,7 @@
   "DTR.AX": {
     "ticker": "DTR.AX",
     "company": "DATELINE RESOURCES LTD",
-    "price": 0.11999999731779099,
+    "price": 0.11500000208616257,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 653740.8698058315
@@ -6498,7 +6498,7 @@
   "PPM.AX": {
     "ticker": "PPM.AX",
     "company": "PEPPER MONEY LTD/AU",
-    "price": 1.746999979019165,
+    "price": 1.75,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6538,7 +6538,7 @@
     "ticker": "BLX.AX",
     "company": "BEACON LIGHTING GROUP LTD",
     "price": 2.109999895095825,
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "actions": [
       {
         "date": "2025-03-06",
@@ -6561,12 +6561,12 @@
         "split": 0
       }
     ],
-    "median_turnover": 139661.946190238
+    "median_turnover": 107740.57328283787
   },
   "BC8.AX": {
     "ticker": "BC8.AX",
     "company": "BLACK CAT SYNDICATE LTD",
-    "price": 0.5249999761581421,
+    "price": 0.5299999713897705,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 1517190.3103051484
@@ -6582,7 +6582,7 @@
   "ABG.AX": {
     "ticker": "ABG.AX",
     "company": "ABACUS GROUP",
-    "price": 0.8420000076293945,
+    "price": 0.8500000238418579,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6611,7 +6611,7 @@
   "EHL.AX": {
     "ticker": "EHL.AX",
     "company": "EMECO HOLDINGS LTD",
-    "price": 1.190000057220459,
+    "price": 1.1799999475479126,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 438949.6179680228
@@ -6648,7 +6648,7 @@
   "MYR.AX": {
     "ticker": "MYR.AX",
     "company": "MYER HOLDINGS LTD",
-    "price": 0.19699999690055847,
+    "price": 0.1899999976158142,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6662,7 +6662,7 @@
   "LIC.AX": {
     "ticker": "LIC.AX",
     "company": "LIFESTYLE COMMUNITIES LTD",
-    "price": 3.4000000953674316,
+    "price": 3.4100000858306885,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 465453.91736888885
@@ -6670,7 +6670,7 @@
   "PFP.AX": {
     "ticker": "PFP.AX",
     "company": "PROPEL FUNERAL PARTNERS LTD",
-    "price": 2.884999990463257,
+    "price": 2.9200000762939453,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6699,7 +6699,7 @@
   "MGX.AX": {
     "ticker": "MGX.AX",
     "company": "MGX RESOURCES LTD",
-    "price": 0.2720000147819519,
+    "price": 0.27250000834465027,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 109473.79299496114
@@ -6707,7 +6707,7 @@
   "MAD.AX": {
     "ticker": "MAD.AX",
     "company": "MADER GROUP LTD",
-    "price": 6.079999923706055,
+    "price": 6.099999904632568,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6726,7 +6726,7 @@
   "EIQ.AX": {
     "ticker": "EIQ.AX",
     "company": "ECHOIQ LTD",
-    "price": 0.44200000166893005,
+    "price": 0.4350000023841858,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 906277.7732527554
@@ -6734,7 +6734,7 @@
   "TVN.AX": {
     "ticker": "TVN.AX",
     "company": "TIVAN LTD",
-    "price": 0.15000000596046448,
+    "price": 0.14499999582767487,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 148409.9550216347
@@ -6742,7 +6742,7 @@
   "JMS.AX": {
     "ticker": "JMS.AX",
     "company": "JUPITER MINES LTD",
-    "price": 0.26499998569488525,
+    "price": 0.27000001072883606,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6779,7 +6779,7 @@
   "CUV.AX": {
     "ticker": "CUV.AX",
     "company": "CLINUVEL PHARMACEUTICALS LTD",
-    "price": 6.179999828338623,
+    "price": 6.099999904632568,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6798,7 +6798,7 @@
   "FML.AX": {
     "ticker": "FML.AX",
     "company": "FOCUS MINERALS LTD",
-    "price": 1.722000002861023,
+    "price": 1.7100000381469727,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6812,7 +6812,7 @@
   "OCL.AX": {
     "ticker": "OCL.AX",
     "company": "OBJECTIVE CORPORATION LTD",
-    "price": 7.659999847412109,
+    "price": 7.539999961853027,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6846,7 +6846,7 @@
   "WA1.AX": {
     "ticker": "WA1.AX",
     "company": "WA1 RESOURCES LTD",
-    "price": 7.409999847412109,
+    "price": 7.420000076293945,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 1918726.4418118
@@ -6854,7 +6854,7 @@
   "AFG.AX": {
     "ticker": "AFG.AX",
     "company": "AUSTRALIAN FINANCE GROUP LTD",
-    "price": 1.4550000429153442,
+    "price": 1.4600000381469727,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6883,7 +6883,7 @@
   "ELS.AX": {
     "ticker": "ELS.AX",
     "company": "ELSIGHT LTD",
-    "price": 1.284999966621399,
+    "price": 1.3200000524520874,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 4708559.271203041
@@ -6891,7 +6891,7 @@
   "HCW.AX": {
     "ticker": "HCW.AX",
     "company": "HEALTHCO REIT",
-    "price": 0.7850000262260437,
+    "price": 0.7900000214576721,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6910,7 +6910,7 @@
   "QAL.AX": {
     "ticker": "QAL.AX",
     "company": "QUALITAS LTD",
-    "price": 2.494999885559082,
+    "price": 2.509999990463257,
     "date": "2026-12-24",
     "actions": [
       {
@@ -6939,7 +6939,7 @@
   "BRE.AX": {
     "ticker": "BRE.AX",
     "company": "BRAZILIAN RARE EARTHS LTD",
-    "price": 2.25,
+    "price": 2.359999895095825,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 2744396.225911379
@@ -6947,7 +6947,7 @@
   "CHN.AX": {
     "ticker": "CHN.AX",
     "company": "CHALICE MINING LTD",
-    "price": 1.0299999713897705,
+    "price": 1.0449999570846558,
     "date": "2026-12-24",
     "actions": [],
     "median_turnover": 1809938.2676140666
