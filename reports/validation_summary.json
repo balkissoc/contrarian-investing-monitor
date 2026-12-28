@@ -1,23 +1,23 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "settings_version": "2026-09-hybrid-v1",
   "benchmark": "A300.AX",
   "prospective_events": 507,
   "legacy_events": 272,
-  "unavailable_or_stale": 5,
+  "unavailable_or_stale": 7,
   "horizons": {
     "5d": {
-      "mature": 488,
-      "matched": 449,
+      "mature": 487,
+      "matched": 448,
       "median_net_pct": -0.87,
-      "median_excess_pp": -1.17,
+      "median_excess_pp": -1.14,
       "hit_20_pct": null
     },
     "20d": {
-      "mature": 383,
-      "matched": 359,
-      "median_net_pct": -0.36,
-      "median_excess_pp": -1.9,
+      "mature": 382,
+      "matched": 358,
+      "median_net_pct": -0.38,
+      "median_excess_pp": -1.94,
       "hit_20_pct": null
     },
     "60d": {
@@ -55,8 +55,8 @@
       "median_excess_pp": -3.19
     },
     "40\u201359": {
-      "matched_20d": 206,
-      "median_excess_pp": -1.99
+      "matched_20d": 205,
+      "median_excess_pp": -2.01
     },
     "60\u201379": {
       "matched_20d": 108,
