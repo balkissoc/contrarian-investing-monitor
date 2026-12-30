@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "settings_version": "2026-09-hybrid-v1",
   "benchmark": "A300.AX",
-  "prospective_events": 511,
+  "prospective_events": 519,
   "legacy_events": 272,
   "unavailable_or_stale": 7,
   "horizons": {
     "5d": {
-      "mature": 488,
-      "matched": 488,
+      "mature": 490,
+      "matched": 490,
       "median_net_pct": -0.86,
       "median_excess_pp": -0.89,
       "hit_20_pct": null
@@ -21,10 +21,10 @@
       "hit_20_pct": null
     },
     "60d": {
-      "mature": 84,
-      "matched": 84,
-      "median_net_pct": -1.8,
-      "median_excess_pp": -3.6,
+      "mature": 88,
+      "matched": 88,
+      "median_net_pct": -1.21,
+      "median_excess_pp": -2.98,
       "hit_20_pct": null
     },
     "12m": {
