@@ -1,70 +1,546 @@
 {
-  "as_of": "2026-12-30",
-  "settings_version": "2026-09-hybrid-v1",
+  "as_of": "2026-12-31",
+  "settings_version": "2027-01-v2",
   "benchmark": "A300.AX",
-  "prospective_events": 519,
-  "legacy_events": 272,
+  "prospective_events": 18,
+  "legacy_events": 791,
   "unavailable_or_stale": 7,
-  "horizons": {
-    "5d": {
-      "mature": 490,
-      "matched": 490,
-      "median_net_pct": -0.86,
-      "median_excess_pp": -0.89,
-      "hit_20_pct": null
+  "minimum_blocks": 6,
+  "minimum_events": 50,
+  "groups": [
+    {
+      "key": "v2_focus",
+      "label": "New rules: focus list",
+      "signals": 3,
+      "horizons": {
+        "5d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "20d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "60d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "12m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "24m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "36m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        }
+      },
+      "vs_a300": {
+        "20d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "60d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        }
+      }
     },
-    "20d": {
-      "mature": 384,
-      "matched": 384,
-      "median_net_pct": -0.35,
-      "median_excess_pp": -1.24,
-      "hit_20_pct": null
+    {
+      "key": "v2_priority",
+      "label": "New rules: priority only",
+      "signals": 0,
+      "horizons": {
+        "5d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "20d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "60d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "12m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "24m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "36m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        }
+      },
+      "vs_a300": {
+        "20d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "60d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        }
+      }
     },
-    "60d": {
-      "mature": 88,
-      "matched": 88,
-      "median_net_pct": -1.21,
-      "median_excess_pp": -2.98,
-      "hit_20_pct": null
+    {
+      "key": "control",
+      "label": "Original rules: candidates",
+      "signals": 4,
+      "horizons": {
+        "5d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "20d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "60d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "12m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "24m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "36m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        }
+      },
+      "vs_a300": {
+        "20d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "60d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        }
+      }
     },
-    "12m": {
-      "mature": 0,
-      "matched": 0,
-      "median_net_pct": null,
-      "median_excess_pp": null,
-      "hit_20_pct": null
+    {
+      "key": "excluded",
+      "label": "What the new rules rejected",
+      "signals": 11,
+      "horizons": {
+        "5d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "20d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "60d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "12m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "24m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "36m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        }
+      },
+      "vs_a300": {
+        "20d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "60d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        }
+      }
     },
-    "24m": {
-      "mature": 0,
-      "matched": 0,
-      "median_net_pct": null,
-      "median_excess_pp": null,
-      "hit_20_pct": null
+    {
+      "key": "panic",
+      "label": "Market-wide sell-offs",
+      "signals": 0,
+      "horizons": {
+        "5d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "20d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "60d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "12m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "24m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "36m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        }
+      },
+      "vs_a300": {
+        "20d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "60d": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        }
+      }
     },
-    "36m": {
-      "mature": 0,
-      "matched": 0,
-      "median_net_pct": null,
-      "median_excess_pp": null,
-      "hit_20_pct": null
+    {
+      "key": "before_fix",
+      "label": "Before the price fix: candidates",
+      "signals": 199,
+      "horizons": {
+        "5d": {
+          "events": 193,
+          "blocks": 14,
+          "mean_pp": -0.61,
+          "median_pp": -0.85,
+          "low_pp": -2.26,
+          "high_pp": 1.18,
+          "beat_pct": 45.6,
+          "verdict": "No clear difference"
+        },
+        "20d": {
+          "events": 167,
+          "blocks": 4,
+          "mean_pp": -0.76,
+          "median_pp": -0.3,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": 49.1,
+          "verdict": "Too early to judge"
+        },
+        "60d": {
+          "events": 29,
+          "blocks": 2,
+          "mean_pp": -14.87,
+          "median_pp": -16.33,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": 20.7,
+          "verdict": "Too early to judge"
+        },
+        "12m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "24m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        },
+        "36m": {
+          "events": 0,
+          "blocks": 0,
+          "mean_pp": null,
+          "median_pp": null,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": null,
+          "verdict": "No results yet"
+        }
+      },
+      "vs_a300": {
+        "20d": {
+          "events": 167,
+          "blocks": 4,
+          "mean_pp": -0.35,
+          "median_pp": 0.83,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": 52.7,
+          "verdict": "Too early to judge"
+        },
+        "60d": {
+          "events": 29,
+          "blocks": 2,
+          "mean_pp": -17.5,
+          "median_pp": -18.09,
+          "low_pp": null,
+          "high_pp": null,
+          "beat_pct": 13.8,
+          "verdict": "Too early to judge"
+        }
+      }
     }
-  },
-  "score_bands": {
-    "0\u201339": {
-      "matched_20d": 20,
-      "median_excess_pp": -3.19
-    },
-    "40\u201359": {
-      "matched_20d": 225,
-      "median_excess_pp": -1.25
-    },
-    "60\u201379": {
-      "matched_20d": 113,
-      "median_excess_pp": -1.26
-    },
-    "80\u2013100": {
-      "matched_20d": 26,
-      "median_excess_pp": 1.89
-    }
-  }
+  ]
 }

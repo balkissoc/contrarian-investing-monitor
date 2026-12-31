@@ -1,0 +1,758 @@
+{
+  "NXT.AX": {
+    "items": [
+      {
+        "date": "2026-12-29",
+        "headline": "Ackland Proposal - Board Rejects Control Without a Premium",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": true,
+        "key": "2924-03178963-2A1719091"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Change in substantial holding",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178937-2A1719075"
+      },
+      {
+        "date": "2026-12-23",
+        "headline": "Class Action",
+        "type": "COMPANY ADMINISTRATION",
+        "sensitive": true,
+        "key": "2924-03178478-2A1718867"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Class Action",
+        "type": "COMPANY ADMINISTRATION",
+        "sensitive": true,
+        "key": "2924-03177300-2A1718193"
+      },
+      {
+        "date": "2026-12-18",
+        "headline": "Change in substantial holding",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03176537-2A1717829"
+      }
+    ],
+    "covered_from": "2026-12-18",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "PDN.AX": {
+    "items": [
+      {
+        "date": "2026-12-30",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03179416-6A1362446"
+      },
+      {
+        "date": "2026-12-24",
+        "headline": "Change in substantial holding",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178554-6A1362123"
+      },
+      {
+        "date": "2026-12-23",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03177987-6A1361904"
+      },
+      {
+        "date": "2026-12-22",
+        "headline": "CNSC Sets Hearing Schedule for PLS Project",
+        "type": "PROGRESS REPORT",
+        "sensitive": true,
+        "key": "2924-03177465-6A1361690"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03172554-6A1359644"
+      }
+    ],
+    "covered_from": "2026-12-09",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "INA.AX": {
+    "items": [
+      {
+        "date": "2026-12-31",
+        "headline": "Application for quotation of securities - INA",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03179558-2A1719685"
+      },
+      {
+        "date": "2026-12-30",
+        "headline": "Change in substantial holding",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03179448-2A1719468"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Change in substantial holding from MUFG",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178884-2A1719059"
+      },
+      {
+        "date": "2026-12-24",
+        "headline": "Appendix 3Y - Lisa Scenna",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178783-2A1718994"
+      },
+      {
+        "date": "2026-12-23",
+        "headline": "Change in substantial holding",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178425-2A1718856"
+      }
+    ],
+    "covered_from": "2026-12-23",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "PMV.AX": {
+    "items": [
+      {
+        "date": "2026-12-22",
+        "headline": "Update - Notification of buy-back - PMV",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03177842-3A709635"
+      },
+      {
+        "date": "2026-12-11",
+        "headline": "Notification regarding unquoted securities - PMV",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03173832-3A708837"
+      },
+      {
+        "date": "2026-12-04",
+        "headline": "PMV FY26 AGM Results of Meeting",
+        "type": "NOTICE OF MEETING",
+        "sensitive": false,
+        "key": "2924-03171050-3A708314"
+      },
+      {
+        "date": "2026-12-04",
+        "headline": "PMV FY26 AGM Chair's Address to Shareholders",
+        "type": "PERIODIC REPORTS",
+        "sensitive": true,
+        "key": "2924-03170885-3A708276"
+      },
+      {
+        "date": "2026-11-02",
+        "headline": "Notice of Annual General Meeting/Proxy Form",
+        "type": "NOTICE OF MEETING",
+        "sensitive": false,
+        "key": "2924-03156909-3A705611"
+      }
+    ],
+    "covered_from": "2026-11-02",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "4DX.AX": {
+    "items": [
+      {
+        "date": "2026-12-23",
+        "headline": "Cleansing Notice",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03178374-3A709735"
+      },
+      {
+        "date": "2026-12-23",
+        "headline": "Application for quotation of securities - 4DX",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03178368-3A709733"
+      },
+      {
+        "date": "2026-12-23",
+        "headline": "Application for quotation of securities - 4DX",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03178364-3A709732"
+      },
+      {
+        "date": "2026-12-23",
+        "headline": "Application for quotation of securities - 4DX",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03178350-3A709729"
+      },
+      {
+        "date": "2026-12-11",
+        "headline": "Application for quotation of securities - 4DX",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03173866-3A708846"
+      }
+    ],
+    "covered_from": "2026-12-11",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "EQR.AX": {
+    "items": [
+      {
+        "date": "2026-12-29",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178948-2A1719131"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Release of Securities from Voluntary Escrow",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03176765-2A1717940"
+      },
+      {
+        "date": "2026-12-17",
+        "headline": "Change of Directors Interest Notice - MN",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03175826-2A1717494"
+      },
+      {
+        "date": "2026-12-17",
+        "headline": "Change of Directors Interest Notice - NB",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03175825-2A1717493"
+      },
+      {
+        "date": "2026-12-17",
+        "headline": "Change of Directors Interest Notice - CB",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03175822-2A1717490"
+      }
+    ],
+    "covered_from": "2026-12-17",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "GDG.AX": {
+    "items": [
+      {
+        "date": "2026-12-08",
+        "headline": "Notification regarding unquoted securities - GDG",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03172353-3A708540"
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "Notification of cessation of securities - GDG",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03172352-3A708538"
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "Grant and lapse of performance rights",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03172351-3A708537"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Appendix 3Z",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03171454-3A708375"
+      },
+      {
+        "date": "2026-12-07",
+        "headline": "Resignation of Director",
+        "type": "COMPANY ADMINISTRATION",
+        "sensitive": false,
+        "key": "2924-03171453-3A708373"
+      }
+    ],
+    "covered_from": "2026-12-07",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "CIA.AX": {
+    "items": [
+      {
+        "date": "2026-12-18",
+        "headline": "Change in substantial holding",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03176161-2A1717638"
+      },
+      {
+        "date": "2026-12-10",
+        "headline": "Change of Director's Interest Notice - R Beevor",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03173056-2A1716286"
+      },
+      {
+        "date": "2026-12-10",
+        "headline": "Change of Director's Interest Notice - M Cormier",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03173055-2A1716285"
+      },
+      {
+        "date": "2026-12-10",
+        "headline": "Change of Director's Interest Notice - L Grondin",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03173053-2A1716284"
+      },
+      {
+        "date": "2026-12-10",
+        "headline": "Change of Director's Interest Notice - G Lawler",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03173051-2A1716283"
+      }
+    ],
+    "covered_from": "2026-12-10",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "PYC.AX": {
+    "items": [
+      {
+        "date": "2026-12-11",
+        "headline": "Change of Director's Interest Notice",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03173772-6A1360150"
+      },
+      {
+        "date": "2026-12-11",
+        "headline": "Change of Director's Interest Notice",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03173771-6A1360149"
+      },
+      {
+        "date": "2026-12-11",
+        "headline": "Change of Director's Interest Notice",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03173770-6A1360148"
+      },
+      {
+        "date": "2026-12-11",
+        "headline": "Notification regarding unquoted securities - PYC",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03173769-6A1360147"
+      },
+      {
+        "date": "2026-12-11",
+        "headline": "Notification regarding unquoted securities - PYC",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03173766-6A1360146"
+      }
+    ],
+    "covered_from": "2026-12-11",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "BMN.AX": {
+    "items": [
+      {
+        "date": "2026-12-30",
+        "headline": "Change in substantial holding",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03179418-6A1362448"
+      },
+      {
+        "date": "2026-12-30",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03179225-6A1362379"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178949-6A1362305"
+      },
+      {
+        "date": "2026-12-29",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178901-6A1362268"
+      },
+      {
+        "date": "2026-12-23",
+        "headline": "Change of Directors' Interest Notices",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178365-6A1362024"
+      }
+    ],
+    "covered_from": "2026-12-23",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "SLX.AX": {
+    "items": [
+      {
+        "date": "2026-12-29",
+        "headline": "Change in substantial holding",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178953-2A1719133"
+      },
+      {
+        "date": "2026-12-14",
+        "headline": "Q-Si Laser Enrichment Production Project Update",
+        "type": "PROGRESS REPORT",
+        "sensitive": false,
+        "key": "2924-03174279-2A1716786"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Application for quotation of securities - SLX",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03172876-2A1716200"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "US NRC Issues Licence for the PLEF",
+        "type": "PROGRESS REPORT",
+        "sensitive": true,
+        "key": "2924-03169098-2A1713993"
+      },
+      {
+        "date": "2026-11-23",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03164740-2A1712008"
+      }
+    ],
+    "covered_from": "2026-11-23",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "CKF.AX": {
+    "items": [
+      {
+        "date": "2026-12-21",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03177383-2A1718236"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Change in substantial holding",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03177212-2A1718156"
+      },
+      {
+        "date": "2026-12-18",
+        "headline": "Change of Director's Interest - Clark",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03176130-2A1717627"
+      },
+      {
+        "date": "2026-12-14",
+        "headline": "Change of Director's Interest - Scott",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03174345-2A1716817"
+      },
+      {
+        "date": "2026-12-11",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03173987-2A1716659"
+      }
+    ],
+    "covered_from": "2026-12-11",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "CU6.AX": {
+    "items": [
+      {
+        "date": "2026-12-21",
+        "headline": "Clarity in-licenses a chelator technology for alpha-emitters",
+        "type": "PROGRESS REPORT",
+        "sensitive": true,
+        "key": "2924-03177004-2A1718063"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Change of Director's Interest Notice - Taylor",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03172859-2A1716191"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Change of Director's Interest Notice - Parker",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03172857-2A1716190"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03172774-2A1716154"
+      },
+      {
+        "date": "2026-12-08",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03172521-2A1716047"
+      }
+    ],
+    "covered_from": "2026-12-08",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "SKS.AX": {
+    "items": [
+      {
+        "date": "2026-12-17",
+        "headline": "SKS Announces $100M Data Centre Early Works Contract",
+        "type": "PROGRESS REPORT",
+        "sensitive": true,
+        "key": "2924-03175909-3A709252"
+      },
+      {
+        "date": "2026-11-26",
+        "headline": "Results of 2026 Annual General Meeting",
+        "type": "NOTICE OF MEETING",
+        "sensitive": false,
+        "key": "2924-03167156-3A707580"
+      },
+      {
+        "date": "2026-11-26",
+        "headline": "AGM 2026 Presentation",
+        "type": "PERIODIC REPORTS",
+        "sensitive": false,
+        "key": "2924-03167057-3A707547"
+      },
+      {
+        "date": "2026-11-26",
+        "headline": "AGM 2026 CEO Address",
+        "type": "CHAIRMAN'S ADDRESS",
+        "sensitive": true,
+        "key": "2924-03167056-3A707546"
+      },
+      {
+        "date": "2026-11-26",
+        "headline": "AGM 2026 Chairmans Address",
+        "type": "CHAIRMAN'S ADDRESS",
+        "sensitive": false,
+        "key": "2924-03167033-3A707545"
+      }
+    ],
+    "covered_from": "2026-11-26",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "WBT.AX": {
+    "items": [
+      {
+        "date": "2026-12-29",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178904-3A709842"
+      },
+      {
+        "date": "2026-12-22",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03177939-3A709649"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03177393-3A709539"
+      },
+      {
+        "date": "2026-12-18",
+        "headline": "Change of Directors' Interest Notices x 7",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03176441-3A709349"
+      },
+      {
+        "date": "2026-12-15",
+        "headline": "Notification regarding unquoted securities - WBT",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03174963-3A709080"
+      }
+    ],
+    "covered_from": "2026-12-15",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "GLF.AX": {
+    "items": [
+      {
+        "date": "2026-12-22",
+        "headline": "Capital Partnership and Trading Update",
+        "type": "PERIODIC REPORTS",
+        "sensitive": true,
+        "key": "2924-03177754-2A1718441"
+      },
+      {
+        "date": "2026-10-26",
+        "headline": "Change of Director's Interest Notice - Inderbethal Thakral",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03152949-2A1706048"
+      },
+      {
+        "date": "2026-10-23",
+        "headline": "Amended Change of Director's Interest Notice Adrian Puljich",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03152458-2A1705884"
+      },
+      {
+        "date": "2026-10-20",
+        "headline": "Change of Director's Interest Notice - Inderbethal Thakral",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03150327-2A1704979"
+      },
+      {
+        "date": "2026-10-20",
+        "headline": "Change of Director's Interest Notice  - Adrian Puljich",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03150317-2A1704970"
+      }
+    ],
+    "covered_from": "2026-10-20",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "DVP.AX": {
+    "items": [
+      {
+        "date": "2026-12-29",
+        "headline": "Change in substantial holding",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03179068-6A1362329"
+      },
+      {
+        "date": "2026-12-24",
+        "headline": "Change of Director's Interest Notice",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178666-6A1362162"
+      },
+      {
+        "date": "2026-12-24",
+        "headline": "Notification regarding unquoted securities - DVP",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03178658-6A1362156"
+      },
+      {
+        "date": "2026-12-18",
+        "headline": "Develop Restructures Whim Creek JV into Royalty",
+        "type": "PROGRESS REPORT",
+        "sensitive": false,
+        "key": "2924-03176180-6A1361155"
+      },
+      {
+        "date": "2026-12-02",
+        "headline": "Change of Director's Interest Notice - Justine Magee",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03170056-6A1358578"
+      }
+    ],
+    "covered_from": "2026-12-02",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "PNV.AX": {
+    "items": [
+      {
+        "date": "2026-11-26",
+        "headline": "Change of Director's Interest Notice - Andrew Price",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03167323-3A707614"
+      },
+      {
+        "date": "2026-11-26",
+        "headline": "Initial Director's Interest Notice - Andrew P and Dean P",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03167318-3A707613"
+      },
+      {
+        "date": "2026-11-23",
+        "headline": "NovoSorb BTM Achieves Pivotal Trial Endpoints, PMA Submitted",
+        "type": "PROGRESS REPORT",
+        "sensitive": true,
+        "key": "2924-03165003-3A707151"
+      },
+      {
+        "date": "2026-11-03",
+        "headline": "Final Director's Interest Notice - Dr Elliott",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03157433-3A705706"
+      },
+      {
+        "date": "2026-11-03",
+        "headline": "Final Director's Interest Notice - Ms Emmanuel-Donnelly",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03157432-3A705705"
+      }
+    ],
+    "covered_from": "2026-11-03",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  }
+}

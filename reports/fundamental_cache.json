@@ -114,7 +114,12 @@
     "free_cash_flow": -1722313856.0,
     "operating_cash_flow": 99887000.0,
     "total_cash": 875977984.0,
-    "total_debt": 3367548928.0
+    "total_debt": 3367548928.0,
+    "f_score": 3,
+    "f_score_tests": 5,
+    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2717 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31"
   },
   "CAR.AX": {
     "sector": "Communication Services",
@@ -283,7 +288,12 @@
     "free_cash_flow": -81217624.0,
     "operating_cash_flow": 4291000.0,
     "total_cash": 208870000.0,
-    "total_debt": 211142000.0
+    "total_debt": 211142000.0,
+    "f_score": 4,
+    "f_score_tests": 5,
+    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31"
   },
   "SEK.AX": {
     "sector": "Communication Services",
@@ -491,20 +501,26 @@
     "free_cash_flow": 112126624.0,
     "operating_cash_flow": 49952000.0,
     "total_cash": 114812000.0,
-    "total_debt": 144792000.0
+    "total_debt": 144792000.0,
+    "f_score": 2,
+    "f_score_tests": 5,
+    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31"
   },
   "GDG.AX": {
     "sector": "Financial Services",
     "industry": "Asset Management",
     "fundamental_currency": "AUD",
     "fundamental_period": "2026-06-30",
-    "fundamental_fetched": "2026-12-14",
+    "fundamental_fetched": "2026-12-31",
     "fundamental_source": "https://au.finance.yahoo.com/quote/GDG.AX/financials/",
     "net_income": 31930000.0,
     "free_cash_flow": -1473832832.0,
     "operating_cash_flow": 34663000.0,
     "total_cash": 6244027904.0,
-    "total_debt": 47379000.0
+    "total_debt": 47379000.0,
+    "ebitda": 148443008.0
   },
   "IRE.AX": {
     "sector": "Technology",
@@ -634,7 +650,12 @@
     "free_cash_flow": 1673470.0,
     "operating_cash_flow": 8184680.0,
     "total_cash": 180744736.0,
-    "total_debt": 642197.0
+    "total_debt": 642197.0,
+    "f_score": 2,
+    "f_score_tests": 5,
+    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31"
   },
   "ELS.AX": {
     "sector": "Technology",
@@ -751,7 +772,12 @@
     "free_cash_flow": 200750.0,
     "operating_cash_flow": -18397000.0,
     "total_cash": 168342000.0,
-    "total_debt": 373000.0
+    "total_debt": 373000.0,
+    "f_score": 2,
+    "f_score_tests": 5,
+    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31"
   },
   "BMN.AX": {
     "sector": "Energy",
@@ -764,7 +790,12 @@
     "free_cash_flow": -64528500.0,
     "operating_cash_flow": -7575000.0,
     "total_cash": 64664000.0,
-    "total_debt": 1878000.0
+    "total_debt": 1878000.0,
+    "f_score": 0,
+    "f_score_tests": 4,
+    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; ? Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31"
   },
   "PXA.AX": {
     "sector": "Technology",
@@ -953,13 +984,19 @@
     "industry": "Biotechnology",
     "fundamental_currency": "AUD",
     "fundamental_period": "2026-06-30",
-    "fundamental_fetched": "2026-12-10",
+    "fundamental_fetched": "2026-12-31",
     "fundamental_source": "https://au.finance.yahoo.com/quote/CU6.AX/financials/",
     "net_income": -107143304.0,
     "free_cash_flow": -59437108.0,
     "operating_cash_flow": -92545984.0,
     "total_cash": 178253696.0,
-    "total_debt": 0.0
+    "total_debt": 0.0,
+    "ebitda": -108096808.0,
+    "f_score": 1,
+    "f_score_tests": 4,
+    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; ? Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31"
   },
   "LIC.AX": {
     "sector": "Real Estate",
@@ -1109,13 +1146,19 @@
     "industry": "Biotechnology",
     "fundamental_currency": "AUD",
     "fundamental_period": "2026-06-30",
-    "fundamental_fetched": "2026-12-28",
+    "fundamental_fetched": "2026-12-31",
     "fundamental_source": "https://au.finance.yahoo.com/quote/PYC.AX/financials/",
     "net_income": -43341564.0,
     "free_cash_flow": -40093944.0,
     "operating_cash_flow": -44518892.0,
     "total_cash": 447560864.0,
-    "total_debt": 624988.0
+    "total_debt": 624988.0,
+    "ebitda": -56591320.0,
+    "f_score": 3,
+    "f_score_tests": 5,
+    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31"
   },
   "CIA.AX": {
     "sector": "Basic Materials",
@@ -1128,7 +1171,12 @@
     "free_cash_flow": -1936875.0,
     "operating_cash_flow": 367151008.0,
     "total_cash": 214356992.0,
-    "total_debt": 1452145024.0
+    "total_debt": 1452145024.0,
+    "f_score": 5,
+    "f_score_tests": 7,
+    "f_score_detail": "\u2713 Profitable; \u2713 Cash generative; \u2713 Return on assets rising; \u2713 Cash flow exceeds profit; \u2717 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-03-31",
+    "f_score_fetched": "2026-12-31"
   },
   "MGH.AX": {
     "sector": "Industrials",
@@ -1330,13 +1378,14 @@
     "industry": "Real Estate - Development",
     "fundamental_currency": "AUD",
     "fundamental_period": "2026-06-30",
-    "fundamental_fetched": "2026-12-28",
+    "fundamental_fetched": "2026-12-31",
     "fundamental_source": "https://au.finance.yahoo.com/quote/GLF.AX/financials/",
     "net_income": 70029000.0,
     "free_cash_flow": 81578872.0,
     "operating_cash_flow": 46304000.0,
     "total_cash": 15223000.0,
-    "total_debt": 581222976.0
+    "total_debt": 581222976.0,
+    "ebitda": 143115008.0
   },
   "SHV.AX": {
     "sector": "Consumer Defensive",
@@ -1369,13 +1418,19 @@
     "industry": "Medical Devices",
     "fundamental_currency": "AUD",
     "fundamental_period": "2026-06-30",
-    "fundamental_fetched": "2026-12-28",
+    "fundamental_fetched": "2026-12-31",
     "fundamental_source": "https://au.finance.yahoo.com/quote/PNV.AX/financials/",
     "net_income": 7341000.0,
     "free_cash_flow": -1822000.0,
     "operating_cash_flow": 23109000.0,
     "total_cash": 35474000.0,
-    "total_debt": 17613000.0
+    "total_debt": 17613000.0,
+    "ebitda": 15463000.0,
+    "f_score": 4,
+    "f_score_tests": 5,
+    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2713 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31"
   },
   "MAD.AX": {
     "sector": "Industrials",
@@ -1401,7 +1456,12 @@
     "free_cash_flow": -136017808.0,
     "operating_cash_flow": -31274940.0,
     "total_cash": 277954080.0,
-    "total_debt": 180239008.0
+    "total_debt": 180239008.0,
+    "f_score": 2,
+    "f_score_tests": 5,
+    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31"
   },
   "SLC.AX": {
     "sector": "Communication Services",
@@ -1967,13 +2027,19 @@
     "industry": "Electrical Equipment & Parts",
     "fundamental_currency": "AUD",
     "fundamental_period": "2026-06-30",
-    "fundamental_fetched": "2026-11-25",
+    "fundamental_fetched": "2026-12-31",
     "fundamental_source": "https://au.finance.yahoo.com/quote/SKS.AX/financials/",
     "net_income": 26890220.0,
     "free_cash_flow": 39123184.0,
     "operating_cash_flow": 45658248.0,
     "total_cash": 49604164.0,
-    "total_debt": 7233424.0
+    "total_debt": 7233424.0,
+    "ebitda": 40388064.0,
+    "f_score": 3,
+    "f_score_tests": 5,
+    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31"
   },
   "AMP.AX": {
     "sector": "Financial Services",
@@ -2188,13 +2254,14 @@
     "industry": "REIT - Residential",
     "fundamental_currency": "AUD",
     "fundamental_period": "2026-06-30",
-    "fundamental_fetched": "2026-12-28",
+    "fundamental_fetched": "2026-12-31",
     "fundamental_source": "https://au.finance.yahoo.com/quote/INA.AX/financials/",
     "net_income": 186402000.0,
     "free_cash_flow": 106695376.0,
     "operating_cash_flow": 152451008.0,
     "total_cash": 18632000.0,
-    "total_debt": 1007422976.0
+    "total_debt": 1007422976.0,
+    "ebitda": 174546000.0
   },
   "IPG.AX": {
     "sector": "Industrials",
@@ -2851,13 +2918,14 @@
     "industry": "Apparel Retail",
     "fundamental_currency": "AUD",
     "fundamental_period": "2026-07-25",
-    "fundamental_fetched": "2026-12-28",
+    "fundamental_fetched": "2026-12-31",
     "fundamental_source": "https://au.finance.yahoo.com/quote/PMV.AX/financials/",
     "net_income": 129165000.0,
     "free_cash_flow": 266852496.0,
     "operating_cash_flow": 221435008.0,
     "total_cash": 404247008.0,
-    "total_debt": 220808000.0
+    "total_debt": 220808000.0,
+    "ebitda": 178584000.0
   },
   "MTS.AX": {
     "sector": "Consumer Defensive",
@@ -2877,13 +2945,19 @@
     "industry": "Restaurants",
     "fundamental_currency": "AUD",
     "fundamental_period": "2026-10-18",
-    "fundamental_fetched": "2026-12-28",
+    "fundamental_fetched": "2026-12-31",
     "fundamental_source": "https://au.finance.yahoo.com/quote/CKF.AX/financials/",
     "net_income": 48390000.0,
     "free_cash_flow": 106733920.0,
     "operating_cash_flow": 172438000.0,
     "total_cash": 100992000.0,
-    "total_debt": 908300992.0
+    "total_debt": 908300992.0,
+    "ebitda": 141012992.0,
+    "f_score": 4,
+    "f_score_tests": 5,
+    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2713 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_period": "2026-04-30",
+    "f_score_fetched": "2026-12-31"
   },
   "SIG.AX": {
     "sector": "Healthcare",
