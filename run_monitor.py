@@ -7,9 +7,12 @@ import yfinance as yf
 
 import contrarian
 import research
+from market_time import completed
 
 HISTORY_RETRIES = 3
-LATEST_MARKS: dict[str, dict] = {}
+CHART_POINTS = 84  # Every third session for about a year keeps the page small.
+CHART_HISTORY: dict[str, dict] = {}
+LATEST_MARKS = research.MARKS
 
 
 def robust_screen_ticker(ticker: str, company: str) -> tuple[dict | None, str]:
@@ -19,7 +22,7 @@ def robust_screen_ticker(ticker: str, company: str) -> tuple[dict | None, str]:
 
     for attempt in range(HISTORY_RETRIES):
         try:
-            hist = stock.history(period="2y", interval="1d", auto_adjust=True)
+            hist = completed(stock.history(period="2y", interval="1d", auto_adjust=True))
             if not hist.empty:
                 break
         except Exception as exc:
@@ -59,6 +62,7 @@ def robust_screen_ticker(ticker: str, company: str) -> tuple[dict | None, str]:
 
     candidate_trigger = contrarian.assess_price_trigger(one_day, five_day, twenty_day, near_miss=False)
     near_miss_trigger = contrarian.assess_price_trigger(one_day, five_day, twenty_day, near_miss=True)
+    LATEST_MARKS[ticker].update(ret1=one_day, ret5=five_day, ret20=twenty_day)
     context = research.price_context(hist)
     LATEST_MARKS[ticker]["median_turnover"] = context["median_turnover_20d_aud"]
 
@@ -98,7 +102,7 @@ def robust_screen_ticker(ticker: str, company: str) -> tuple[dict | None, str]:
 
     news_items = contrarian.fetch_news(company, ticker)
     headlines = contrarian.flatten_headlines(news_items)
-    avoid_flags = contrarian.identify_avoid_flags(headlines)
+    avoid_flags = contrarian.identify_avoid_flags(headlines, ticker, company)
     gate_key, gate_label = contrarian.risk_gate(avoid_flags, market_cap, "", headlines)
     review_score = contrarian.attention_score(
         one_day,
@@ -143,6 +147,9 @@ def robust_screen_ticker(ticker: str, company: str) -> tuple[dict | None, str]:
         ).strip(),
         "error": "",
     }
+    year = close.iloc[-252:]
+    thinned = year.iloc[::-1].iloc[::3].iloc[:CHART_POINTS].iloc[::-1]
+    CHART_HISTORY[ticker] = {"dates": [pd.Timestamp(d).date().isoformat() for d in thinned.index], "closes": [round(float(v), 4) for v in thinned]}
     row.update(context)
     today = contrarian.datetime.now(contrarian.PERTH_TZ).date().isoformat()
     return research.enrich_signal(row, stock, hist, today), signal_type
@@ -154,6 +161,7 @@ def main() -> None:
     contrarian.screen_ticker = robust_screen_ticker
     contrarian.main()
     research.write_json(contrarian.REPORTS_DIR / "latest_prices.json", LATEST_MARKS)
+    research.write_json(contrarian.REPORTS_DIR / "price_history.json", CHART_HISTORY)
     if research.SETTINGS["experimental_universe_enabled"]:
         run_experimental()
     else:
