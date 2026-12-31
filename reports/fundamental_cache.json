@@ -115,11 +115,12 @@
     "operating_cash_flow": 99887000.0,
     "total_cash": 875977984.0,
     "total_debt": 3367548928.0,
-    "f_score": 3,
-    "f_score_tests": 5,
-    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2717 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score": 6,
+    "f_score_tests": 9,
+    "f_score_detail": "\u2713 Profitable; \u2713 Cash generative; \u2713 Return on assets rising; \u2713 Cash flow exceeds profit; \u2717 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; \u2717 Gross margin rising; \u2713 Asset turnover rising",
     "f_score_period": "2026-06-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "CAR.AX": {
     "sector": "Communication Services",
@@ -289,11 +290,12 @@
     "operating_cash_flow": 4291000.0,
     "total_cash": 208870000.0,
     "total_debt": 211142000.0,
-    "f_score": 4,
-    "f_score_tests": 5,
-    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score": 7,
+    "f_score_tests": 9,
+    "f_score_detail": "\u2713 Profitable; \u2713 Cash generative; \u2713 Return on assets rising; \u2713 Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; \u2713 Gross margin rising; \u2717 Asset turnover rising",
     "f_score_period": "2026-06-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "SEK.AX": {
     "sector": "Communication Services",
@@ -502,11 +504,12 @@
     "operating_cash_flow": 49952000.0,
     "total_cash": 114812000.0,
     "total_debt": 144792000.0,
-    "f_score": 2,
-    "f_score_tests": 5,
-    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score": 5,
+    "f_score_tests": 9,
+    "f_score_detail": "\u2713 Profitable; \u2713 Cash generative; \u2717 Return on assets rising; \u2713 Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; \u2713 Gross margin rising; \u2717 Asset turnover rising",
     "f_score_period": "2026-06-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "GDG.AX": {
     "sector": "Financial Services",
@@ -651,11 +654,12 @@
     "operating_cash_flow": 8184680.0,
     "total_cash": 180744736.0,
     "total_debt": 642197.0,
-    "f_score": 2,
-    "f_score_tests": 5,
-    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score": 5,
+    "f_score_tests": 9,
+    "f_score_detail": "\u2717 Profitable; \u2713 Cash generative; \u2717 Return on assets rising; \u2713 Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; \u2717 Gross margin rising; \u2713 Asset turnover rising",
     "f_score_period": "2026-06-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "ELS.AX": {
     "sector": "Technology",
@@ -773,11 +777,12 @@
     "operating_cash_flow": -18397000.0,
     "total_cash": 168342000.0,
     "total_debt": 373000.0,
-    "f_score": 2,
-    "f_score_tests": 5,
-    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score": 4,
+    "f_score_tests": 9,
+    "f_score_detail": "\u2717 Profitable; \u2717 Cash generative; \u2713 Return on assets rising; \u2713 Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; \u2717 Gross margin rising; \u2713 Asset turnover rising",
     "f_score_period": "2026-06-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "BMN.AX": {
     "sector": "Energy",
@@ -791,11 +796,12 @@
     "operating_cash_flow": -7575000.0,
     "total_cash": 64664000.0,
     "total_debt": 1878000.0,
-    "f_score": 0,
-    "f_score_tests": 4,
-    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; ? Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score": 1,
+    "f_score_tests": 6,
+    "f_score_detail": "\u2717 Profitable; \u2717 Cash generative; \u2717 Return on assets rising; \u2713 Cash flow exceeds profit; ? Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
     "f_score_period": "2026-06-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "PXA.AX": {
     "sector": "Technology",
@@ -992,11 +998,12 @@
     "total_cash": 178253696.0,
     "total_debt": 0.0,
     "ebitda": -108096808.0,
-    "f_score": 1,
-    "f_score_tests": 4,
-    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; ? Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score": 2,
+    "f_score_tests": 6,
+    "f_score_detail": "\u2717 Profitable; \u2717 Cash generative; \u2717 Return on assets rising; \u2713 Cash flow exceeds profit; ? Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
     "f_score_period": "2026-06-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "LIC.AX": {
     "sector": "Real Estate",
@@ -1155,10 +1162,11 @@
     "total_debt": 624988.0,
     "ebitda": -56591320.0,
     "f_score": 3,
-    "f_score_tests": 5,
-    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_tests": 7,
+    "f_score_detail": "\u2717 Profitable; \u2717 Cash generative; \u2713 Return on assets rising; \u2717 Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
     "f_score_period": "2026-06-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "CIA.AX": {
     "sector": "Basic Materials",
@@ -1173,10 +1181,11 @@
     "total_cash": 214356992.0,
     "total_debt": 1452145024.0,
     "f_score": 5,
-    "f_score_tests": 7,
-    "f_score_detail": "\u2713 Profitable; \u2713 Cash generative; \u2713 Return on assets rising; \u2713 Cash flow exceeds profit; \u2717 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score_tests": 9,
+    "f_score_detail": "\u2713 Profitable; \u2713 Cash generative; \u2713 Return on assets rising; \u2713 Cash flow exceeds profit; \u2717 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; \u2717 Gross margin rising; \u2717 Asset turnover rising",
     "f_score_period": "2026-03-31",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "MGH.AX": {
     "sector": "Industrials",
@@ -1426,11 +1435,12 @@
     "total_cash": 35474000.0,
     "total_debt": 17613000.0,
     "ebitda": 15463000.0,
-    "f_score": 4,
-    "f_score_tests": 5,
-    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2713 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score": 6,
+    "f_score_tests": 9,
+    "f_score_detail": "\u2713 Profitable; \u2713 Cash generative; \u2717 Return on assets rising; \u2713 Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2713 No material share issue; \u2717 Gross margin rising; \u2717 Asset turnover rising",
     "f_score_period": "2026-06-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "MAD.AX": {
     "sector": "Industrials",
@@ -1457,11 +1467,12 @@
     "operating_cash_flow": -31274940.0,
     "total_cash": 277954080.0,
     "total_debt": 180239008.0,
-    "f_score": 2,
-    "f_score_tests": 5,
-    "f_score_detail": "\u2717 Profitable; ? Cash generative; \u2717 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score": 5,
+    "f_score_tests": 9,
+    "f_score_detail": "\u2717 Profitable; \u2717 Cash generative; \u2717 Return on assets rising; \u2713 Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2717 No material share issue; \u2713 Gross margin rising; \u2713 Asset turnover rising",
     "f_score_period": "2026-06-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "SLC.AX": {
     "sector": "Communication Services",
@@ -2035,11 +2046,12 @@
     "total_cash": 49604164.0,
     "total_debt": 7233424.0,
     "ebitda": 40388064.0,
-    "f_score": 3,
-    "f_score_tests": 5,
-    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score": 6,
+    "f_score_tests": 9,
+    "f_score_detail": "\u2713 Profitable; \u2713 Cash generative; \u2713 Return on assets rising; \u2713 Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; \u2713 Gross margin rising; \u2717 Asset turnover rising",
     "f_score_period": "2026-06-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "AMP.AX": {
     "sector": "Financial Services",
@@ -2953,11 +2965,12 @@
     "total_cash": 100992000.0,
     "total_debt": 908300992.0,
     "ebitda": 141012992.0,
-    "f_score": 4,
-    "f_score_tests": 5,
-    "f_score_detail": "\u2713 Profitable; ? Cash generative; \u2713 Return on assets rising; ? Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2713 No material share issue; ? Gross margin rising; ? Asset turnover rising",
+    "f_score": 8,
+    "f_score_tests": 9,
+    "f_score_detail": "\u2713 Profitable; \u2713 Cash generative; \u2713 Return on assets rising; \u2713 Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2717 Current ratio rising; \u2713 No material share issue; \u2713 Gross margin rising; \u2713 Asset turnover rising",
     "f_score_period": "2026-04-30",
-    "f_score_fetched": "2026-12-31"
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "SIG.AX": {
     "sector": "Healthcare",

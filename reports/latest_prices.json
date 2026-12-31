@@ -287,38 +287,6 @@
     "ret20": 7.7703736195,
     "median_turnover": 145323834.04992676
   },
-  "GMG.AX": {
-    "ticker": "GMG.AX",
-    "company": "GOODMAN GROUP",
-    "price": 29.420000076293945,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-06-27",
-        "dividend": 0.15,
-        "split": 0
-      },
-      {
-        "date": "2025-12-30",
-        "dividend": 0.15,
-        "split": 0
-      },
-      {
-        "date": "2026-06-29",
-        "dividend": 0.15,
-        "split": 0
-      },
-      {
-        "date": "2026-12-30",
-        "dividend": 0.15,
-        "split": 0
-      }
-    ],
-    "ret1": -0.4736109343,
-    "ret5": 2.1391707556,
-    "ret20": 5.5669007616,
-    "median_turnover": 108222585.79076195
-  },
   "TLS.AX": {
     "ticker": "TLS.AX",
     "company": "TELSTRA GROUP LTD",
@@ -350,6 +318,38 @@
     "ret5": 3.4816213865,
     "ret20": 3.0828486637,
     "median_turnover": 115807713.2774036
+  },
+  "GMG.AX": {
+    "ticker": "GMG.AX",
+    "company": "GOODMAN GROUP",
+    "price": 29.420000076293945,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-06-27",
+        "dividend": 0.15,
+        "split": 0
+      },
+      {
+        "date": "2025-12-30",
+        "dividend": 0.15,
+        "split": 0
+      },
+      {
+        "date": "2026-06-29",
+        "dividend": 0.15,
+        "split": 0
+      },
+      {
+        "date": "2026-12-30",
+        "dividend": 0.15,
+        "split": 0
+      }
+    ],
+    "ret1": -0.4736109343,
+    "ret5": 2.1391707556,
+    "ret20": 5.5669007616,
+    "median_turnover": 108222585.79076195
   },
   "RIO.AX": {
     "ticker": "RIO.AX",
@@ -1007,23 +1007,6 @@
     "ret20": 22.5666917106,
     "median_turnover": 83698648.14246655
   },
-  "GMD.AX": {
-    "ticker": "GMD.AX",
-    "company": "GENESIS MINERALS LTD",
-    "price": 7.739999771118164,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2026-09-09",
-        "dividend": 0.05,
-        "split": 0
-      }
-    ],
-    "ret1": -0.8962890163,
-    "ret5": 1.176466335,
-    "ret20": -0.6418509753,
-    "median_turnover": 121989005.30366421
-  },
   "QAN.AX": {
     "ticker": "QAN.AX",
     "company": "QANTAS AIRWAYS LTD",
@@ -1088,6 +1071,23 @@
     "ret20": 10.3325908442,
     "median_turnover": 45598201.28594589
   },
+  "GMD.AX": {
+    "ticker": "GMD.AX",
+    "company": "GENESIS MINERALS LTD",
+    "price": 7.739999771118164,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2026-09-09",
+        "dividend": 0.05,
+        "split": 0
+      }
+    ],
+    "ret1": -0.8962890163,
+    "ret5": 1.176466335,
+    "ret20": -0.6418509753,
+    "median_turnover": 121989005.30366421
+  },
   "PME.AX": {
     "ticker": "PME.AX",
     "company": "PRO MEDICUS LTD",
@@ -1119,38 +1119,6 @@
     "ret5": -3.4011490869,
     "ret20": 30.6554604264,
     "median_turnover": 52737738.31121063
-  },
-  "APA.AX": {
-    "ticker": "APA.AX",
-    "company": "APA GROUP",
-    "price": 10.170000076293945,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-06-27",
-        "dividend": 0.3,
-        "split": 0
-      },
-      {
-        "date": "2025-12-30",
-        "dividend": 0.275,
-        "split": 0
-      },
-      {
-        "date": "2026-06-29",
-        "dividend": 0.305,
-        "split": 0
-      },
-      {
-        "date": "2026-12-30",
-        "dividend": 0.28,
-        "split": 0
-      }
-    ],
-    "ret1": 0.2958553447,
-    "ret5": 2.9638257137,
-    "ret20": -6.7722697977,
-    "median_turnover": 51074910.25148535
   },
   "SIG.AX": {
     "ticker": "SIG.AX",
@@ -1189,6 +1157,38 @@
     "ret5": -0.5202204208,
     "ret20": 12.1717064303,
     "median_turnover": 89180525.89260101
+  },
+  "APA.AX": {
+    "ticker": "APA.AX",
+    "company": "APA GROUP",
+    "price": 10.170000076293945,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-06-27",
+        "dividend": 0.3,
+        "split": 0
+      },
+      {
+        "date": "2025-12-30",
+        "dividend": 0.275,
+        "split": 0
+      },
+      {
+        "date": "2026-06-29",
+        "dividend": 0.305,
+        "split": 0
+      },
+      {
+        "date": "2026-12-30",
+        "dividend": 0.28,
+        "split": 0
+      }
+    ],
+    "ret1": 0.2958553447,
+    "ret5": 2.9638257137,
+    "ret20": -6.7722697977,
+    "median_turnover": 51074910.25148535
   },
   "TLC.AX": {
     "ticker": "TLC.AX",
@@ -1318,38 +1318,6 @@
     "ret20": 8.9600664614,
     "median_turnover": 29290758.38123703
   },
-  "SGP.AX": {
-    "ticker": "SGP.AX",
-    "company": "STOCKLAND",
-    "price": 4.519999980926514,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-06-27",
-        "dividend": 0.172,
-        "split": 0
-      },
-      {
-        "date": "2025-12-30",
-        "dividend": 0.09,
-        "split": 0
-      },
-      {
-        "date": "2026-06-29",
-        "dividend": 0.162,
-        "split": 0
-      },
-      {
-        "date": "2026-12-30",
-        "dividend": 0.092,
-        "split": 0
-      }
-    ],
-    "ret1": -0.3966532715,
-    "ret5": 0.9110509587,
-    "ret20": 3.865648149,
-    "median_turnover": 44102942.54830265
-  },
   "COH.AX": {
     "ticker": "COH.AX",
     "company": "COCHLEAR LTD",
@@ -1381,6 +1349,38 @@
     "ret5": 2.5385058778,
     "ret20": 15.7060391089,
     "median_turnover": 36085779.97955322
+  },
+  "SGP.AX": {
+    "ticker": "SGP.AX",
+    "company": "STOCKLAND",
+    "price": 4.519999980926514,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-06-27",
+        "dividend": 0.172,
+        "split": 0
+      },
+      {
+        "date": "2025-12-30",
+        "dividend": 0.09,
+        "split": 0
+      },
+      {
+        "date": "2026-06-29",
+        "dividend": 0.162,
+        "split": 0
+      },
+      {
+        "date": "2026-12-30",
+        "dividend": 0.092,
+        "split": 0
+      }
+    ],
+    "ret1": -0.3966532715,
+    "ret5": 0.9110509587,
+    "ret20": 3.865648149,
+    "median_turnover": 44102942.54830265
   },
   "ORI.AX": {
     "ticker": "ORI.AX",
@@ -1446,17 +1446,6 @@
     "ret20": 9.9652374837,
     "median_turnover": 31187528.83169365
   },
-  "NXT.AX": {
-    "ticker": "NXT.AX",
-    "company": "NEXTDC LTD",
-    "price": 12.9399995803833,
-    "date": "2026-12-30",
-    "actions": [],
-    "ret1": -4.5018494595,
-    "ret5": -3.2161578822,
-    "ret20": 32.3108377678,
-    "median_turnover": 50110046.863040924
-  },
   "VCX.AX": {
     "ticker": "VCX.AX",
     "company": "VICINITY CENTRES",
@@ -1489,38 +1478,6 @@
     "ret20": 5.8577347423,
     "median_turnover": 47392074.563946605
   },
-  "GPT.AX": {
-    "ticker": "GPT.AX",
-    "company": "GPT GROUP",
-    "price": 4.920000076293945,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-06-27",
-        "dividend": 0.12,
-        "split": 0
-      },
-      {
-        "date": "2025-12-30",
-        "dividend": 0.12,
-        "split": 0
-      },
-      {
-        "date": "2026-06-29",
-        "dividend": 0.1225,
-        "split": 0
-      },
-      {
-        "date": "2026-12-30",
-        "dividend": 0.1225,
-        "split": 0
-      }
-    ],
-    "ret1": 0.0508400043,
-    "ret5": 2.6998506282,
-    "ret20": 0.8512449249,
-    "median_turnover": 35045057.15953231
-  },
   "TNE.AX": {
     "ticker": "TNE.AX",
     "company": "TECHNOLOGY ONE LTD",
@@ -1552,6 +1509,49 @@
     "ret5": 2.2381139623,
     "ret20": 2.6849848365,
     "median_turnover": 43481693.08008766
+  },
+  "NXT.AX": {
+    "ticker": "NXT.AX",
+    "company": "NEXTDC LTD",
+    "price": 12.9399995803833,
+    "date": "2026-12-30",
+    "actions": [],
+    "ret1": -4.5018494595,
+    "ret5": -3.2161578822,
+    "ret20": 32.3108377678,
+    "median_turnover": 50110046.863040924
+  },
+  "GPT.AX": {
+    "ticker": "GPT.AX",
+    "company": "GPT GROUP",
+    "price": 4.920000076293945,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-06-27",
+        "dividend": 0.12,
+        "split": 0
+      },
+      {
+        "date": "2025-12-30",
+        "dividend": 0.12,
+        "split": 0
+      },
+      {
+        "date": "2026-06-29",
+        "dividend": 0.1225,
+        "split": 0
+      },
+      {
+        "date": "2026-12-30",
+        "dividend": 0.1225,
+        "split": 0
+      }
+    ],
+    "ret1": 0.0508400043,
+    "ret5": 2.6998506282,
+    "ret20": 0.8512449249,
+    "median_turnover": 35045057.15953231
   },
   "CHC.AX": {
     "ticker": "CHC.AX",
@@ -1634,38 +1634,6 @@
     "ret20": -2.630045277,
     "median_turnover": 27003827.24536228
   },
-  "SGH.AX": {
-    "ticker": "SGH.AX",
-    "company": "SGH LTD",
-    "price": 42.33000183105469,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-03-10",
-        "dividend": 0.3,
-        "split": 0
-      },
-      {
-        "date": "2025-09-11",
-        "dividend": 0.32,
-        "split": 0
-      },
-      {
-        "date": "2026-03-04",
-        "dividend": 0.32,
-        "split": 0
-      },
-      {
-        "date": "2026-09-10",
-        "dividend": 0.32,
-        "split": 0
-      }
-    ],
-    "ret1": -0.7735537214,
-    "ret5": 2.1476912014,
-    "ret20": 1.7059176295,
-    "median_turnover": 23626799.46599388
-  },
   "CDA.AX": {
     "ticker": "CDA.AX",
     "company": "CODAN LTD",
@@ -1735,6 +1703,38 @@
     "ret20": -3.0086502768,
     "median_turnover": 26592733.59876108
   },
+  "ALD.AX": {
+    "ticker": "ALD.AX",
+    "company": "AMPOL LTD",
+    "price": 34.77000045776367,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-03-07",
+        "dividend": 0.05,
+        "split": 0
+      },
+      {
+        "date": "2025-08-29",
+        "dividend": 0.4,
+        "split": 0
+      },
+      {
+        "date": "2026-03-06",
+        "dividend": 0.6,
+        "split": 0
+      },
+      {
+        "date": "2026-09-04",
+        "dividend": 1.85,
+        "split": 0
+      }
+    ],
+    "ret1": 1.3111910459,
+    "ret5": 2.6269166517,
+    "ret20": -2.3040171152,
+    "median_turnover": 52709373.30186081
+  },
   "SFR.AX": {
     "ticker": "SFR.AX",
     "company": "SANDFIRE RESOURCES LTD",
@@ -1751,6 +1751,38 @@
     "ret5": 0.8004248685,
     "ret20": 2.886703495,
     "median_turnover": 35819736.25620651
+  },
+  "SGH.AX": {
+    "ticker": "SGH.AX",
+    "company": "SGH LTD",
+    "price": 42.33000183105469,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-03-10",
+        "dividend": 0.3,
+        "split": 0
+      },
+      {
+        "date": "2025-09-11",
+        "dividend": 0.32,
+        "split": 0
+      },
+      {
+        "date": "2026-03-04",
+        "dividend": 0.32,
+        "split": 0
+      },
+      {
+        "date": "2026-09-10",
+        "dividend": 0.32,
+        "split": 0
+      }
+    ],
+    "ret1": -0.7735537214,
+    "ret5": 2.1476912014,
+    "ret20": 1.7059176295,
+    "median_turnover": 23626799.46599388
   },
   "JBH.AX": {
     "ticker": "JBH.AX",
@@ -1784,38 +1816,6 @@
     "ret20": -2.8031212282,
     "median_turnover": 34481665.66693115
   },
-  "ALD.AX": {
-    "ticker": "ALD.AX",
-    "company": "AMPOL LTD",
-    "price": 34.77000045776367,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-03-07",
-        "dividend": 0.05,
-        "split": 0
-      },
-      {
-        "date": "2025-08-29",
-        "dividend": 0.4,
-        "split": 0
-      },
-      {
-        "date": "2026-03-06",
-        "dividend": 0.6,
-        "split": 0
-      },
-      {
-        "date": "2026-09-04",
-        "dividend": 1.85,
-        "split": 0
-      }
-    ],
-    "ret1": 1.3111910459,
-    "ret5": 2.6269166517,
-    "ret20": -2.3040171152,
-    "median_turnover": 52709373.30186081
-  },
   "REA.AX": {
     "ticker": "REA.AX",
     "company": "REA GROUP LTD",
@@ -1847,6 +1847,23 @@
     "ret5": 1.2100301059,
     "ret20": 0.7993132419,
     "median_turnover": 28009453.111312866
+  },
+  "MIN.AX": {
+    "ticker": "MIN.AX",
+    "company": "MINERAL RESOURCES LTD",
+    "price": 44.27000045776367,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2026-09-08",
+        "dividend": 0.83,
+        "split": 0
+      }
+    ],
+    "ret1": -0.0225797692,
+    "ret5": -0.3825341454,
+    "ret20": 8.7714978573,
+    "median_turnover": 55093159.666900635
   },
   "MGR.AX": {
     "ticker": "MGR.AX",
@@ -1880,23 +1897,6 @@
     "ret20": 4.9394434541,
     "median_turnover": 26871198.018900216
   },
-  "MIN.AX": {
-    "ticker": "MIN.AX",
-    "company": "MINERAL RESOURCES LTD",
-    "price": 44.27000045776367,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2026-09-08",
-        "dividend": 0.83,
-        "split": 0
-      }
-    ],
-    "ret1": -0.0225797692,
-    "ret5": -0.3825341454,
-    "ret20": 8.7714978573,
-    "median_turnover": 55093159.666900635
-  },
   "RMS.AX": {
     "ticker": "RMS.AX",
     "company": "RAMELIUS RESOURCES LTD",
@@ -1929,38 +1929,6 @@
     "ret20": 6.3711918492,
     "median_turnover": 23685621.069777727
   },
-  "DXS.AX": {
-    "ticker": "DXS.AX",
-    "company": "DEXUS/AU",
-    "price": 6.389999866485596,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-06-27",
-        "dividend": 0.18,
-        "split": 0
-      },
-      {
-        "date": "2025-12-30",
-        "dividend": 0.193,
-        "split": 0
-      },
-      {
-        "date": "2026-06-29",
-        "dividend": 0.177,
-        "split": 0
-      },
-      {
-        "date": "2026-12-30",
-        "dividend": 0.193,
-        "split": 0
-      }
-    ],
-    "ret1": -0.1094332652,
-    "ret5": 4.1580436993,
-    "ret20": 9.3486530887,
-    "median_turnover": 25207338.169174433
-  },
   "CWY.AX": {
     "ticker": "CWY.AX",
     "company": "CLEANAWAY WASTE MANAGEMENT L",
@@ -1992,6 +1960,38 @@
     "ret5": 0.6600653833,
     "ret20": 1.3289023914,
     "median_turnover": 30739518.974269867
+  },
+  "DXS.AX": {
+    "ticker": "DXS.AX",
+    "company": "DEXUS/AU",
+    "price": 6.389999866485596,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-06-27",
+        "dividend": 0.18,
+        "split": 0
+      },
+      {
+        "date": "2025-12-30",
+        "dividend": 0.193,
+        "split": 0
+      },
+      {
+        "date": "2026-06-29",
+        "dividend": 0.177,
+        "split": 0
+      },
+      {
+        "date": "2026-12-30",
+        "dividend": 0.193,
+        "split": 0
+      }
+    ],
+    "ret1": -0.1094332652,
+    "ret5": 4.1580436993,
+    "ret20": 9.3486530887,
+    "median_turnover": 25207338.169174433
   },
   "AZJ.AX": {
     "ticker": "AZJ.AX",
@@ -2550,38 +2550,6 @@
     "ret20": 8.5962155075,
     "median_turnover": 17576626.22839117
   },
-  "VNT.AX": {
-    "ticker": "VNT.AX",
-    "company": "VENTIA SERVICES GROUP PTY LT",
-    "price": 5.409999847412109,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-02-27",
-        "dividend": 0.1063,
-        "split": 0
-      },
-      {
-        "date": "2025-08-28",
-        "dividend": 0.1071,
-        "split": 0
-      },
-      {
-        "date": "2026-02-24",
-        "dividend": 0.1254,
-        "split": 0
-      },
-      {
-        "date": "2026-08-27",
-        "dividend": 0.1176,
-        "split": 0
-      }
-    ],
-    "ret1": -0.3683237856,
-    "ret5": 3.2442764069,
-    "ret20": 12.4740106397,
-    "median_turnover": 16403652.352159739
-  },
   "REH.AX": {
     "ticker": "REH.AX",
     "company": "REECE LTD",
@@ -2650,6 +2618,38 @@
     "ret5": 1.3513500452,
     "ret20": 1.5228452608,
     "median_turnover": 10558952.18452549
+  },
+  "VNT.AX": {
+    "ticker": "VNT.AX",
+    "company": "VENTIA SERVICES GROUP PTY LT",
+    "price": 5.409999847412109,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-02-27",
+        "dividend": 0.1063,
+        "split": 0
+      },
+      {
+        "date": "2025-08-28",
+        "dividend": 0.1071,
+        "split": 0
+      },
+      {
+        "date": "2026-02-24",
+        "dividend": 0.1254,
+        "split": 0
+      },
+      {
+        "date": "2026-08-27",
+        "dividend": 0.1176,
+        "split": 0
+      }
+    ],
+    "ret1": -0.3683237856,
+    "ret5": 3.2442764069,
+    "ret20": 12.4740106397,
+    "median_turnover": 16403652.352159739
   },
   "AUB.AX": {
     "ticker": "AUB.AX",
@@ -2953,37 +2953,57 @@
     "ret20": 14.5038134596,
     "median_turnover": 11578144.975580215
   },
-  "RGN.AX": {
-    "ticker": "RGN.AX",
-    "company": "REGION GROUP",
-    "price": 2.4200000762939453,
+  "DBI.AX": {
+    "ticker": "DBI.AX",
+    "company": "DALRYMPLE BAY INFRASTRUCTURE",
+    "price": 5.769999980926514,
     "date": "2026-12-30",
     "actions": [
       {
-        "date": "2025-06-27",
-        "dividend": 0.07,
+        "date": "2025-02-28",
+        "dividend": 0.05625,
         "split": 0
       },
       {
-        "date": "2025-12-30",
-        "dividend": 0.069,
+        "date": "2025-05-26",
+        "dividend": 0.05875,
         "split": 0
       },
       {
-        "date": "2026-06-29",
-        "dividend": 0.072,
+        "date": "2025-08-28",
+        "dividend": 0.05875,
         "split": 0
       },
       {
-        "date": "2026-12-30",
-        "dividend": 0.072,
+        "date": "2025-12-04",
+        "dividend": 0.06125,
+        "split": 0
+      },
+      {
+        "date": "2026-02-27",
+        "dividend": 0.0675,
+        "split": 0
+      },
+      {
+        "date": "2026-05-25",
+        "dividend": 0.0675,
+        "split": 0
+      },
+      {
+        "date": "2026-08-28",
+        "dividend": 0.0675,
+        "split": 0
+      },
+      {
+        "date": "2026-11-30",
+        "dividend": 0.07155,
         "split": 0
       }
     ],
-    "ret1": -0.3294850532,
-    "ret5": 2.9654013181,
-    "ret20": 2.9654013181,
-    "median_turnover": 9980561.452274323
+    "ret1": 0.1736067994,
+    "ret5": 3.5906607379,
+    "ret20": 6.261513137,
+    "median_turnover": 5424811.511342764
   },
   "BRG.AX": {
     "ticker": "BRG.AX",
@@ -3017,6 +3037,38 @@
     "ret20": -1.7060382729,
     "median_turnover": 12031523.13041687
   },
+  "ILU.AX": {
+    "ticker": "ILU.AX",
+    "company": "ILUKA RESOURCES LTD",
+    "price": 6.78000020980835,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-03-04",
+        "dividend": 0.04,
+        "split": 0
+      },
+      {
+        "date": "2025-09-02",
+        "dividend": 0.02,
+        "split": 0
+      },
+      {
+        "date": "2026-03-05",
+        "dividend": 0.03,
+        "split": 0
+      },
+      {
+        "date": "2026-08-31",
+        "dividend": 0.03,
+        "split": 0
+      }
+    ],
+    "ret1": 3.6697285834,
+    "ret5": 9.5315048002,
+    "ret20": 17.098449991,
+    "median_turnover": 12979639.356812
+  },
   "ZIP.AX": {
     "ticker": "ZIP.AX",
     "company": "ZIP CO LTD",
@@ -3033,6 +3085,38 @@
     "ret5": 0.812275751,
     "ret20": 20.8874497076,
     "median_turnover": 30451167.207199574
+  },
+  "RGN.AX": {
+    "ticker": "RGN.AX",
+    "company": "REGION GROUP",
+    "price": 2.4200000762939453,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-06-27",
+        "dividend": 0.07,
+        "split": 0
+      },
+      {
+        "date": "2025-12-30",
+        "dividend": 0.069,
+        "split": 0
+      },
+      {
+        "date": "2026-06-29",
+        "dividend": 0.072,
+        "split": 0
+      },
+      {
+        "date": "2026-12-30",
+        "dividend": 0.072,
+        "split": 0
+      }
+    ],
+    "ret1": -0.3294850532,
+    "ret5": 2.9654013181,
+    "ret20": 2.9654013181,
+    "median_turnover": 9980561.452274323
   },
   "TPG.AX": {
     "ticker": "TPG.AX",
@@ -3097,58 +3181,6 @@
     "ret5": 4.1034261083,
     "ret20": 28.4327348112,
     "median_turnover": 7664253.784263611
-  },
-  "DBI.AX": {
-    "ticker": "DBI.AX",
-    "company": "DALRYMPLE BAY INFRASTRUCTURE",
-    "price": 5.769999980926514,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-02-28",
-        "dividend": 0.05625,
-        "split": 0
-      },
-      {
-        "date": "2025-05-26",
-        "dividend": 0.05875,
-        "split": 0
-      },
-      {
-        "date": "2025-08-28",
-        "dividend": 0.05875,
-        "split": 0
-      },
-      {
-        "date": "2025-12-04",
-        "dividend": 0.06125,
-        "split": 0
-      },
-      {
-        "date": "2026-02-27",
-        "dividend": 0.0675,
-        "split": 0
-      },
-      {
-        "date": "2026-05-25",
-        "dividend": 0.0675,
-        "split": 0
-      },
-      {
-        "date": "2026-08-28",
-        "dividend": 0.0675,
-        "split": 0
-      },
-      {
-        "date": "2026-11-30",
-        "dividend": 0.07155,
-        "split": 0
-      }
-    ],
-    "ret1": 0.1736067994,
-    "ret5": 3.5906607379,
-    "ret20": 6.261513137,
-    "median_turnover": 5424811.511342764
   },
   "CLW.AX": {
     "ticker": "CLW.AX",
@@ -3265,38 +3297,6 @@
     "ret5": 2.4788004979,
     "ret20": 12.4552593977,
     "median_turnover": 12657149.136619568
-  },
-  "ILU.AX": {
-    "ticker": "ILU.AX",
-    "company": "ILUKA RESOURCES LTD",
-    "price": 6.78000020980835,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-03-04",
-        "dividend": 0.04,
-        "split": 0
-      },
-      {
-        "date": "2025-09-02",
-        "dividend": 0.02,
-        "split": 0
-      },
-      {
-        "date": "2026-03-05",
-        "dividend": 0.03,
-        "split": 0
-      },
-      {
-        "date": "2026-08-31",
-        "dividend": 0.03,
-        "split": 0
-      }
-    ],
-    "ret1": 3.6697285834,
-    "ret5": 9.5315048002,
-    "ret20": 17.098449991,
-    "median_turnover": 12979639.356812
   },
   "RSG.AX": {
     "ticker": "RSG.AX",
@@ -3420,38 +3420,6 @@
     "ret20": 14.1342793693,
     "median_turnover": 17638116.362985373
   },
-  "BWP.AX": {
-    "ticker": "BWP.AX",
-    "company": "BWP PROPERTY GROUP LTD",
-    "price": 3.8499999046325684,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-06-27",
-        "dividend": 0.094186,
-        "split": 0
-      },
-      {
-        "date": "2025-12-30",
-        "dividend": 0.095482,
-        "split": 0
-      },
-      {
-        "date": "2026-06-29",
-        "dividend": 0.0983,
-        "split": 0
-      },
-      {
-        "date": "2026-12-30",
-        "dividend": 0.0987,
-        "split": 0
-      }
-    ],
-    "ret1": 0.4880757115,
-    "ret5": 2.3104070863,
-    "ret20": 4.752824172,
-    "median_turnover": 4060480.4329499006
-  },
   "NEU.AX": {
     "ticker": "NEU.AX",
     "company": "NEUREN PHARMACEUTICALS LTD",
@@ -3468,58 +3436,6 @@
     "ret5": -1.3333299425,
     "ret20": 22.1122133679,
     "median_turnover": 6278054.863544464
-  },
-  "HDN.AX": {
-    "ticker": "HDN.AX",
-    "company": "HOMECO DAILY NEEDS REIT",
-    "price": 1.2799999713897705,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-03-28",
-        "dividend": 0.02125,
-        "split": 0
-      },
-      {
-        "date": "2025-06-27",
-        "dividend": 0.02125,
-        "split": 0
-      },
-      {
-        "date": "2025-09-29",
-        "dividend": 0.0215,
-        "split": 0
-      },
-      {
-        "date": "2025-12-30",
-        "dividend": 0.0215,
-        "split": 0
-      },
-      {
-        "date": "2026-03-30",
-        "dividend": 0.0215,
-        "split": 0
-      },
-      {
-        "date": "2026-06-29",
-        "dividend": 0.0215,
-        "split": 0
-      },
-      {
-        "date": "2026-09-29",
-        "dividend": 0.0215,
-        "split": 0
-      },
-      {
-        "date": "2026-12-30",
-        "dividend": 0.0215,
-        "split": 0
-      }
-    ],
-    "ret1": 0.1173258143,
-    "ret5": 2.8873649039,
-    "ret20": 8.9142382199,
-    "median_turnover": 5648219.74985069
   },
   "HVN.AX": {
     "ticker": "HVN.AX",
@@ -3552,6 +3468,38 @@
     "ret5": 2.842380795,
     "ret20": -2.4509781006,
     "median_turnover": 12467514.807586193
+  },
+  "BWP.AX": {
+    "ticker": "BWP.AX",
+    "company": "BWP PROPERTY GROUP LTD",
+    "price": 3.8499999046325684,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-06-27",
+        "dividend": 0.094186,
+        "split": 0
+      },
+      {
+        "date": "2025-12-30",
+        "dividend": 0.095482,
+        "split": 0
+      },
+      {
+        "date": "2026-06-29",
+        "dividend": 0.0983,
+        "split": 0
+      },
+      {
+        "date": "2026-12-30",
+        "dividend": 0.0987,
+        "split": 0
+      }
+    ],
+    "ret1": 0.4880757115,
+    "ret5": 2.3104070863,
+    "ret20": 4.752824172,
+    "median_turnover": 4060480.4329499006
   },
   "ORA.AX": {
     "ticker": "ORA.AX",
@@ -3671,37 +3619,57 @@
     "ret20": 0.3367000124,
     "median_turnover": 14878558.245202303
   },
-  "PPT.AX": {
-    "ticker": "PPT.AX",
-    "company": "PERPETUAL LTD",
-    "price": 18.06999969482422,
+  "HDN.AX": {
+    "ticker": "HDN.AX",
+    "company": "HOMECO DAILY NEEDS REIT",
+    "price": 1.2799999713897705,
     "date": "2026-12-30",
     "actions": [
       {
-        "date": "2025-03-13",
-        "dividend": 0.61,
+        "date": "2025-03-28",
+        "dividend": 0.02125,
         "split": 0
       },
       {
-        "date": "2025-09-11",
-        "dividend": 0.54,
+        "date": "2025-06-27",
+        "dividend": 0.02125,
         "split": 0
       },
       {
-        "date": "2026-03-12",
-        "dividend": 0.59,
+        "date": "2025-09-29",
+        "dividend": 0.0215,
         "split": 0
       },
       {
-        "date": "2026-09-10",
-        "dividend": 0.63,
+        "date": "2025-12-30",
+        "dividend": 0.0215,
+        "split": 0
+      },
+      {
+        "date": "2026-03-30",
+        "dividend": 0.0215,
+        "split": 0
+      },
+      {
+        "date": "2026-06-29",
+        "dividend": 0.0215,
+        "split": 0
+      },
+      {
+        "date": "2026-09-29",
+        "dividend": 0.0215,
+        "split": 0
+      },
+      {
+        "date": "2026-12-30",
+        "dividend": 0.0215,
         "split": 0
       }
     ],
-    "ret1": -0.4955955581,
-    "ret5": 1.8028151821,
-    "ret20": -1.5258892688,
-    "median_turnover": 3360003.7054023743
+    "ret1": 0.1173258143,
+    "ret5": 2.8873649039,
+    "ret20": 8.9142382199,
+    "median_turnover": 5648219.74985069
   },
   "SRG.AX": {
     "ticker": "SRG.AX",
@@ -3798,6 +3766,38 @@
     "ret5": 2.9255291323,
     "ret20": 17.6291772167,
     "median_turnover": 5291842.192174196
+  },
+  "PPT.AX": {
+    "ticker": "PPT.AX",
+    "company": "PERPETUAL LTD",
+    "price": 18.06999969482422,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-03-13",
+        "dividend": 0.61,
+        "split": 0
+      },
+      {
+        "date": "2025-09-11",
+        "dividend": 0.54,
+        "split": 0
+      },
+      {
+        "date": "2026-03-12",
+        "dividend": 0.59,
+        "split": 0
+      },
+      {
+        "date": "2026-09-10",
+        "dividend": 0.63,
+        "split": 0
+      }
+    ],
+    "ret1": -0.4955955581,
+    "ret5": 1.8028151821,
+    "ret20": -1.5258892688,
+    "median_turnover": 3360003.7054023743
   },
   "LOV.AX": {
     "ticker": "LOV.AX",
@@ -4630,38 +4630,6 @@
     "ret20": -3.4285681588,
     "median_turnover": 3831867.1084572673
   },
-  "LLC.AX": {
-    "ticker": "LLC.AX",
-    "company": "LENDLEASE GROUP",
-    "price": 1.774999976158142,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-02-21",
-        "dividend": 0.06044,
-        "split": 0
-      },
-      {
-        "date": "2025-08-22",
-        "dividend": 0.16956,
-        "split": 0
-      },
-      {
-        "date": "2026-02-27",
-        "dividend": 0.062046,
-        "split": 0
-      },
-      {
-        "date": "2026-08-21",
-        "dividend": 0.095478,
-        "split": 0
-      }
-    ],
-    "ret1": -1.3888876011,
-    "ret5": -0.5602235658,
-    "ret20": 14.147912285,
-    "median_turnover": 6725482.4206441045
-  },
   "BVS.AX": {
     "ticker": "BVS.AX",
     "company": "BRAVURA SOLUTIONS LTD",
@@ -5117,6 +5085,38 @@
     "ret20": 2.9341783952,
     "median_turnover": 5600689.802253246
   },
+  "LLC.AX": {
+    "ticker": "LLC.AX",
+    "company": "LENDLEASE GROUP",
+    "price": 1.774999976158142,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-02-21",
+        "dividend": 0.06044,
+        "split": 0
+      },
+      {
+        "date": "2025-08-22",
+        "dividend": 0.16956,
+        "split": 0
+      },
+      {
+        "date": "2026-02-27",
+        "dividend": 0.062046,
+        "split": 0
+      },
+      {
+        "date": "2026-08-21",
+        "dividend": 0.095478,
+        "split": 0
+      }
+    ],
+    "ret1": -1.3888876011,
+    "ret5": -0.5602235658,
+    "ret20": 14.147912285,
+    "median_turnover": 6725482.4206441045
+  },
   "GNP.AX": {
     "ticker": "GNP.AX",
     "company": "GENUSPLUS GROUP LTD",
@@ -5456,17 +5456,6 @@
     "ret5": -1.7094001419,
     "ret20": 11.6504862235,
     "median_turnover": 5830819.905155659
-  },
-  "PXA.AX": {
-    "ticker": "PXA.AX",
-    "company": "PEXA GROUP LTD",
-    "price": 7.059999942779541,
-    "date": "2026-12-30",
-    "actions": [],
-    "ret1": -1.6713076383,
-    "ret5": -0.8426958391,
-    "ret20": 11.1811031309,
-    "median_turnover": 4313016.829948664
   },
   "NEC.AX": {
     "ticker": "NEC.AX",
@@ -5813,17 +5802,6 @@
     "ret20": -1.6746339162,
     "median_turnover": 1555402.8005495071
   },
-  "DYL.AX": {
-    "ticker": "DYL.AX",
-    "company": "DEEP YELLOW LTD",
-    "price": 0.7300000190734863,
-    "date": "2026-12-30",
-    "actions": [],
-    "ret1": -3.9473647061,
-    "ret5": -5.8064462541,
-    "ret20": 8.1481490639,
-    "median_turnover": 5942904.862058818
-  },
   "NAN.AX": {
     "ticker": "NAN.AX",
     "company": "NANOSONICS LTD",
@@ -5920,17 +5898,6 @@
     "ret5": -2.5078420279,
     "ret20": -1.2698475892,
     "median_turnover": 3304575.4104036093
-  },
-  "SLX.AX": {
-    "ticker": "SLX.AX",
-    "company": "SILEX SYSTEMS LTD",
-    "price": 3.049999952316284,
-    "date": "2026-12-30",
-    "actions": [],
-    "ret1": -2.8662468019,
-    "ret5": -8.1325297095,
-    "ret20": 12.1323500086,
-    "median_turnover": 5151047.282460928
   },
   "HSN.AX": {
     "ticker": "HSN.AX",
@@ -6214,6 +6181,17 @@
     "ret20": 18.6046469721,
     "median_turnover": 4901674.2093387395
   },
+  "PXA.AX": {
+    "ticker": "PXA.AX",
+    "company": "PEXA GROUP LTD",
+    "price": 7.059999942779541,
+    "date": "2026-12-30",
+    "actions": [],
+    "ret1": -1.6713076383,
+    "ret5": -0.8426958391,
+    "ret20": 11.1811031309,
+    "median_turnover": 4313016.829948664
+  },
   "RIC.AX": {
     "ticker": "RIC.AX",
     "company": "RIDLEY CORP LTD",
@@ -6277,63 +6255,6 @@
     "ret5": 1.4005589146,
     "ret20": 8.3832328918,
     "median_turnover": 1059048.6283694506
-  },
-  "CMW.AX": {
-    "ticker": "CMW.AX",
-    "company": "CROMWELL PROPERTY GROUP",
-    "price": 1.9700000286102295,
-    "date": "2026-12-30",
-    "actions": [
-      {
-        "date": "2025-03-28",
-        "dividend": 0.0375,
-        "split": 0
-      },
-      {
-        "date": "2025-06-27",
-        "dividend": 0.0375,
-        "split": 0
-      },
-      {
-        "date": "2025-09-29",
-        "dividend": 0.0375,
-        "split": 0
-      },
-      {
-        "date": "2025-12-30",
-        "dividend": 0.0375,
-        "split": 0
-      },
-      {
-        "date": "2026-03-31",
-        "dividend": 0.0375,
-        "split": 0
-      },
-      {
-        "date": "2026-06-29",
-        "dividend": 0.0375,
-        "split": 0
-      },
-      {
-        "date": "2026-09-29",
-        "dividend": 0.03875,
-        "split": 0
-      },
-      {
-        "date": "2026-11-19",
-        "dividend": 0,
-        "split": 0.2
-      },
-      {
-        "date": "2026-12-30",
-        "dividend": 0.03875,
-        "split": 0
-      }
-    ],
-    "ret1": -1.0671633995,
-    "ret5": -1.0671633995,
-    "ret20": 17.446578003,
-    "median_turnover": 2455396.4923690557
   },
   "CQE.AX": {
     "ticker": "CQE.AX",
@@ -6715,6 +6636,17 @@
     "ret20": -7.792200554,
     "median_turnover": 2143827.791614294
   },
+  "TPW.AX": {
+    "ticker": "TPW.AX",
+    "company": "TEMPLE & WEBSTER GROUP LTD",
+    "price": 6.28000020980835,
+    "date": "2026-12-30",
+    "actions": [],
+    "ret1": -3.3846121568,
+    "ret5": 0.6410326948,
+    "ret20": -7.7826686846,
+    "median_turnover": 4220889.406521559
+  },
   "ELV.AX": {
     "ticker": "ELV.AX",
     "company": "ELEVRA LITHIUM LTD",
@@ -6732,16 +6664,16 @@
     "ret20": 15.1006726444,
     "median_turnover": 8850953.399299622
   },
-  "TPW.AX": {
-    "ticker": "TPW.AX",
-    "company": "TEMPLE & WEBSTER GROUP LTD",
-    "price": 6.28000020980835,
+  "DYL.AX": {
+    "ticker": "DYL.AX",
+    "company": "DEEP YELLOW LTD",
+    "price": 0.7300000190734863,
     "date": "2026-12-30",
     "actions": [],
-    "ret1": -3.3846121568,
-    "ret5": 0.6410326948,
-    "ret20": -7.7826686846,
-    "median_turnover": 4220889.406521559
+    "ret1": -3.9473647061,
+    "ret5": -5.8064462541,
+    "ret20": 8.1481490639,
+    "median_turnover": 5942904.862058818
   },
   "AEF.AX": {
     "ticker": "AEF.AX",
@@ -6834,6 +6766,17 @@
     "ret5": 17.4603198631,
     "ret20": 4.2253566058,
     "median_turnover": 3597093.4796985835
+  },
+  "SLX.AX": {
+    "ticker": "SLX.AX",
+    "company": "SILEX SYSTEMS LTD",
+    "price": 3.049999952316284,
+    "date": "2026-12-30",
+    "actions": [],
+    "ret1": -2.8662468019,
+    "ret5": -8.1325297095,
+    "ret20": 12.1323500086,
+    "median_turnover": 5151047.282460928
   },
   "SKS.AX": {
     "ticker": "SKS.AX",
@@ -7083,6 +7026,63 @@
     "ret5": -1.1210805002,
     "ret20": -3.0769304935,
     "median_turnover": 1703651.202823162
+  },
+  "CMW.AX": {
+    "ticker": "CMW.AX",
+    "company": "CROMWELL PROPERTY GROUP",
+    "price": 1.9700000286102295,
+    "date": "2026-12-30",
+    "actions": [
+      {
+        "date": "2025-03-28",
+        "dividend": 0.0375,
+        "split": 0
+      },
+      {
+        "date": "2025-06-27",
+        "dividend": 0.0375,
+        "split": 0
+      },
+      {
+        "date": "2025-09-29",
+        "dividend": 0.0375,
+        "split": 0
+      },
+      {
+        "date": "2025-12-30",
+        "dividend": 0.0375,
+        "split": 0
+      },
+      {
+        "date": "2026-03-31",
+        "dividend": 0.0375,
+        "split": 0
+      },
+      {
+        "date": "2026-06-29",
+        "dividend": 0.0375,
+        "split": 0
+      },
+      {
+        "date": "2026-09-29",
+        "dividend": 0.03875,
+        "split": 0
+      },
+      {
+        "date": "2026-11-19",
+        "dividend": 0,
+        "split": 0.2
+      },
+      {
+        "date": "2026-12-30",
+        "dividend": 0.03875,
+        "split": 0
+      }
+    ],
+    "ret1": -1.0671633995,
+    "ret5": -1.0671633995,
+    "ret20": 17.446578003,
+    "median_turnover": 2455396.4923690557
   },
   "DVP.AX": {
     "ticker": "DVP.AX",
