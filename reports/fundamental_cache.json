@@ -2423,13 +2423,20 @@
     "industry": "Oil & Gas Refining & Marketing",
     "fundamental_currency": "AUD",
     "fundamental_period": "2026-06-30",
-    "fundamental_fetched": "2026-12-21",
+    "fundamental_fetched": "2026-12-31",
     "fundamental_source": "https://au.finance.yahoo.com/quote/VEA.AX/financials/",
     "net_income": 226300000.0,
     "free_cash_flow": 536137504.0,
     "operating_cash_flow": 980499968.0,
     "total_cash": 241800000.0,
-    "total_debt": 5570599936.0
+    "total_debt": 5570599936.0,
+    "ebitda": 1483000064.0,
+    "f_score": 3,
+    "f_score_tests": 9,
+    "f_score_detail": "\u2717 Profitable; \u2713 Cash generative; \u2717 Return on assets rising; \u2713 Cash flow exceeds profit; \u2717 Debt ratio not rising; \u2717 Current ratio rising; \u2717 No material share issue; \u2713 Gross margin rising; \u2717 Asset turnover rising",
+    "f_score_period": "2025-12-31",
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   },
   "EMR.AX": {
     "sector": "Basic Materials",
@@ -3062,5 +3069,39 @@
     "operating_cash_flow": 889699968.0,
     "total_cash": 213000000.0,
     "total_debt": 632300032.0
+  },
+  "CIP.AX": {
+    "sector": "Real Estate",
+    "industry": "REIT - Industrial",
+    "fundamental_currency": "AUD",
+    "fundamental_period": "2026-06-30",
+    "fundamental_fetched": "2026-12-31",
+    "fundamental_source": "https://au.finance.yahoo.com/quote/CIP.AX/financials/",
+    "net_income": 160382000.0,
+    "free_cash_flow": 15003375.0,
+    "operating_cash_flow": 95676000.0,
+    "total_cash": 14097000.0,
+    "total_debt": 1392889984.0,
+    "ebitda": null
+  },
+  "TAH.AX": {
+    "sector": "Consumer Cyclical",
+    "industry": "Gambling",
+    "fundamental_currency": "AUD",
+    "fundamental_period": "2026-06-30",
+    "fundamental_fetched": "2026-12-31",
+    "fundamental_source": "https://au.finance.yahoo.com/quote/TAH.AX/financials/",
+    "net_income": 46300000.0,
+    "free_cash_flow": 161624992.0,
+    "operating_cash_flow": 309300000.0,
+    "total_cash": 305800000.0,
+    "total_debt": 832000000.0,
+    "ebitda": 300700000.0,
+    "f_score": 8,
+    "f_score_tests": 9,
+    "f_score_detail": "\u2713 Profitable; \u2713 Cash generative; \u2713 Return on assets rising; \u2713 Cash flow exceeds profit; \u2713 Debt ratio not rising; \u2713 Current ratio rising; \u2713 No material share issue; \u2717 Gross margin rising; \u2713 Asset turnover rising",
+    "f_score_period": "2026-06-30",
+    "f_score_fetched": "2026-12-31",
+    "f_score_method": 2
   }
 }

@@ -754,5 +754,173 @@
     "covered_from": "2026-11-03",
     "fetched": "2026-12-31",
     "status": "fetched"
+  },
+  "VEA.AX": {
+    "items": [
+      {
+        "date": "2026-12-23",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178451-3A709750"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03177391-3A709538"
+      },
+      {
+        "date": "2026-12-18",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03176567-3A709373"
+      },
+      {
+        "date": "2026-12-17",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03176110-3A709290"
+      },
+      {
+        "date": "2026-12-17",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03175584-3A709178"
+      }
+    ],
+    "covered_from": "2026-12-17",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "CIP.AX": {
+    "items": [
+      {
+        "date": "2026-12-04",
+        "headline": "Dividend/Distribution - CIP",
+        "type": "DISTRIBUTION ANNOUNCEMENT",
+        "sensitive": false,
+        "key": "2924-03170820-2A1714816"
+      },
+      {
+        "date": "2026-12-04",
+        "headline": "December 2026 Distribution Declaration",
+        "type": "DISTRIBUTION ANNOUNCEMENT",
+        "sensitive": true,
+        "key": "2924-03170819-2A1714820"
+      },
+      {
+        "date": "2026-10-20",
+        "headline": "Ceasing to be a substantial holder from MUFG",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03150714-2A1705143"
+      },
+      {
+        "date": "2026-10-19",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03150180-2A1704924"
+      },
+      {
+        "date": "2026-10-15",
+        "headline": "Q1 FY27 Operating Update",
+        "type": "PERIODIC REPORTS",
+        "sensitive": true,
+        "key": "2924-03148603-2A1704149"
+      }
+    ],
+    "covered_from": "2026-10-15",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "ALK.AX": {
+    "items": [
+      {
+        "date": "2026-12-22",
+        "headline": "Change of Director's Interest Notice - B Mills",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03177753-6A1361788"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Application for quotation of securities - ALK",
+        "type": "ISSUED CAPITAL",
+        "sensitive": false,
+        "key": "2924-03177379-6A1361632"
+      },
+      {
+        "date": "2026-12-15",
+        "headline": "Change of Director's Interest Notice - B Mills",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03174946-6A1360653"
+      },
+      {
+        "date": "2026-12-09",
+        "headline": "Alkane Drills 73.3m @ 2.7g/t Gold at Nagambie",
+        "type": "PROGRESS REPORT",
+        "sensitive": true,
+        "key": "2924-03172592-6A1359653"
+      },
+      {
+        "date": "2026-11-18",
+        "headline": "Swiss Mining Institute Conference Presentation",
+        "type": "PERIODIC REPORTS",
+        "sensitive": false,
+        "key": "2924-03163411-6A1355694"
+      }
+    ],
+    "covered_from": "2026-11-18",
+    "fetched": "2026-12-31",
+    "status": "fetched"
+  },
+  "TAH.AX": {
+    "items": [
+      {
+        "date": "2026-12-24",
+        "headline": "Change in substantial holding",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178552-3A709764"
+      },
+      {
+        "date": "2026-12-23",
+        "headline": "Becoming a substantial holder from MUFG",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03178468-3A709754"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Becoming a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03177363-3A709534"
+      },
+      {
+        "date": "2026-12-21",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03176846-3A709431"
+      },
+      {
+        "date": "2026-12-18",
+        "headline": "Ceasing to be a substantial holder",
+        "type": "SECURITY HOLDER DETAILS",
+        "sensitive": false,
+        "key": "2924-03176644-3A709385"
+      }
+    ],
+    "covered_from": "2026-12-18",
+    "fetched": "2026-12-31",
+    "status": "fetched"
   }
 }

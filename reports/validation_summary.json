@@ -2,7 +2,7 @@
   "as_of": "2026-12-31",
   "settings_version": "2027-01-v2.1",
   "benchmark": "A300.AX",
-  "prospective_events": 0,
+  "prospective_events": 4,
   "legacy_events": 794,
   "unavailable_or_stale": 7,
   "minimum_blocks": 6,
@@ -11,7 +11,7 @@
     {
       "key": "v2_focus",
       "label": "New rules: focus list",
-      "signals": 0,
+      "signals": 2,
       "horizons": {
         "5d": {
           "events": 0,
@@ -278,7 +278,7 @@
     {
       "key": "excluded",
       "label": "What the new rules rejected",
-      "signals": 0,
+      "signals": 1,
       "horizons": {
         "5d": {
           "events": 0,
@@ -459,13 +459,13 @@
       "signals": 199,
       "horizons": {
         "5d": {
-          "events": 193,
-          "blocks": 14,
-          "mean_pp": -0.61,
-          "median_pp": -0.85,
-          "low_pp": -2.26,
-          "high_pp": 1.18,
-          "beat_pct": 45.6,
+          "events": 195,
+          "blocks": 15,
+          "mean_pp": -0.53,
+          "median_pp": -0.72,
+          "low_pp": -2.21,
+          "high_pp": 1.28,
+          "beat_pct": 46.2,
           "verdict": "No clear difference"
         },
         "20d": {
@@ -479,13 +479,13 @@
           "verdict": "Too early to judge"
         },
         "60d": {
-          "events": 29,
+          "events": 30,
           "blocks": 2,
-          "mean_pp": -14.87,
-          "median_pp": -16.33,
+          "mean_pp": -13.63,
+          "median_pp": -15.11,
           "low_pp": null,
           "high_pp": null,
-          "beat_pct": 20.7,
+          "beat_pct": 23.3,
           "verdict": "Too early to judge"
         },
         "12m": {
@@ -531,13 +531,13 @@
           "verdict": "Too early to judge"
         },
         "60d": {
-          "events": 29,
+          "events": 30,
           "blocks": 2,
-          "mean_pp": -17.5,
-          "median_pp": -18.09,
+          "mean_pp": -16.21,
+          "median_pp": -17.47,
           "low_pp": null,
           "high_pp": null,
-          "beat_pct": 13.8,
+          "beat_pct": 16.7,
           "verdict": "Too early to judge"
         }
       }
