@@ -9,14 +9,17 @@ from pathlib import Path
 import pandas as pd
 import yfinance as yf
 
+from market_time import completed
 from monitor_metrics import as_number
+from quality import QUALITY_FIELDS, fetch_f_score, fx_to_aud, valuation
+from research_settings import ROOT, SETTINGS
 
-ROOT = Path(__file__).resolve().parent
-SETTINGS = json.loads((ROOT / "config/research_settings.json").read_text(encoding="utf-8"))
 CACHE_PATH = ROOT / "reports/fundamental_cache.json"
 STATE_PATH = ROOT / "reports/alert_state.json"
 BENCHMARKS: dict[str, pd.DataFrame] = {}
 FUNDAMENTALS: dict | None = None
+# Latest completed-session price, returns and liquidity for every scanned company.
+MARKS: dict[str, dict] = {}
 
 RESEARCH_COLUMNS = [
     "settings_version", "three_month_pct", "six_month_pct", "twelve_month_pct",
@@ -104,7 +107,7 @@ def price_context(history: pd.DataFrame) -> dict:
 def benchmark_history(ticker: str) -> pd.DataFrame:
     if ticker not in BENCHMARKS:
         try:
-            BENCHMARKS[ticker] = yf.Ticker(ticker).history(period="2y", auto_adjust=True)
+            BENCHMARKS[ticker] = completed(yf.Ticker(ticker).history(period="2y", auto_adjust=True))
         except Exception:
             BENCHMARKS[ticker] = pd.DataFrame()
     return BENCHMARKS[ticker]
@@ -157,7 +160,7 @@ def snapshot_from_info(info: dict, ticker: str, today: str) -> dict:
         "fundamental_fetched": today,
         "fundamental_source": f"https://au.finance.yahoo.com/quote/{ticker}/financials/",
     }
-    for field, yahoo in {"net_income": "netIncomeToCommon", "free_cash_flow": "freeCashflow", "operating_cash_flow": "operatingCashflow", "total_cash": "totalCash", "total_debt": "totalDebt"}.items():
+    for field, yahoo in {"net_income": "netIncomeToCommon", "free_cash_flow": "freeCashflow", "operating_cash_flow": "operatingCashflow", "total_cash": "totalCash", "total_debt": "totalDebt", "ebitda": "ebitda"}.items():
         result[field] = as_number(info.get(yahoo))
     return result
 
@@ -174,15 +177,29 @@ def fundamental_snapshot(stock: yf.Ticker, ticker: str, today: str) -> dict:
         try:
             info = stock.get_info()
             if isinstance(info, dict) and any(as_number(info.get(key)) is not None for key in ("netIncomeToCommon", "totalCash", "totalDebt")):
-                cached = snapshot_from_info(info, ticker, today)
+                # Annual statements change once a year, so their score has its own cache.
+                cached = {**{key: cached[key] for key in QUALITY_FIELDS if key in cached}, **snapshot_from_info(info, ticker, today)}
                 FUNDAMENTALS[ticker] = cached
                 write_json(CACHE_PATH, FUNDAMENTALS)
                 status = "fetched"
         except Exception:
             pass
+    if cached and cached.get("sector") not in {"Financial Services", "Real Estate"}:
+        scored = pd.to_datetime(cached.get("f_score_fetched"), errors="coerce")
+        if pd.isna(scored) or (pd.Timestamp(today) - scored).days >= SETTINGS["v2"]["f_score_cache_days"]:
+            result = fetch_f_score(stock)
+            if result:
+                cached = {**cached, **result, "f_score_fetched": today}
+                FUNDAMENTALS[ticker] = cached
+                write_json(CACHE_PATH, FUNDAMENTALS)
     result = dict(cached)
     result["fundamental_status"] = status
     return result
+
+
+def sector_map() -> dict[str, str]:
+    """Sectors recorded so far; used to find peers for the sector comparison."""
+    return {ticker: entry.get("sector", "") for ticker, entry in (FUNDAMENTALS or read_json(CACHE_PATH)).items() if entry.get("sector")}
 
 
 def evidence_gate(row: dict) -> dict:
@@ -223,10 +240,15 @@ def evidence_gate(row: dict) -> dict:
 
 def enrich_signal(row: dict, stock: yf.Ticker, history: pd.DataFrame, today: str) -> dict:
     row.update(fundamental_snapshot(stock, row["ticker"], today))
+    row.update(valuation(row, fx_to_aud(row.get("fundamental_currency"))))
     row.update(market_context(history, row.get("sector", ""), today))
     row.update(evidence_gate(row))
     row["universe_lane"] = "baseline_a300"
     return row
+
+
+def text(value) -> str:
+    return "" if value is None or value != value else str(value)
 
 
 def annotate_alerts(frame: pd.DataFrame, today: str, path: Path = STATE_PATH) -> pd.DataFrame:
@@ -248,11 +270,17 @@ def annotate_alerts(frame: pd.DataFrame, today: str, path: Path = STATE_PATH) ->
             prior_price, price = as_number(previous.get("last_price")), as_number(row.get("last_price"))
             if prior_price and price and abs(price / prior_price - 1) * 100 >= SETTINGS["material_price_change_pct"]:
                 reasons.append("Price moved at least 5% since last alert")
-            for field, description in (("signal_type", "Threshold category changed"), ("avoid_flags", "Headline investigation terms changed"), ("research_lane", "Financial research lane changed"), ("investigation_flags", "Evidence/data status changed"), ("market_context", "Market regime changed")):
-                if str(row.get(field) or "") != str(previous.get(field) or ""):
+            # Data gaps, fading signals and routine context changes are not news.
+            if row.get("signal_type") == "candidate" and previous.get("signal_type") == "near_miss":
+                reasons.append("Upgraded to candidate")
+            for field, description in (("research_lane", "Financial research lane changed"), ("v2_tier", "Research tier changed"), ("cause", "Likely cause changed")):
+                old, current = text(previous.get(field)), text(row.get(field))
+                if old and current and old != current and "unknown" not in (old, current) and "unclassified_missing_data" not in (old, current):
                     reasons.append(description)
-            if abs((as_number(row.get("attention_score")) or 0) - (as_number(previous.get("attention_score")) or 0)) >= SETTINGS["material_score_change"]:
-                reasons.append("Attention score changed materially")
+            if row.get("market_context") == "systemic_selloff" and previous.get("market_context") == "no_systemic_trigger":
+                reasons.append("Market-wide sell-off began")
+            if (as_number(row.get("attention_score")) or 0) - (as_number(previous.get("attention_score")) or 0) >= SETTINGS["material_score_change"]:
+                reasons.append("Attention score rose materially")
             for field in ("net_income", "free_cash_flow", "total_cash", "total_debt"):
                 old, current = as_number(previous.get(field)), as_number(row.get(field))
                 if old is not None and current is not None and abs(current - old) > max(abs(old) * .1, 1):
@@ -266,7 +294,7 @@ def annotate_alerts(frame: pd.DataFrame, today: str, path: Path = STATE_PATH) ->
             reason = "; ".join(reasons) if reasons else "No material change since last alert"
         out.at[index, "alert_status"], out.at[index, "alert_reason"] = status, reason
         if reasons:
-            fields = ("last_price", "attention_score", "signal_type", "avoid_flags", "research_lane", "investigation_flags", "market_context", "net_income", "free_cash_flow", "total_cash", "total_debt")
+            fields = ("last_price", "attention_score", "signal_type", "avoid_flags", "research_lane", "v2_tier", "cause", "investigation_flags", "market_context", "net_income", "free_cash_flow", "total_cash", "total_debt")
             previous = {key: (None if pd.isna(row.get(key)) else row.get(key)) for key in fields}
             previous.update(alert_date=today, alert_status=status, alert_reason=reason)
         previous["last_seen"] = today

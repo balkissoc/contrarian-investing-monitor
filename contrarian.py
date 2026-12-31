@@ -19,7 +19,10 @@ import requests
 import yfinance as yf
 
 from monitor_metrics import attention_band, attention_score, risk_gate
-from research import RESEARCH_COLUMNS, SETTINGS, annotate_alerts
+import strategy_v2
+from announcements import company_specific
+from market_time import completed
+from research import MARKS, RESEARCH_COLUMNS, SETTINGS, annotate_alerts, sector_map
 
 try:
     from openai import OpenAI
@@ -48,8 +51,8 @@ MAX_OPENAI_CLASSIFICATIONS = int(os.getenv("MAX_OPENAI_CLASSIFICATIONS", "12"))
 YFINANCE_SLEEP_SECONDS = float(os.getenv("YFINANCE_SLEEP_SECONDS", "0.05"))
 
 SEND_EMAIL = os.getenv("SEND_EMAIL", "true").lower() in {"1", "true", "yes"}
-EMAIL_TO = os.getenv("EMAIL_TO", "balkissoc@gmail.com")
 EMAIL_FROM = os.getenv("EMAIL_FROM") or os.getenv("SMTP_USERNAME")
+EMAIL_TO = os.getenv("EMAIL_TO") or EMAIL_FROM
 SMTP_HOST = os.getenv("SMTP_HOST", "smtp.gmail.com")
 SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
 SMTP_USERNAME = os.getenv("SMTP_USERNAME")
@@ -112,7 +115,7 @@ REPORT_COLUMNS = [
     "openai_rationale",
     "manual_review_notes",
     "error",
-] + RESEARCH_COLUMNS
+] + RESEARCH_COLUMNS + strategy_v2.V2_COLUMNS
 
 PERFORMANCE_COLUMNS = [
     "signal_date",
@@ -138,6 +141,9 @@ PERFORMANCE_COLUMNS = [
     "research_lane_at_signal",
     "market_context_at_signal",
     "settings_version_at_signal",
+    "v2_tier_at_signal",
+    "v2_score_at_signal",
+    "cause_at_signal",
 ]
 
 
@@ -343,9 +349,11 @@ def flatten_news_field(news_items: list[dict[str, str]], field: str) -> str:
     return " | ".join(str(item.get(field, "")).replace("|", "¦").strip() for item in news_items if item.get("title"))
 
 
-def identify_avoid_flags(headlines: str) -> str:
-    text = headlines.lower()
-    flags = sorted({keyword for keyword in AVOID_KEYWORDS if keyword in text})
+def identify_avoid_flags(headlines: str, ticker: str = "", company: str = "") -> str:
+    """Whole words only, and only in headlines about this company."""
+    titles = [title for title in headlines.split(" | ") if not ticker or company_specific(title, ticker, company)]
+    text = " | ".join(titles).lower()
+    flags = sorted({keyword for keyword in AVOID_KEYWORDS if re.search(rf"\b{re.escape(keyword)}s?\b", text)})
     return "; ".join(flags)
 
 
@@ -442,7 +450,7 @@ def screen_ticker(ticker: str, company: str) -> tuple[dict | None, str]:
     stock = yf.Ticker(ticker)
 
     try:
-        hist = stock.history(period="3mo", interval="1d", auto_adjust=True)
+        hist = completed(stock.history(period="3mo", interval="1d", auto_adjust=True))
         time.sleep(YFINANCE_SLEEP_SECONDS)
     except Exception as exc:
         return {
@@ -493,7 +501,7 @@ def screen_ticker(ticker: str, company: str) -> tuple[dict | None, str]:
 
     news_items = fetch_news(company, ticker)
     headlines = flatten_headlines(news_items)
-    avoid_flags = identify_avoid_flags(headlines)
+    avoid_flags = identify_avoid_flags(headlines, ticker, company)
     gate_key, gate_label = risk_gate(avoid_flags, market_cap, "", headlines)
     review_score = attention_score(one_day, five_day, twenty_day, volume_spike)
 
@@ -643,8 +651,8 @@ def download_performance_history(
             continue
 
         for ticker in batch:
-            raw_close = _history_series(data, ticker, "Close", len(batch))
-            adjusted_close = _history_series(data, ticker, "Adj Close", len(batch))
+            raw_close = completed(_history_series(data, ticker, "Close", len(batch)))
+            adjusted_close = completed(_history_series(data, ticker, "Adj Close", len(batch)))
             # Never silently mix raw-price returns into adjusted-return cohorts.
             if not raw_close.empty and not adjusted_close.empty:
                 histories[ticker] = (raw_close, adjusted_close)
@@ -695,7 +703,16 @@ def update_performance_log(today: str, candidates_df: pd.DataFrame, near_misses_
             & (log["ticker"].astype(str) == str(row["ticker"]))
             & (log["signal_type"].astype(str) == str(row["signal_type"]))
         )
-        if existing.any():
+        # Holidays and reruns see the same completed session again: not a new observation.
+        same_session = (
+            (log["ticker"].astype(str) == str(row["ticker"]))
+            & (log["signal_type"].astype(str) == str(row["signal_type"]))
+            & (log["price_date_source"].astype(str) == "recorded")
+            & (log["price_date"].astype(str) == str(row.get("price_date", "") or "missing"))
+            # A signal recorded under earlier rules never blocks one under these rules.
+            & (log["settings_version_at_signal"].astype(str) == str(row.get("settings_version", "") or "missing"))
+        )
+        if existing.any() or same_session.any():
             continue
         log.loc[len(log)] = {
             "signal_date": today,
@@ -721,6 +738,9 @@ def update_performance_log(today: str, candidates_df: pd.DataFrame, near_misses_
             "research_lane_at_signal": row.get("research_lane", ""),
             "market_context_at_signal": row.get("market_context", ""),
             "settings_version_at_signal": row.get("settings_version", ""),
+            "v2_tier_at_signal": row.get("v2_tier", ""),
+            "v2_score_at_signal": row.get("v2_score", ""),
+            "cause_at_signal": row.get("cause", ""),
         }
 
     if log.empty:
@@ -737,7 +757,10 @@ def update_performance_log(today: str, candidates_df: pd.DataFrame, near_misses_
         earliest_anchor = pd.Timestamp(today) - timedelta(days=120)
     start_date = (pd.Timestamp(earliest_anchor) - timedelta(days=10)).date().isoformat()
     end_date = (pd.Timestamp(today) + timedelta(days=2)).date().isoformat()
-    tickers = sorted({str(value).strip() for value in log["ticker"] if str(value).strip()} | {SETTINGS["market_benchmark"]})
+    # The whole recorded universe is needed for the equal-weighted benchmark.
+    from validation import load_members
+    members = {ticker for names in load_members(PERFORMANCE_LOG_PATH.parent).values() for ticker in names}
+    tickers = sorted({str(value).strip() for value in log["ticker"] if str(value).strip()} | members | {SETTINGS["market_benchmark"]})
     histories = download_performance_history(tickers, start_date, end_date)
     today_dt = pd.Timestamp(today)
     log["history_status"] = "refresh_unavailable"
@@ -804,6 +827,7 @@ def build_markdown_summary(result: ScanResult) -> str:
         f"Near misses found: {result.near_misses}",
         f"New or changed events: {sum(int(df.get('alert_status', pd.Series(dtype=str)).isin(['new', 'changed']).sum()) for df in (result.candidates_df, result.near_misses_df))}",
         f"Repeated events: {sum(int((df.get('alert_status', pd.Series(dtype=str)) == 'repeat').sum()) for df in (result.candidates_df, result.near_misses_df))}",
+        f"Focus list: {sum(int(df['v2_tier'].isin(strategy_v2.FOCUS).sum()) for df in (result.candidates_df, result.near_misses_df))}",
         f"Candidate report: `{result.output_path.name}`",
         f"Near-miss report: `{result.near_miss_path.name}`",
         "",
@@ -850,7 +874,7 @@ def build_markdown_summary(result: ScanResult) -> str:
         "",
         "All signals remain research incomplete. Document official evidence, funding under stress, bear/base/bull per-share values, a catalyst and a falsifiable thesis in the dashboard research notebook. Headline terms are investigation prompts, not verified exclusions.",
         "",
-        "The hybrid separates core, cyclical, turnaround and sector-specialist research. Provisional model: 5% initial core position, 10% normal, 15% single-company ceiling; 3% per turnaround and 15% total turnarounds. No leverage. These settings have not demonstrated 20% in any year.",
+        "The hybrid separates core, cyclical, turnaround and sector-specialist research. Provisional model: 5% initial core position, 10% normal, 15% single-company ceiling; 3% per turnaround and 15% total turnarounds. No leverage. No return above the benchmark has been demonstrated.",
         "",
         "## Scan status",
         "",
@@ -1043,7 +1067,7 @@ def send_email_report(result: ScanResult) -> None:
         server.login(SMTP_USERNAME, SMTP_PASSWORD)
         server.send_message(message)
 
-    print(f"Email sent to {EMAIL_TO}.")
+    print("Email sent.")
 
 
 def sort_signal_df(df: pd.DataFrame) -> pd.DataFrame:
@@ -1108,6 +1132,10 @@ def run_scan() -> ScanResult:
     summary_path = REPORTS_DIR / "latest_summary.md"
 
     all_df = pd.DataFrame(rows, columns=REPORT_COLUMNS)
+    all_df = strategy_v2.enrich(
+        all_df, MARKS, today, sectors=sector_map(),
+        limits={"1D": (ONE_DAY_DROP, NEAR_ONE_DAY_DROP), "5D": (FIVE_DAY_DROP, NEAR_FIVE_DAY_DROP), "20D": (TWENTY_DAY_DROP, NEAR_TWENTY_DAY_DROP)},
+    )
     all_df = annotate_alerts(all_df, today)
     candidates_df = all_df[all_df["signal_type"] == "candidate"].copy() if not all_df.empty else pd.DataFrame(columns=REPORT_COLUMNS)
     near_misses_df = all_df[all_df["signal_type"] == "near_miss"].copy() if not all_df.empty else pd.DataFrame(columns=REPORT_COLUMNS)

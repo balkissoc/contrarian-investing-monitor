@@ -33,8 +33,10 @@ class DashboardTests(unittest.TestCase):
         output = dashboard.build_dashboard()
         candidates = dashboard.read_csv(dashboard.CANDIDATES_PATH)
         near_misses = dashboard.read_csv(dashboard.NEAR_MISSES_PATH)
-        self.assertEqual(output.count('class="signal-card '), len(candidates) + len(near_misses))
-        self.assertIn("data-show-more", output)
+        self.assertEqual(output.count('class="signal-row"'), len(candidates) + len(near_misses))
+        self.assertEqual(output.count('class="signal-detail"'), len(candidates) + len(near_misses))
+        self.assertLess(output.index('id="decisions"'), output.index('id="validation"'))
+        self.assertLess(output.index('id="validation"'), output.index('id="research"'))
         self.assertIn("Fixed-horizon outcomes", output)
 
     def test_daily_repeats_are_condensed_into_episodes(self) -> None:

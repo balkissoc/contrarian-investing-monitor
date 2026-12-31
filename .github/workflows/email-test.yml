@@ -29,9 +29,9 @@ jobs:
         id: email
         continue-on-error: true
         env:
-          EMAIL_TO: balkissoc@gmail.com
-          EMAIL_FROM: balkissoc@gmail.com
-          SMTP_USERNAME: balkissoc@gmail.com
+          EMAIL_TO: ${{ secrets.EMAIL_TO || secrets.SMTP_USERNAME }}
+          EMAIL_FROM: ${{ secrets.SMTP_USERNAME }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           SMTP_HOST: smtp.gmail.com
           SMTP_PORT: "587"
