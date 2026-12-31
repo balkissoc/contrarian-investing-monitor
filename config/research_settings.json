@@ -1,5 +1,5 @@
 {
-  "version": "2027-01-v2",
+  "version": "2027-01-v2.1",
   "status": "Provisional rules on forward test; no edge has been validated",
   "model_capital_aud": 50000,
   "annual_target_pct": 12,

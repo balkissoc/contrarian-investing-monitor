@@ -277,6 +277,8 @@ def strength(row: pd.Series) -> tuple[str, str]:
     if clean(row.get("research_lane")) == "turnaround_research":
         return "Weak", "Loss or cash burn"
     if score is not None and tests:
+        if gate == "partial":
+            return "Profitable; too few tests", f"{score:.0f} of {tests:.0f} tests passed, 7 needed"
         return GATES[gate], f"{score:.0f} of {tests:.0f} tests passed"
     return GATES[gate], ""
 

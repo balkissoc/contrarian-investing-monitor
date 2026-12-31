@@ -80,6 +80,7 @@ A review of signals from June to December 2026 found that:
 - The ASX feed returns only five announcements per company. They are saved daily, and the cause stays "not established" until they cover the whole fall. The feed is undocumented and may change. Check ASX's terms before any commercial use.
 - Companies that delist may lose their price history. They stay counted as missing.
 - There is no historical backtest: that needs point-in-time company lists and accounts, including failed companies.
+- Yahoo leaves out some account lines for ASX companies. A missing line removes that test, and the scan log lists which ones.
 - The F-score allows 1% growth in shares for staff and dividend plans. The original test allows none.
 
 ## Research notebook and paper portfolio
