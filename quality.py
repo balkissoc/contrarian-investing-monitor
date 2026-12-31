@@ -11,7 +11,14 @@ import yfinance as yf
 from monitor_metrics import as_number
 from research_settings import SETTINGS
 
-QUALITY_FIELDS = ["f_score", "f_score_tests", "f_score_detail", "f_score_period", "f_score_fetched"]
+QUALITY_FIELDS = ["f_score", "f_score_tests", "f_score_detail", "f_score_period", "f_score_fetched", "f_score_method"]
+# Bump when the calculation changes, so cached scores are recalculated.
+F_SCORE_METHOD = 2
+# Most ASX companies report operating cash flow by the direct method, which the
+# provider files under its own label.
+OPERATING_CASH = ("Operating Cash Flow", "Cash Flow From Continuing Operating Activities", "Cash Flowsfromusedin Operating Activities Direct")
+REVENUE = ("Total Revenue", "Operating Revenue")
+COSTS = ("Cost Of Revenue", "Reconciled Cost Of Revenue")
 VALUE_FIELDS = ["pe_ratio", "fcf_yield_pct", "ev_ebitda", "valuation_passes", "valuation_known", "valuation_band", "valuation_note"]
 FX: dict[str, float | None] = {}
 
@@ -29,6 +36,15 @@ def _line(frame: pd.DataFrame, names: tuple[str, ...], position: int) -> float |
     return None
 
 
+def _pair(frame: pd.DataFrame, names: tuple[str, ...]) -> list[float | None]:
+    """This year and last year from the same line, so labels are never mixed."""
+    for name in names:
+        values = [_line(frame, (name,), i) for i in (0, 1)]
+        if None not in values:
+            return values
+    return [_line(frame, names, 0), None]
+
+
 def f_score(income: pd.DataFrame, balance: pd.DataFrame, cash: pd.DataFrame) -> dict:
     """Nine annual tests, newest year first. ROA and turnover use beginning-of-year assets."""
     frames = [f.reindex(sorted(f.columns, reverse=True), axis=1) if f is not None and not f.empty else pd.DataFrame() for f in (income, balance, cash)]
@@ -41,14 +57,17 @@ def f_score(income: pd.DataFrame, balance: pd.DataFrame, cash: pd.DataFrame) -> 
     balance_dates = [c for c in frames[1].columns if c <= shared[0]]
     income, cash = frames[0][shared], frames[2][shared]
     balance = frames[1][balance_dates]
-    net = [_line(income, ("Net Income", "Net Income Common Stockholders"), i) for i in (0, 1)]
-    cfo = _line(cash, ("Operating Cash Flow",), 0)
+    net = _pair(income, ("Net Income", "Net Income Common Stockholders"))
+    cfo = _line(cash, OPERATING_CASH, 0)
     assets = [_line(balance, ("Total Assets",), i) for i in (0, 1, 2)]
-    debt = [_line(balance, ("Long Term Debt", "Long Term Debt And Capital Lease Obligation"), i) for i in (0, 1)]
+    debt = _pair(balance, ("Long Term Debt", "Long Term Debt And Capital Lease Obligation"))
     current = [_ratio(_line(balance, ("Current Assets",), i), _line(balance, ("Current Liabilities",), i)) for i in (0, 1)]
-    shares = [_line(balance, ("Ordinary Shares Number", "Share Issued"), i) for i in (0, 1)]
-    revenue = [_line(income, ("Total Revenue",), i) for i in (0, 1)]
-    margin = [_ratio(_line(income, ("Gross Profit",), i), revenue[i]) for i in (0, 1)]
+    shares = _pair(balance, ("Ordinary Shares Number", "Share Issued"))
+    revenue = _pair(income, REVENUE)
+    gross = _pair(income, ("Gross Profit",))
+    if None in gross:
+        gross = [None if None in (r, c) else r - c for r, c in zip(revenue, _pair(income, COSTS))]
+    margin = [_ratio(gross[i], revenue[i]) for i in (0, 1)]
     roa = [_ratio(net[0], assets[1]), _ratio(net[1], assets[2])]
     turnover = [_ratio(revenue[0], assets[1]), _ratio(revenue[1], assets[2])]
     leverage = [_ratio(debt[0], assets[0]), _ratio(debt[1], assets[1])]
@@ -79,7 +98,16 @@ def _test(a, b, rule):
 
 def fetch_f_score(stock: yf.Ticker) -> dict:
     try:
-        return f_score(stock.income_stmt, stock.balance_sheet, stock.cashflow)
+        frames = stock.income_stmt, stock.balance_sheet, stock.cashflow
+        result = f_score(*frames)
+        name = getattr(stock, "ticker", "")
+        if not result:
+            print(f"{name}: no strength score; years supplied {[[str(c)[:10] for c in f.columns] for f in frames]}")
+        elif result["f_score_tests"] < 9:
+            missing = [part[2:] for part in result["f_score_detail"].split("; ") if part.startswith("?")]
+            lines = [row for f in frames for row in f.index if any(word in row for word in ("Revenue", "Gross", "Operating", "Total Assets", "Long Term Debt"))]
+            print(f"{name}: strength tests not possible {missing}; lines supplied {lines}")
+        return result
     except Exception as exc:
         print(f"Annual statements unavailable: {type(exc).__name__}")
         return {}

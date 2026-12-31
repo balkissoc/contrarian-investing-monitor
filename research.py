@@ -11,7 +11,7 @@ import yfinance as yf
 
 from market_time import completed
 from monitor_metrics import as_number
-from quality import QUALITY_FIELDS, fetch_f_score, fx_to_aud, valuation
+from quality import F_SCORE_METHOD, QUALITY_FIELDS, fetch_f_score, fx_to_aud, valuation
 from research_settings import ROOT, SETTINGS
 
 CACHE_PATH = ROOT / "reports/fundamental_cache.json"
@@ -186,10 +186,13 @@ def fundamental_snapshot(stock: yf.Ticker, ticker: str, today: str) -> dict:
             pass
     if cached and cached.get("sector") not in {"Financial Services", "Real Estate"}:
         scored = pd.to_datetime(cached.get("f_score_fetched"), errors="coerce")
-        if pd.isna(scored) or (pd.Timestamp(today) - scored).days >= SETTINGS["v2"]["f_score_cache_days"]:
+        # An incomplete score is retried as often as other fundamentals.
+        complete = (as_number(cached.get("f_score_tests")) or 0) >= SETTINGS["v2"]["f_score_min_tests"]
+        keep_days = SETTINGS["v2"]["f_score_cache_days"] if complete else SETTINGS["fundamentals_cache_days"]
+        if pd.isna(scored) or cached.get("f_score_method") != F_SCORE_METHOD or (pd.Timestamp(today) - scored).days >= keep_days:
             result = fetch_f_score(stock)
             if result:
-                cached = {**cached, **result, "f_score_fetched": today}
+                cached = {**cached, **result, "f_score_fetched": today, "f_score_method": F_SCORE_METHOD}
                 FUNDAMENTALS[ticker] = cached
                 write_json(CACHE_PATH, FUNDAMENTALS)
     result = dict(cached)

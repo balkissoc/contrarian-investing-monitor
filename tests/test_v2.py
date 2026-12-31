@@ -74,6 +74,31 @@ class QualityTests(unittest.TestCase):
         self.assertIn("? Gross margin rising", result["f_score_detail"])
         self.assertEqual(quality.f_score(pd.DataFrame(), balance, cash), {})
 
+    def test_direct_method_cash_flow_is_recognised(self):
+        income, balance, cash = statements()
+        cash = cash.rename(index={"Operating Cash Flow": "Cash Flowsfromusedin Operating Activities Direct"})
+        self.assertEqual(quality.f_score(income, balance, cash)["f_score_tests"], 9)
+
+    def test_revenue_and_margin_fall_back_to_equivalent_lines(self):
+        income, balance, cash = statements()
+        income = income.rename(index={"Total Revenue": "Operating Revenue"}).drop("Gross Profit")
+        income.loc["Cost Of Revenue"] = [550.0, 520, 500]
+        result = quality.f_score(income, balance, cash)
+        self.assertEqual((result["f_score"], result["f_score_tests"]), (9, 9))
+
+    def test_years_are_never_compared_across_different_lines(self):
+        income, balance, cash = statements()
+        balance.loc["Long Term Debt", balance.columns[1]] = float("nan")
+        balance.loc["Long Term Debt And Capital Lease Obligation"] = [300.0, 200, 200]
+        self.assertIn("✗ Debt ratio not rising", quality.f_score(income, balance, cash)["f_score_detail"])
+
+    def test_old_or_incomplete_cached_scores_are_recalculated(self):
+        for cached, calls in (({"f_score_tests": 9, "f_score_method": quality.F_SCORE_METHOD}, 0), ({"f_score_tests": 9}, 1), ({"f_score_tests": 5, "f_score_method": quality.F_SCORE_METHOD}, 1)):
+            entry = {"sector": "Technology", "fundamental_fetched": "2026-12-31", "f_score_fetched": "2026-12-27", **cached}
+            with patch.object(research, "FUNDAMENTALS", {"AAA.AX": entry}), patch.object(research, "write_json"), patch.object(research, "fetch_f_score", return_value={}) as fetch:
+                research.fundamental_snapshot(None, "AAA.AX", "2026-12-31")
+            self.assertEqual(fetch.call_count, calls, cached)
+
     def test_foreign_statements_are_converted_before_comparing_with_aud_value(self):
         row = {"sector": "Energy", "market_cap_aud_approx": 1500, "net_income": 100, "free_cash_flow": 100, "ebitda": 200, "total_debt": 100, "total_cash": 0}
         result = quality.valuation(row, 1.5)
