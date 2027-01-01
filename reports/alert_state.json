@@ -985,7 +985,7 @@
     "alert_date": "2026-12-30",
     "alert_status": "new",
     "alert_reason": "New sell-off episode",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "BMN.AX": {
     "last_price": 3.81,
@@ -1754,7 +1754,7 @@
     "alert_date": "2026-12-24",
     "alert_status": "changed",
     "alert_reason": "Evidence/data status changed; Market regime changed",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "SHV.AX": {
     "last_price": 4.77,
@@ -1805,7 +1805,7 @@
     "alert_date": "2026-12-24",
     "alert_status": "new",
     "alert_reason": "New sell-off episode",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "MAD.AX": {
     "last_price": 5.8,
@@ -2368,7 +2368,7 @@
     "alert_date": "2026-12-29",
     "alert_status": "new",
     "alert_reason": "New sell-off episode",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "CXO.AX": {
     "last_price": 0.21,
@@ -2880,7 +2880,7 @@
     "alert_date": "2026-12-24",
     "alert_status": "changed",
     "alert_reason": "Evidence/data status changed; Market regime changed",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "IPG.AX": {
     "last_price": 5.03,
@@ -3086,7 +3086,7 @@
     "alert_date": "2026-12-31",
     "alert_status": "new",
     "alert_reason": "New sell-off episode",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "EMR.AX": {
     "last_price": 7.32,
@@ -3766,7 +3766,7 @@
     "alert_date": "2026-12-24",
     "alert_status": "changed",
     "alert_reason": "Evidence/data status changed; Market regime changed",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "MTS.AX": {
     "last_price": 2.89,
@@ -3800,7 +3800,7 @@
     "alert_date": "2026-12-24",
     "alert_status": "changed",
     "alert_reason": "Evidence/data status changed; Market regime changed",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "SIG.AX": {
     "last_price": 2.63,
@@ -3972,7 +3972,7 @@
     "alert_date": "2026-12-31",
     "alert_status": "new",
     "alert_reason": "New sell-off episode",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "TAH.AX": {
     "last_price": 0.74,
@@ -3991,6 +3991,6 @@
     "alert_date": "2026-12-31",
     "alert_status": "new",
     "alert_reason": "New sell-off episode",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   }
 }

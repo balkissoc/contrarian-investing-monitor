@@ -122,7 +122,7 @@
       }
     ],
     "covered_from": "2026-12-23",
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "status": "fetched"
   },
   "PMV.AX": {
@@ -164,7 +164,7 @@
       }
     ],
     "covered_from": "2026-11-02",
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "status": "fetched"
   },
   "4DX.AX": {
@@ -500,7 +500,7 @@
       }
     ],
     "covered_from": "2026-12-11",
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "status": "fetched"
   },
   "CU6.AX": {
@@ -626,7 +626,7 @@
       }
     ],
     "covered_from": "2026-12-15",
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "status": "fetched"
   },
   "GLF.AX": {
@@ -668,7 +668,7 @@
       }
     ],
     "covered_from": "2026-10-20",
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "status": "fetched"
   },
   "DVP.AX": {
@@ -752,7 +752,7 @@
       }
     ],
     "covered_from": "2026-11-03",
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "status": "fetched"
   },
   "VEA.AX": {
@@ -794,7 +794,7 @@
       }
     ],
     "covered_from": "2026-12-17",
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "status": "fetched"
   },
   "CIP.AX": {
@@ -836,7 +836,7 @@
       }
     ],
     "covered_from": "2026-10-15",
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "status": "fetched"
   },
   "ALK.AX": {
@@ -878,7 +878,7 @@
       }
     ],
     "covered_from": "2026-11-18",
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "status": "fetched"
   },
   "TAH.AX": {
@@ -920,7 +920,7 @@
       }
     ],
     "covered_from": "2026-12-18",
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "status": "fetched"
   }
 }

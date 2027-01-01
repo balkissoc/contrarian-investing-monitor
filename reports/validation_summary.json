@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "settings_version": "2027-01-v2.1",
   "benchmark": "A300.AX",
-  "prospective_events": 4,
+  "prospective_events": 10,
   "legacy_events": 794,
   "unavailable_or_stale": 7,
   "minimum_blocks": 6,
@@ -11,7 +11,7 @@
     {
       "key": "v2_focus",
       "label": "New rules: focus list",
-      "signals": 2,
+      "signals": 3,
       "horizons": {
         "5d": {
           "events": 0,
@@ -189,7 +189,7 @@
     {
       "key": "control",
       "label": "Original rules: candidates",
-      "signals": 0,
+      "signals": 2,
       "horizons": {
         "5d": {
           "events": 0,
@@ -278,7 +278,7 @@
     {
       "key": "excluded",
       "label": "What the new rules rejected",
-      "signals": 1,
+      "signals": 3,
       "horizons": {
         "5d": {
           "events": 0,
